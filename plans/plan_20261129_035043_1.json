@@ -1,0 +1,67 @@
+{
+  "title": "Stop Using Your Handbrake Like This",
+  "hook": "Stop pulling your handbrake all the way up.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Stop pulling your handbrake all the way up.",
+      "visual_search": "driver handbrake inside car close up"
+    },
+    {
+      "section": "Myth vs Fact",
+      "narration": "Most drivers think maximum tension means maximum safety. But forcing it to the top stretches the internal cable over time. You only need three to four clicks to hold your car securely.",
+      "visual_search": "car emergency brake lever pull"
+    },
+    {
+      "section": "Call to Action",
+      "narration": "Like if this helped, follow for daily driving tips. How many clicks do you usually use? Comment below.",
+      "visual_search": "driver hands on steering wheel pov"
+    }
+  ],
+  "description": "Stop stretching your emergency brake cable! Learn the correct number of clicks to secure your vehicle safely without wearing out the mechanism. Perfect quick tip for beginners and experienced drivers alike.",
+  "tags": [
+    "handbrake",
+    "driving tips for beginners",
+    "driving tips and tricks",
+    "car maintenance",
+    "parking brake",
+    "driver education",
+    "car tips",
+    "mechanic advice",
+    "auto tips",
+    "vehicle care"
+  ],
+  "hashtags": [
+    "#drivingtips",
+    "#carmaintenance",
+    "#carhacks"
+  ],
+  "thumbnail_text": "STOP PULLING THIS",
+  "why_it_will_work": "Leverages the proven high retention of car maintenance secrets and beginner driving tips.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-11-29T03:50:44.301985",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261129_035043_1/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261129_035043_1/thumbnail.jpg",
+  "duration_sec": 17.3,
+  "chapters": [],
+  "credits": [
+    "Video by Kindel Media on Pexels: https://www.pexels.com/video/woman-seating-inside-the-car-while-chewing-7714367/",
+    "Video by cottonbro studio on Pexels: https://www.pexels.com/video/a-beautiful-woman-taking-a-selfie-inside-a-car-6954265/",
+    "Video by Erik Mclean on Pexels: https://www.pexels.com/video/mechanic-working-on-car-brake-system-39733708/",
+    "Video by Erik Mclean on Pexels: https://www.pexels.com/video/close-up-of-car-brake-system-repair-41120510/",
+    "Video by Image Hunter on Pexels: https://www.pexels.com/video/hand-on-volkwagen-steering-wheel-13091620/",
+    "Video by Polina Istomina on Pexels: https://www.pexels.com/video/dynamic-racing-car-pov-on-track-37622449/"
+  ],
+  "playlist": "Driving & Car Tips in 60 Seconds",
+  "youtube_id": "fV_Rb7-5cds",
+  "youtube_url": "https://youtu.be/fV_Rb7-5cds",
+  "uploaded_at": "2026-11-29T03:52:18",
+  "privacy_locked": false
+}
