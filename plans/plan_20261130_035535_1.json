@@ -1,0 +1,143 @@
+{
+  "title": "Why Your Car Has a Hidden Fuel Door Arrow",
+  "hook": "Stop guessing which side your gas tank is on every single time you pull up to the pump.",
+  "script": [
+    {
+      "section": "Intro",
+      "narration": "Stop guessing which side your gas tank is on every single time you pull up to the pump. Millions of drivers twist their necks backward or get out to check, completely missing a tiny icon right on their dashboard that tells them instantly. In this video, you are going to learn how to read this hidden indicator on every vehicle, saving you time and frustration at every fill-up. But stick around until the very end, because the real reason car manufacturers place it where they do will completely change how you look at your instrument cluster.",
+      "visual_search": "car dashboard fuel gauge"
+    },
+    {
+      "section": "Finding the Arrow",
+      "narration": "Take a close look at your car dashboard right now, specifically right next to your fuel gauge. Look closely near the little gas pump icon, and you will almost always spot a tiny triangular arrow pointing either to the left or to the right. That small indicator is not random at all. It points directly toward the side of your vehicle where the fuel filler door is actually located. Car manufacturers started including this clever little detail because drivers filling up rental cars or unfamiliar vehicles kept pulling up to the wrong side of the pump at busy gas stations. It is one of those brilliantly simple design choices built into nearly every modern car and truck that goes completely unnoticed by most drivers for years. But knowing which side your tank is on is just the beginning of what your dashboard is secretly trying to tell you every single day.",
+      "visual_search": "car gas pump symbol dashboard close up"
+    },
+    {
+      "section": "Why It Matters",
+      "narration": "Knowing this simple trick eliminates the awkward moment of pulling up to a crowded gas station, stepping out, and realizing your fuel door is on the complete opposite side. If you drive multiple vehicles, whether it is a shared family car, a heavy work truck, or a rental vehicle while traveling, checking this tiny arrow takes less than a single second and saves you from frustrating repositioning. If you're learning something, subscribe, it helps a lot. It is a brilliant design choice meant to make driving just a little bit smoother for everyone on the road. But car manufacturers didn't just place the fuel door randomly, and the real reason behind which side it ends up on might completely surprise you.",
+      "visual_search": "driver pumping gas at station"
+    },
+    {
+      "section": "Subscribe Call",
+      "narration": "If you just learned something new about your car that you never noticed before, take a quick second to hit the subscribe button right below this video. We love breaking down these everyday automotive mysteries into fast, bite-sized tips that make driving just a little bit easier. By subscribing, you will never miss out on our weekly secrets designed to save you time and confusion at the gas station, the parking lot, and the mechanic. Plus, it is a great way to build up your everyday knowledge base without spending hours reading thick instruction manuals. Most drivers go their entire lives without knowing half of the features hidden right in plain sight on their dashboard. We are going to unlock all of those hidden controls one by one so you can feel like an absolute expert every time you get behind the wheel. But before we look at the dashboard secrets, did you know that modern fuel doors actually have a manual emergency release cable hidden somewhere in your trunk?",
+      "visual_search": "person pressing subscribe button on screen"
+    },
+    {
+      "section": "The Engineering Behind It",
+      "narration": "You might wonder why some cars have the fuel door on the driver's side while others have it on the passenger's side. It often comes down to manufacturing efficiency and weight distribution inside the vehicle. For example, in countries where people drive on the right side of the road, having the fuel door on the right or passenger side historically kept drivers safely away from passing traffic if they ran out of fuel on a busy highway shoulder. Car designers also look at where the exhaust pipes run and where the heavy engine components sit to balance everything out evenly. But did you know your dashboard is hiding even more symbols that most drivers completely ignore?",
+      "visual_search": "car assembly line manufacturing"
+    },
+    {
+      "section": "Advanced Dashboard Secrets",
+      "narration": "Even if your specific car model does not have a distinct arrow on the dashboard, manufacturers usually include another clever design hint right in front of you. Take a close look at the fuel pump graphic itself inside the instrument cluster. The side where the flexible pump hose hangs is very frequently the exact side of the vehicle where your actual fuel cap is located. This universal design language is used across almost all major automotive brands worldwide to make refueling intuitive, especially when you are driving a rental car or an unfamiliar vehicle for the very first time. It is a tiny detail hidden in plain sight that most drivers completely overlook every single day at the gas station. But that is just the beginning of what your dashboard is trying to tell you. Have you ever noticed that tiny, glowing symbol shaped like a snowflake next to your temperature gauge, and do you know what it actually triggers beneath the hood when the winter weather finally hits?",
+      "visual_search": "modern car interior digital dashboard"
+    },
+    {
+      "section": "Recap and Outro",
+      "narration": "Let's do a quick recap of what we covered today. First, that tiny dashboard arrow is your best friend when you are driving a rental car or a new vehicle, saving you from guessing at the pump. Second, the fuel pump icon itself is often placed on the exact side of the gauge where your gas cap is located, giving you a reliable backup indicator. Finally, knowing these simple engineering design choices just makes everyday driving a little bit smoother and stress-free. Drop a comment below and let me know: does your current car's fuel door arrow point to the left or the right? If you enjoyed learning this quick driving tip, make sure to watch another video on the channel right now to pick up more essential automotive knowledge and keep exploring.",
+      "visual_search": "car driving on highway sunset"
+    }
+  ],
+  "description": "Stop guessing which side your gas tank is on. Learn how to spot the hidden fuel door arrow on your car dashboard and master quick driving tips in seconds.",
+  "tags": [
+    "driving tips",
+    "car hacks",
+    "fuel gauge arrow",
+    "gas station tips",
+    "learn in 60 seconds",
+    "new driver tips",
+    "car dashboard symbols",
+    "driving tricks",
+    "car guide",
+    "automotive tips"
+  ],
+  "hashtags": [
+    "#drivingtips",
+    "#carlife",
+    "#cartips"
+  ],
+  "thumbnail_text": "HIDDEN GAS TANK TRICK",
+  "why_it_will_work": "Leverages curiosity about a universal everyday object that drivers see constantly but rarely notice.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "long",
+  "language": "English",
+  "created_at": "2026-11-30T03:55:43.571914",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261130_035535_1/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261130_035535_1/thumbnail.jpg",
+  "duration_sec": 291.8,
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Intro"
+    },
+    {
+      "t": 28,
+      "title": "Finding the Arrow"
+    },
+    {
+      "t": 74,
+      "title": "Why It Matters"
+    },
+    {
+      "t": 112,
+      "title": "Subscribe Call"
+    },
+    {
+      "t": 163,
+      "title": "The Engineering Behind It"
+    },
+    {
+      "t": 199,
+      "title": "Advanced Dashboard Secrets"
+    },
+    {
+      "t": 251,
+      "title": "Recap and Outro"
+    }
+  ],
+  "credits": [
+    "Video by Пронина Ольга on Pexels: https://www.pexels.com/video/close-up-shot-of-fuel-gauge-4223775/",
+    "Video by Obada Abdullah on Pexels: https://www.pexels.com/video/closeup-of-illuminated-car-dashboard-gauges-30752440/",
+    "Video by Erik Mclean on Pexels: https://www.pexels.com/video/dashboard-in-car-after-launching-engine-13850345/",
+    "Video by David Bronner on Pexels: https://www.pexels.com/video/close-up-of-gas-pump-display-9592759/",
+    "Video by K on Pexels: https://www.pexels.com/video/classic-car-dashboard-close-up-vintage-vibe-31220595/",
+    "Video by Salim Da on Pexels: https://www.pexels.com/video/close-up-of-car-steering-wheel-35351321/",
+    "Video by K on Pexels: https://www.pexels.com/video/close-up-of-vintage-car-emblem-31220642/",
+    "Video by Salim Da on Pexels: https://www.pexels.com/video/black-and-white-car-steering-wheel-close-up-35351320/",
+    "Video by Nothing Ahead on Pexels: https://www.pexels.com/video/fuel-attendant-assists-truck-driver-at-gas-station-40304918/",
+    "Video by Kiwi and Camera on Pexels: https://www.pexels.com/video/pumping-gas-at-a-new-zealand-petrol-station-39102373/",
+    "Video by Logan Hodges on Pexels: https://www.pexels.com/video/young-man-at-gas-station-during-sunset-31150779/",
+    "Video by cottonbro studio on Pexels: https://www.pexels.com/video/a-woman-at-a-gas-station-6118731/",
+    "Video by cottonbro studio on Pexels: https://www.pexels.com/video/a-person-pressing-snooze-on-the-phone-alarm-clock-6963830/",
+    "Video by Fayazahmad Dae on Pexels: https://www.pexels.com/video/a-green-screen-with-a-button-that-says-subscribe-4865827/",
+    "Video by MART  PRODUCTION on Pexels: https://www.pexels.com/video/close-up-view-of-a-person-pressing-elevator-button-7701962/",
+    "Video by Chérif Golden on Pexels: https://www.pexels.com/video/digital-animation-of-a-youtube-subscribe-button-and-bell-16050459/",
+    "Video by Juan Sebastian Solano on Pexels: https://www.pexels.com/video/youtube-subscribe-3d-button-animation-28558801/",
+    "Video by Manuel Campagnoli on Pexels: https://www.pexels.com/video/woman-presses-start-button-on-office-printer-31526595/",
+    "Video by Engin Altundağ on Pexels: https://www.pexels.com/video/pedestal-shot-of-a-car-manufacturing-facility-4468754/",
+    "Video by Emrul Kausar Emon on Pexels: https://www.pexels.com/video/motorcycle-engine-assembly-line-workers-30288947/",
+    "Video by Emrul Kausar Emon on Pexels: https://www.pexels.com/video/motorcycle-components-assembly-line-in-factory-30075964/",
+    "Video by Emrul Kausar Emon on Pexels: https://www.pexels.com/video/assembly-line-at-automobile-factory-in-bangladesh-32305292/",
+    "Video by Thangaraj Nagercoil  Best Editor in The World on Pexels: https://www.pexels.com/video/modern-car-interior-with-digital-dashboard-29554928/",
+    "Video by Erik Mclean on Pexels: https://www.pexels.com/video/modern-car-interior-with-digital-dashboard-display-41272386/",
+    "Video by Yash Patel on Pexels: https://www.pexels.com/video/modern-car-dashboard-with-digital-display-36079508/",
+    "Video by utopia 36 on Pexels: https://www.pexels.com/video/close-up-of-car-dashboard-while-driving-12769430/",
+    "Video by Михаил Косолапович on Pexels: https://www.pexels.com/video/close-up-on-car-dashboard-11330940/",
+    "Video by Rec Everywhere on Pexels: https://www.pexels.com/video/engaging-electronic-parking-brake-in-modern-car-32083964/",
+    "Video by Mihriban Bşrı on Pexels: https://www.pexels.com/video/a-sunset-sky-reflected-on-a-car-side-view-mirror-16067295/",
+    "Video by Jyoti  Pur on Pexels: https://www.pexels.com/video/car-traveling-in-the-highway-5038129/",
+    "Video by Dimitri Baret on Pexels: https://www.pexels.com/video/point-of-view-of-a-car-driving-along-the-road-at-dusk-15341182/",
+    "Video by Jabriel on Pexels: https://www.pexels.com/video/scenic-city-drive-at-sunset-from-car-dashboard-31901316/",
+    "Video by Allan González on Pexels: https://www.pexels.com/video/scenic-highway-drive-at-sunset-40612791/"
+  ],
+  "playlist": "Full Guides (Long Videos)",
+  "youtube_id": "PfekuxrvKdc",
+  "youtube_url": "https://youtu.be/PfekuxrvKdc",
+  "uploaded_at": "2026-11-30T04:06:22",
+  "privacy_locked": false
+}
