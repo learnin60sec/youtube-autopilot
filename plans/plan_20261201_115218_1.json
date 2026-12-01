@@ -1,0 +1,70 @@
+{
+  "title": "Why Your Car Has This Secret Vent Mode",
+  "hook": "Stop breathing exhaust fumes in traffic.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Stop breathing exhaust fumes in traffic.",
+      "visual_search": "heavy traffic tunnel exhaust fumes"
+    },
+    {
+      "section": "Explanation",
+      "narration": "Pressing the recirculation button seals off outside air entirely. It traps the air inside and cools or heats it much faster. This keeps heavy pollution and outside smells out of your cabin.",
+      "visual_search": "dashboard air conditioning button close up"
+    },
+    {
+      "section": "Loop",
+      "narration": "Like if this helped, follow for daily driving tips. Did you know this? Comment yes or no, because you need to stop breathing exhaust fumes in traffic.",
+      "visual_search": "driver hands on steering wheel smiling"
+    }
+  ],
+  "description": "Learn how your car's air recirculation button actually works to keep out exhaust fumes and cool your cabin faster. Simple driving tips that make every commute better.\n\nSubscribe for more quick car tips every day.",
+  "tags": [
+    "driving tips",
+    "car hacks",
+    "air conditioning",
+    "car features",
+    "driving tips for beginners",
+    "driving tips and tricks",
+    "car maintenance",
+    "automotive",
+    "learn in 60 seconds",
+    "driving safety",
+    "vehicle tips",
+    "daily driving tips"
+  ],
+  "hashtags": [
+    "#cartips",
+    "#drivingtips",
+    "#hacks"
+  ],
+  "thumbnail_text": "Secret Vent Button",
+  "why_it_will_work": "Leverages the proven high-retention format of explaining hidden everyday car features, which consistently outperforms general driving advice on this channel.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-01T11:52:19.055026",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261201_115218_1/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261201_115218_1/thumbnail.jpg",
+  "duration_sec": 20.2,
+  "chapters": [],
+  "credits": [
+    "Video by Kuiyibo Campos on Pexels: https://www.pexels.com/video/busy-urban-traffic-jam-in-city-tunnel-39580614/",
+    "Video by Reyhan  🖤 on Pexels: https://www.pexels.com/video/nighttime-tunnel-drive-with-vibrant-blue-light-36754646/",
+    "Video by Konstantin Mishchenko on Pexels: https://www.pexels.com/video/close-up-of-a-dashboard-5787612/",
+    "Video by Asiye Betül Dokuyucu on Pexels: https://www.pexels.com/video/classic-car-dashboard-close-up-interior-36474526/",
+    "Video by khezez  | خزاز on Pexels: https://www.pexels.com/video/close-up-of-car-dashboard-speedometer-35585177/",
+    "Video by Furkan Elveren on Pexels: https://www.pexels.com/video/a-person-driving-a-car-with-their-hands-on-the-steering-wheel-27374367/",
+    "Video by Erik Mclean on Pexels: https://www.pexels.com/video/hands-on-hyundai-steering-wheel-13675325/"
+  ],
+  "playlist": "Driving & Car Tips in 60 Seconds",
+  "youtube_id": "Nj45eQH1aiw",
+  "youtube_url": "https://youtu.be/Nj45eQH1aiw",
+  "uploaded_at": "2026-12-01T11:53:54",
+  "privacy_locked": false
+}
