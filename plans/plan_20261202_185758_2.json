@@ -1,0 +1,68 @@
+{
+  "title": "Myth vs Fact: Letting Your Car Idle to Warm Up",
+  "hook": "Stop idling your car forever.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Stop idling your car forever.",
+      "visual_search": "exhaust smoke from car tailpipe cold morning"
+    },
+    {
+      "section": "Myth vs Fact",
+      "narration": "Many believe you need ten minutes of idling to warm up the engine in winter. That is actually false. Modern fuel-injected engines only need about thirty seconds. Driving gently warms up the transmission and tires much faster, saving you wasted fuel.",
+      "visual_search": "car dashboard temperature gauge cold morning"
+    },
+    {
+      "section": "Call to action and loop",
+      "narration": "Like if this helped, follow for daily driving tips. Do you still idle your car? Comment yes or no, to stop idling your car forever.",
+      "visual_search": "car driving on winter morning road"
+    }
+  ],
+  "description": "Sustained winter idling is a waste of time and fuel. Learn the truth about warming up your modern car engine efficiently without hurting performance.",
+  "tags": [
+    "driving tips",
+    "winter driving",
+    "car myths",
+    "fuel efficiency",
+    "car care",
+    "engine maintenance",
+    "driving advice",
+    "car facts",
+    "driving hacks",
+    "save gas",
+    "vehicle maintenance"
+  ],
+  "hashtags": [
+    "#carmyth",
+    "#drivingtips",
+    "#carcare"
+  ],
+  "thumbnail_text": "STOP IDLING YOUR CAR",
+  "why_it_will_work": "Leverages myth-busting content structures which perform exceptionally well by correcting common everyday habits.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-02T18:57:59.330564",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261202_185758_2/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261202_185758_2/thumbnail.jpg",
+  "duration_sec": 22.3,
+  "chapters": [],
+  "credits": [
+    "Video by Videas on Pexels: https://www.pexels.com/video/a-car-is-driving-through-smoke-in-the-air-26262962/",
+    "Video by Dr. Mohammad  Hoque on Pexels: https://www.pexels.com/video/car-dashboard-speedometer-with-cloudy-sky-view-29492584/",
+    "Video by khezez  | خزاز on Pexels: https://www.pexels.com/video/close-up-of-car-dashboard-speedometer-35585177/",
+    "Video by Asiye Betül Dokuyucu on Pexels: https://www.pexels.com/video/classic-car-interior-dashboard-close-up-36474525/",
+    "Video by HÜSEYİN AVCI on Pexels: https://www.pexels.com/video/driving-on-a-snowy-road-in-winter-35815439/",
+    "Video by Darya Grey_Owl on Pexels: https://www.pexels.com/video/car-on-snowy-forest-road-in-winter-landscape-30292410/"
+  ],
+  "playlist": "Driving & Car Tips in 60 Seconds",
+  "youtube_id": "he0emvcMXvI",
+  "youtube_url": "https://youtu.be/he0emvcMXvI",
+  "uploaded_at": "2026-12-02T19:11:14",
+  "privacy_locked": false
+}

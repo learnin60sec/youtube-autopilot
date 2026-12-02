@@ -1,0 +1,72 @@
+{
+  "title": "Why Your Car Has This Hidden Gas Cap Holder (Part 1)",
+  "hook": "Stop losing your gas cap.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Stop losing your gas cap.",
+      "visual_search": "driver filling gas tank at station close up"
+    },
+    {
+      "section": "Body",
+      "narration": "Most drivers just let it dangle against their paint, scratching the car every time. But look closely at the inside of your fuel door. There is a small plastic slot or hook built right in. It holds your cap securely while you pump.",
+      "visual_search": "hand placing gas cap into fuel door holder"
+    },
+    {
+      "section": "Call to action and loop",
+      "narration": "Follow so you don't miss Part 2! Did you know this trick? Comment yes or no, because you should stop losing your gas cap.",
+      "visual_search": "car driving away from gas station pov"
+    }
+  ],
+  "description": "Discover a hidden feature on your car's fuel door that prevents paint scratches and keeps your gas cap secure. Learn how to use your car's built-in gas cap holder correctly.",
+  "tags": [
+    "driving tips",
+    "car hacks",
+    "hidden car features",
+    "gas station tips",
+    "car maintenance",
+    "new driver tips",
+    "car secrets",
+    "auto advice",
+    "vehicle tips",
+    "driving tricks",
+    "helpful car tips"
+  ],
+  "hashtags": [
+    "#carthings",
+    "#drivingtips",
+    "#carhacks"
+  ],
+  "thumbnail_text": "HIDDEN GAS CAP SLOT",
+  "why_it_will_work": "Builds on successful hidden car feature videos on the channel by revealing another everyday vehicle convenience.",
+  "fact_check_notes": [],
+  "series": {
+    "name": "Gas Door Secrets",
+    "part": 1,
+    "next_part_idea": "The secret emergency release cable behind your fuel door."
+  },
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-02T18:57:58.840708",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261202_185758_1/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261202_185758_1/thumbnail.jpg",
+  "duration_sec": 19.9,
+  "chapters": [],
+  "credits": [
+    "Video by Allen Boguslavsky on Pexels: https://www.pexels.com/video/quiet-gas-station-at-twilight-28664408/",
+    "Video by Şeyhmus Kino on Pexels: https://www.pexels.com/video/snowy-winter-night-at-gas-station-35876529/",
+    "Video by setengah lima sore on Pexels: https://www.pexels.com/video/pouring-engine-oil-into-vintage-scooter-31882876/",
+    "Video by RDNE Stock project on Pexels: https://www.pexels.com/video/a-person-placing-a-sticker-in-the-mailbox-8292927/",
+    "Video by Matheus Bertelli on Pexels: https://www.pexels.com/video/a-man-is-driving-a-car-in-a-gas-station-25397919/",
+    "Video by Allen Boguslavsky on Pexels: https://www.pexels.com/video/a-gas-station-with-a-car-parked-in-front-of-it-28501095/"
+  ],
+  "playlist": "Driving & Car Tips in 60 Seconds",
+  "youtube_id": "iq6_vMCasI8",
+  "youtube_url": "https://youtu.be/iq6_vMCasI8",
+  "uploaded_at": "2026-12-02T19:11:05",
+  "privacy_locked": false
+}
