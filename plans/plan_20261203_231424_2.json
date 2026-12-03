@@ -1,0 +1,71 @@
+{
+  "title": "Why Your Car Has This Emergency Gas Release (Part 2)",
+  "hook": "Never get trapped at the gas pump.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Never get trapped at the gas pump.",
+      "visual_search": "person pulling fuel door lever inside car"
+    },
+    {
+      "section": "Steps",
+      "narration": "If your fuel door button fails, open your trunk, pull back the side carpet panel, and locate the hidden emergency pull cord.",
+      "visual_search": "hand opening car trunk interior panel and pulling cable"
+    },
+    {
+      "section": "Call to action & Loop",
+      "narration": "Like if this saved you, follow for daily car tips. Did you know this cable existed? Comment yes or no to never get trapped at the gas pump.",
+      "visual_search": "fuel filler cap opening on modern car at gas station"
+    }
+  ],
+  "description": "Part 2 of our Gas Door Secrets series! Discover the hidden emergency release cable behind your fuel door panel so you are never stranded with a stuck gas flap again.",
+  "tags": [
+    "car secrets",
+    "gas door release",
+    "car emergency",
+    "fuel flap fix",
+    "car hacks",
+    "auto repair",
+    "hidden car features",
+    "driver tips",
+    "car maintenance",
+    "vehicle tricks",
+    "gas cap",
+    "emergency cable"
+  ],
+  "hashtags": [
+    "#cargadgets",
+    "#carhacks",
+    "#autotips"
+  ],
+  "thumbnail_text": "STUCK FUEL DOOR FIX",
+  "why_it_will_work": "Directly continues a successful channel series following up on the popular gas cap videos, using a curiosity-driven hook.",
+  "fact_check_notes": [],
+  "series": {
+    "name": "Gas Door Secrets",
+    "part": 2
+  },
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-03T23:14:26.725787",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261203_231424_2/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261203_231424_2/thumbnail.jpg",
+  "duration_sec": 15.7,
+  "chapters": [],
+  "credits": [
+    "Video by Kindel Media on Pexels: https://www.pexels.com/video/woman-seating-inside-the-car-while-chewing-7714367/",
+    "Video by Michael  Rocha Mendez on Pexels: https://www.pexels.com/video/the-interior-of-a-car-with-a-dashboard-and-steering-wheel-28153193/",
+    "Video by Katya Wolf on Pexels: https://www.pexels.com/video/man-opening-the-trunk-of-his-car-8726231/",
+    "Video by Allen Boguslavsky on Pexels: https://www.pexels.com/video/a-gas-station-with-a-car-parked-in-front-of-it-28501095/",
+    "Video by Luca Dross on Pexels: https://www.pexels.com/video/snowy-night-at-illuminated-gas-station-35560146/"
+  ],
+  "playlist": "Driving & Car Tips in 60 Seconds",
+  "youtube_id": "SGhnS2NaV9E",
+  "youtube_url": "https://youtu.be/SGhnS2NaV9E",
+  "uploaded_at": "2026-12-03T23:16:41",
+  "privacy_locked": false
+}

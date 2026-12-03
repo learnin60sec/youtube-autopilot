@@ -1,0 +1,70 @@
+{
+  "title": "3 Motorcycle Shifting Mistakes Every Beginner Makes",
+  "hook": "Stop slamming your motorcycle into gears.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Stop slamming your motorcycle into gears.",
+      "visual_search": "close up of motorcycle rider shifting gear lever"
+    },
+    {
+      "section": "Mistakes & Fix",
+      "narration": "First, never rest your boot heavily on the shifter, which wears out internal forks. Second, don't drop the clutch too fast from a stop. Third, always match your engine RPMs on downshifts.",
+      "visual_search": "motorcycle dashboard tachometer and rider hand on clutch"
+    },
+    {
+      "section": "Call to action & Loop",
+      "narration": "Like if this helped, follow for daily riding tips. Which gear do you stall in most? Comment below to stop slamming your motorcycle into gears.",
+      "visual_search": "motorcycle riding on scenic highway road view from behind"
+    }
+  ],
+  "description": "Learn the top three shifting mistakes beginners make on motorcycles and how to fix them quickly. Master smooth gear changes and protect your transmission with these essential riding tips.",
+  "tags": [
+    "biker tips",
+    "how to ride a motorcycle",
+    "motorcycle shifting",
+    "beginner biker",
+    "motorcycle mistakes",
+    "riding tips",
+    "bike tutorial",
+    "motorcycle gear",
+    "smooth shifting",
+    "rider advice",
+    "learn to ride",
+    "motorcycle basics"
+  ],
+  "hashtags": [
+    "#biker",
+    "#motorcycle",
+    "#ridingtips"
+  ],
+  "thumbnail_text": "STOP SHIFTING WRONG",
+  "why_it_will_work": "Leverages hot keywords like biker and bike with a proven 3-mistakes structure that drives high retention and replay loops.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-03T23:14:25.984338",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261203_231424_1/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261203_231424_1/thumbnail.jpg",
+  "duration_sec": 20.0,
+  "chapters": [],
+  "credits": [
+    "Video by Anastasia  Shuraeva on Pexels: https://www.pexels.com/video/close-up-shot-of-a-man-on-a-motorcycle-9606878/",
+    "Video by ROMAN ODINTSOV on Pexels: https://www.pexels.com/video/close-up-of-a-motorcycle-8745448/",
+    "Video by khezez  | خزاز on Pexels: https://www.pexels.com/video/close-up-of-motorcycle-headlight-and-rider-perspective-29977295/",
+    "Video by Abhishek Tanwar on Pexels: https://www.pexels.com/video/a-person-riding-a-motorcycle-on-the-road-15247315/",
+    "Video by Tom Shutkin on Pexels: https://www.pexels.com/video/pov-motorcycle-ride-through-sunny-city-street-41432162/",
+    "Video by Ebahir on Pexels: https://www.pexels.com/video/rider-on-scenic-country-road-in-summer-32544146/",
+    "Video by Thangaraj Nagercoil  Best Editor in The World on Pexels: https://www.pexels.com/video/motorcycle-riders-on-the-road-in-india-26812335/"
+  ],
+  "playlist": "Driving & Car Tips in 60 Seconds",
+  "youtube_id": "tuiP05dLnjQ",
+  "youtube_url": "https://youtu.be/tuiP05dLnjQ",
+  "uploaded_at": "2026-12-03T23:16:36",
+  "privacy_locked": false
+}
