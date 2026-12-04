@@ -1,0 +1,72 @@
+{
+  "title": "Why Your Car Has This Hidden Fuel Door Arrow",
+  "hook": "Stop guessing your gas side.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Stop guessing your gas side.",
+      "visual_search": "driver inside car dashboard gas gauge"
+    },
+    {
+      "section": "Explanation",
+      "narration": "That tiny arrow next to your fuel gauge reveals exactly which side your gas cap is on. Car manufacturers placed it there to prevent confusion at busy fuel stations.",
+      "visual_search": "close up of car fuel gauge with arrow icon"
+    },
+    {
+      "section": "Call to Action",
+      "narration": "Like if this helped, follow for daily driving tips. Did you notice your arrow? Comment yes or no.",
+      "visual_search": "person pumping gas at fuel station"
+    },
+    {
+      "section": "Loop",
+      "narration": "Next time you pull up...",
+      "visual_search": "car pulling up to gas pump"
+    }
+  ],
+  "description": "Learn the secret behind the tiny arrow on your car fuel gauge. This quick driving tip ensures you never pull up to the wrong side of the pump again.",
+  "tags": [
+    "driving tips for beginners",
+    "fuel gauge arrow",
+    "car hacks",
+    "driving tricks",
+    "gas station tips",
+    "car features",
+    "learn in 60 seconds",
+    "automotive education",
+    "driver guide",
+    "useful car facts"
+  ],
+  "hashtags": [
+    "#drivingtips",
+    "#carhacks",
+    "#driving"
+  ],
+  "thumbnail_text": "FUEL GAUGE SECRET",
+  "why_it_will_work": "Taps into practical everyday driving knowledge using our proven short-form educational style that viewers love to share.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Howto & Style",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-05T04:27:27.783083",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261205_042726_2/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261205_042726_2/thumbnail.jpg",
+  "duration_sec": 17.7,
+  "chapters": [],
+  "credits": [
+    "Video by Konstantin Mishchenko on Pexels: https://www.pexels.com/video/tachometer-gauge-of-a-car-5777431/",
+    "Video by Asiye Betül Dokuyucu on Pexels: https://www.pexels.com/video/close-up-of-car-speedometer-reaching-60-mph-36474529/",
+    "Video by khezez  | خزاز on Pexels: https://www.pexels.com/video/close-up-of-speedometer-with-illuminated-icons-35585184/",
+    "Video by Luca Dross on Pexels: https://www.pexels.com/video/snowy-night-at-illuminated-gas-station-35560146/",
+    "Video by Shruti Rai on Pexels: https://www.pexels.com/video/snowy-night-at-a-gas-station-in-winter-30001247/",
+    "Video by Allen Boguslavsky on Pexels: https://www.pexels.com/video/a-gas-station-with-a-car-parked-in-front-of-it-28501095/"
+  ],
+  "playlist": "Smart How-To Hacks",
+  "youtube_id": "Xzxxhc6w2ic",
+  "youtube_url": "https://youtu.be/Xzxxhc6w2ic",
+  "uploaded_at": "2026-12-05T04:28:59",
+  "privacy_locked": false
+}

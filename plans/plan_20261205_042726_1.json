@@ -1,0 +1,73 @@
+{
+  "title": "Why Your Car Has This Emergency Trunk Release",
+  "hook": "Never get locked inside your trunk.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Never get locked inside your trunk.",
+      "visual_search": "person closing car trunk dark garage"
+    },
+    {
+      "section": "Explanation",
+      "narration": "Every modern car features a glowing mechanical release handle hidden inside the trunk compartment. If power fails, pulling this illuminated glow-in-the-dark lever instantly opens the trunk lid from the inside.",
+      "visual_search": "glowing emergency trunk release handle close up"
+    },
+    {
+      "section": "Call to Action",
+      "narration": "Like if this helped, follow for daily driving tips. Did you know it was there? Comment yes or no.",
+      "visual_search": "driver pointing at car trunk button"
+    },
+    {
+      "section": "Loop",
+      "narration": "Check yours today because...",
+      "visual_search": "mechanic inspecting car trunk lock"
+    }
+  ],
+  "description": "Discover the hidden emergency trunk release mechanism built into modern cars. Learn how this safety feature works and where to find it so you are always prepared.",
+  "tags": [
+    "car safety",
+    "driving tips",
+    "emergency trunk release",
+    "car features",
+    "learn in 60 seconds",
+    "hidden car features",
+    "driver education",
+    "automotive tips",
+    "car hacks",
+    "safety features"
+  ],
+  "hashtags": [
+    "#carsafety",
+    "#drivingtips",
+    "#cartricks"
+  ],
+  "thumbnail_text": "HIDDEN TRUNK RELEASE",
+  "why_it_will_work": "Leverages our top-performing vehicle feature breakdown style, matching audience interest in lesser-known emergency car components.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-05T04:27:26.897210",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261205_042726_1/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261205_042726_1/thumbnail.jpg",
+  "duration_sec": 19.6,
+  "chapters": [],
+  "credits": [
+    "Video by Videas on Pexels: https://www.pexels.com/video/white-car-in-dimly-lit-parking-garage-35099109/",
+    "Video by Nazar Kharin on Pexels: https://www.pexels.com/video/close-up-of-dslr-camera-in-action-outdoors-28638048/",
+    "Video by Erik Mclean on Pexels: https://www.pexels.com/video/sleek-modern-car-door-close-up-41272385/",
+    "Video by Emirhan Emiroğlu on Pexels: https://www.pexels.com/video/hand-holding-handle-over-hair-13669151/",
+    "Video by khezez  | خزاز on Pexels: https://www.pexels.com/video/driver-inside-car-adjusting-mirror-during-daylight-35585187/",
+    "Video by khezez  | خزاز on Pexels: https://www.pexels.com/video/close-up-of-car-start-button-activation-35585186/",
+    "Video by Artem Podrez on Pexels: https://www.pexels.com/video/an-auto-mechanic-inspecting-a-car-engine-8987287/"
+  ],
+  "playlist": "Driving & Car Tips in 60 Seconds",
+  "youtube_id": "JlzjgUDSyT0",
+  "youtube_url": "https://youtu.be/JlzjgUDSyT0",
+  "uploaded_at": "2026-12-05T04:28:53",
+  "privacy_locked": false
+}
