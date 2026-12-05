@@ -1,0 +1,56 @@
+{
+  "title": "Stop Using Your Motorcycle Front Brake Like This (Part 1)",
+  "hook": "Stop slamming your front brake down.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Stop slamming your front brake down.",
+      "visual_search": "motorcycle front tire braking close up"
+    },
+    {
+      "section": "Explanation",
+      "narration": "Doing this on loose gravel instantly tucks your front wheel and causes a crash. Instead, apply progressive pressure to let weight transfer smoothly to the front tyre first.",
+      "visual_search": "motorcycle rider hand on front brake lever"
+    },
+    {
+      "section": "Call to Action",
+      "narration": "Follow so you don't miss Part 2!",
+      "visual_search": "motorcycle riding on open scenic road"
+    }
+  ],
+  "description": "Learn the proper technique for using your motorcycle front brake safely. Avoid sudden grabs that can wash out your front end on tricky road surfaces. Follow for daily riding tips and master your machine.",
+  "tags": [
+    "motorcycle tips",
+    "biker safety",
+    "riding a motorcycle",
+    "motorcycle braking",
+    "beginner biker",
+    "motorcycle skills",
+    "two wheels",
+    "riding tips",
+    "motorcycle training",
+    "street bike"
+  ],
+  "hashtags": [
+    "#motorcycle",
+    "#biker",
+    "#ridingtips"
+  ],
+  "thumbnail_text": "STOP BRAKING WRONG",
+  "why_it_will_work": "Leverages high-performing motorcycle beginner content on the channel, targeting the active search query for how to ride a motorcycle safely.",
+  "fact_check_notes": [],
+  "series": {
+    "name": "Front Brake Mastery",
+    "part": 1,
+    "next_part_idea": "How to balance front and rear braking forces in an emergency stop."
+  },
+  "category": "Autos & Vehicles",
+  "status": "draft",
+  "quality_problems": [
+    "script length 41 words (want 50-120)"
+  ],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-06T04:03:51.549506"
+}

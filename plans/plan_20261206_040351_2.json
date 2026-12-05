@@ -1,0 +1,73 @@
+{
+  "title": "3 Motorcycle Cornering Mistakes Every Beginner Makes",
+  "hook": "Stop looking down in corners.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Stop looking down in corners.",
+      "visual_search": "motorcycle rider helmet POV winding road"
+    },
+    {
+      "section": "Mistake 1",
+      "narration": "First, staring at the pavement right in front of your wheel freezes your steering. Look through the turn to where you want to go.",
+      "visual_search": "motorcycle turning through a sharp curve"
+    },
+    {
+      "section": "Mistake 2 & Fix",
+      "narration": "Second, chopping the throttle mid-turn makes the bike stand up. Keep a steady, maintenance throttle all the way through the curve.",
+      "visual_search": "motorcycle hand twisting throttle grip"
+    },
+    {
+      "section": "Outro",
+      "narration": "Like if this helped, follow for daily riding tips. Did you know this? Comment yes or no.",
+      "visual_search": "motorcycle riding into sunset"
+    }
+  ],
+  "description": "Avoid these common beginner motorcycle cornering mistakes to ride smoother and safer through every curve. Master target fixation and throttle control. Like and follow for more expert motorcycle tips.",
+  "tags": [
+    "motorcycle cornering",
+    "biker tips",
+    "motorcycle mistakes",
+    "learning to ride",
+    "motorcycle turning",
+    "beginner motorcycle",
+    "riding skills",
+    "moto safety",
+    "bike tips",
+    "two wheels"
+  ],
+  "hashtags": [
+    "#motorcycle",
+    "#biker",
+    "#riding"
+  ],
+  "thumbnail_text": "CORNERING MISTAKES",
+  "why_it_will_work": "Directly builds on the successful 'motorcycle turning mistakes' format that performs exceptionally well on the channel.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-06T04:03:52.200009",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261206_040351_2/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261206_040351_2/thumbnail.jpg",
+  "duration_sec": 18.9,
+  "chapters": [],
+  "credits": [
+    "Video by Tom Shutkin on Pexels: https://www.pexels.com/video/pov-motorcycle-ride-through-scenic-mountain-road-41432108/",
+    "Video by Ravi Kant on Pexels: https://www.pexels.com/video/a-motorcycle-is-driving-down-a-road-with-trees-in-the-background-28304681/",
+    "Video by Hasan basri Yentekün on Pexels: https://www.pexels.com/video/thrilling-motorcycle-ride-through-forest-bend-32729031/",
+    "Video by Anastasia  Shuraeva on Pexels: https://www.pexels.com/video/vertical-shot-of-a-man-fixing-the-throttle-of-a-motorcycle-9607091/",
+    "Video by cottonbro studio on Pexels: https://www.pexels.com/video/fixing-a-motorcycle-5199342/",
+    "Video by bayraktarart on Pexels: https://www.pexels.com/video/riding-a-motorcycle-on-an-empty-road-at-sunset-16512698/",
+    "Video by Tom Shutkin on Pexels: https://www.pexels.com/video/sunset-motorcycle-ride-through-countryside-41435268/"
+  ],
+  "playlist": "Driving & Car Tips in 60 Seconds",
+  "youtube_id": "7FAGqelBzvY",
+  "youtube_url": "https://youtu.be/7FAGqelBzvY",
+  "uploaded_at": "2026-12-06T04:05:17",
+  "privacy_locked": false
+}
