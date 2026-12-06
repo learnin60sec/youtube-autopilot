@@ -1,0 +1,143 @@
+{
+  "title": "Why Your Car Horn Sounds Two Different Tones",
+  "hook": "Imagine pressing your car horn right now and hearing a high-pitched bicycle bell instead of a powerful blast.",
+  "script": [
+    {
+      "section": "Intro",
+      "narration": "Imagine pressing your car horn right now and hearing a high-pitched bicycle bell instead of a powerful blast. That would definitely not get anyone's attention in traffic. Most drivers assume a car horn is just one single loud noise, but there is actually a precise engineering reason why almost every modern vehicle has two distinct horns hidden behind the front grille. By the end of this video, you will understand the exact physics behind why your steering wheel creates that specific two-tone chord. Plus, you will discover the clever safety design behind this setup that car manufacturers built to ensure your warning is heard immediately over highway noise. Let's break down how it actually works.",
+      "visual_search": "close up of person pressing car steering wheel horn"
+    },
+    {
+      "section": "The Dual-Tone Setup",
+      "narration": "If you looked behind the front bumper of most cars, you would find not one, but two separate metal disc horns. One is a high-note horn and the other is a low-note horn. Car manufacturers do not do this by accident. A single note can easily blend into city background noise like sirens, screeching tires, and loud construction. But the next detail surprises most people: combining two specific musical notes creates a distinct harmonic interval that instantly cuts through human distraction and grabs attention immediately. This clever blend of notes ensures pedestrians and other drivers hear you right away, no matter how loud the traffic gets. But have you ever wondered why giant semi trucks use a completely different system to make their unmistakable sound?",
+      "visual_search": "mechanic looking under car hood at horns"
+    },
+    {
+      "section": "The Physics of Sound",
+      "narration": "To understand why two horns sound better than one, we have to look at how sound waves move through the air. Sound is basically just air vibrating back and forth. When a low horn and a high horn beep at the same time, their sound waves crash into each other and overlap. This creates a specific musical combination that our ears instantly recognize as a warning. Instead of blending together into a pleasant, smooth chord, they create a noticeable clash in pitch. That slight tension is actually designed on purpose. It cuts right through the background noise of traffic, making sure pedestrians and other drivers look up immediately without being startled into a panic. If you're learning something, subscribe, it helps a lot. But what happens when you swap a regular car horn for the massive air horn on a semi truck?",
+      "visual_search": "sound wave graphic animation on dark background"
+    },
+    {
+      "section": "Why Semi Trucks Sound Different",
+      "narration": "Have you ever wondered why large commercial trucks sound so drastically different from passenger cars? While standard cars use electric disc horns, big rigs often rely on pneumatic air horns powered by compressed air tanks. These air horns operate at much lower, booming frequencies and reach massive decibel levels. They are specifically built this way to cut through loud highway noise and project sound across huge distances. This ensures that drivers in massive blind spots can actually hear the warning in time. But did you know that the actual button you press inside a modern car is hiding a surprising backup feature?",
+      "visual_search": "semi truck driving on highway with motion blur"
+    },
+    {
+      "section": "The Safety Design",
+      "narration": "Have you ever noticed how car horns always seem to be hidden away out of sight? The placement of your horn isn't random at all. Car makers carefully position them down low and facing forward, usually tucked safely behind the front bumper. This clever spot does two important jobs. First, it keeps the delicate electrical parts protected from flying road rocks, heavy rain, and mud splashing up from the street. But even better, being mounted close to the ground helps the sound waves bounce off the pavement. This creates a natural amplifier, pushing the blast of sound straight ahead right where you need it most on the road. It is a brilliant mix of vehicle protection and smart acoustics working together to keep you safe in traffic. But what if I told you that your car actually has a hidden second horn designed for a completely different reason?",
+      "visual_search": "car bumper detail shot in automotive workshop"
+    },
+    {
+      "section": "The Most Useful Secret",
+      "narration": "Now for the most useful trick you can actually use on the road. Most people panic in an emergency and slam their hand down on the steering wheel, holding the horn in one long, continuous blast. But human brains are surprisingly good at tuning out steady, background noises, like a constant highway hum or a single tone. Instead of a solid blast, try pulsing your horn in quick, sharp bursts. That sudden rhythm change and interruption in sound creates a fluctuating pattern that instantly cuts through distractions and grabs attention much faster. It gives drivers around you a clearer sense of urgency and direction. But did you know that your horn is actually legally required to meet a specific volume standard just to pass safety inspections? Let's take a look at how government regulations actually shape the noise your car makes every single day.",
+      "visual_search": "driver hands on steering wheel pressing horn"
+    },
+    {
+      "section": "Recap and Outro",
+      "narration": "To quickly recap what we covered today, your car actually uses two different horn tones playing together to create a balanced harmonic chord. This smart design helps your horn cut through loud traffic noise easily while grabbing everyone's attention right away for safety. It is just one of many clever engineering choices hidden in plain sight on your vehicle. Here is our question for you today: have you ever noticed a car horn that sounded completely different, like a classic musical tune or a loud European chime? Let us know in the comments below. If you enjoyed learning how everyday engineering works around us, you are going to love our other video about hidden car features playing on your screen right now. Go ahead and click that to keep learning, and make sure to subscribe to Learn in 60 Seconds for more quick breakdowns.",
+      "visual_search": "modern car driving on city street at dusk"
+    }
+  ],
+  "description": "Ever wondered why your car horn sounds the way it does? Discover the surprising acoustic physics and dual-tone engineering behind standard vehicle horns. Learn how car manufacturers design sound frequencies to maximize road safety.\n\nSubscribe to Learn in 60 Seconds for more quick automotive breakdowns.",
+  "tags": [
+    "car horn",
+    "how car horns work",
+    "car acoustics",
+    "vehicle engineering",
+    "driving tips",
+    "car features",
+    "automotive facts",
+    "how things work",
+    "car safety",
+    "dual tone horn"
+  ],
+  "hashtags": [
+    "#CarFacts",
+    "#Automotive",
+    "#LearnIn60Seconds"
+  ],
+  "thumbnail_text": "WHY HORNS SOUND LIKE THIS",
+  "why_it_will_work": "Ties into everyday driving observations and satisfies curiosity about common vehicle features, aligning well with successful automotive explainer formats.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "long",
+  "language": "English",
+  "created_at": "2026-12-07T04:05:33.440134",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261207_040524_1/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261207_040524_1/thumbnail.jpg",
+  "duration_sec": 294.5,
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Intro"
+    },
+    {
+      "t": 38,
+      "title": "The Dual-Tone Setup"
+    },
+    {
+      "t": 80,
+      "title": "The Physics of Sound"
+    },
+    {
+      "t": 125,
+      "title": "Why Semi Trucks Sound Different"
+    },
+    {
+      "t": 159,
+      "title": "The Safety Design"
+    },
+    {
+      "t": 204,
+      "title": "The Most Useful Secret"
+    },
+    {
+      "t": 251,
+      "title": "Recap and Outro"
+    }
+  ],
+  "credits": [
+    "Video by Dario Fernandez Ruz on Pexels: https://www.pexels.com/video/close-up-of-a-person-holding-steering-wheel-9130073/",
+    "Video by Nothing Ahead on Pexels: https://www.pexels.com/video/close-up-of-hand-on-car-steering-wheel-40304906/",
+    "Video by Salim Da on Pexels: https://www.pexels.com/video/close-up-of-car-steering-wheel-35351321/",
+    "Video by Erik Mclean on Pexels: https://www.pexels.com/video/a-person-is-driving-a-car-with-a-steering-wheel-16304650/",
+    "Video by Artem Podrez on Pexels: https://www.pexels.com/video/a-mechanic-looking-under-a-car-8987017/",
+    "Video by svetlana photographer on Pexels: https://www.pexels.com/video/mechanic-cleaning-hands-after-car-repair-33129175/",
+    "Video by Vitaliy  Izonin on Pexels: https://www.pexels.com/video/car-maintenance-with-open-hood-in-garage-32329376/",
+    "Video by Artem Podrez on Pexels: https://www.pexels.com/video/an-auto-mechanic-checking-the-engine-of-a-car-8986474/",
+    "Video by Vitaliy  Izonin on Pexels: https://www.pexels.com/video/mechanic-repairing-car-engine-in-workshop-32329382/",
+    "Video by Chandresh Uike on Pexels: https://www.pexels.com/video/animated-abstract-blue-glowing-line-particles-wave-dark-background-abstract-pattern-futuristic-hi-tech-particles-background-28561463/",
+    "Video by Nicola Narracci on Pexels: https://www.pexels.com/video/dynamic-glowing-sound-wave-animation-loop-34335936/",
+    "Video by Nicola Narracci on Pexels: https://www.pexels.com/video/abstract-moving-colorful-wave-animation-38725071/",
+    "Video by Anouk Bouchez on Pexels: https://www.pexels.com/video/dynamic-abstract-motion-lines-on-black-background-28825871/",
+    "Video by tunnel motions on Pexels: https://www.pexels.com/video/dynamic-countdown-animation-with-dark-theme-41419367/",
+    "Video by Alex Kad on Pexels: https://www.pexels.com/video/semi-truck-climbing-a-mountain-on-west-coast-in-oregon-18749847/",
+    "Video by EJ Merl on Pexels: https://www.pexels.com/video/a-semi-truck-is-driving-down-the-road-17899033/",
+    "Video by Altaf Shah on Pexels: https://www.pexels.com/video/night-highway-traffic-with-trucks-and-cars-40396433/",
+    "Video by K on Pexels: https://www.pexels.com/video/commercial-trucks-on-busy-highway-scene-32536402/",
+    "Video by Artem Podrez on Pexels: https://www.pexels.com/video/a-mechanic-looking-at-the-rear-bumper-of-a-car-8987063/",
+    "Video by Tima Miroshnichenko on Pexels: https://www.pexels.com/video/tracking-shot-of-the-front-end-of-a-sports-car-6872091/",
+    "Video by cottonbro studio on Pexels: https://www.pexels.com/video/detail-shot-of-a-mechanic-working-on-an-engine-7564885/",
+    "Video by Gaurav Kumar on Pexels: https://www.pexels.com/video/close-up-of-custom-car-in-parking-garage-30418724/",
+    "Video by Vitaliy  Izonin on Pexels: https://www.pexels.com/video/a-close-up-of-a-black-honda-car-with-its-hood-open-20693196/",
+    "Video by Михаил Косолапович on Pexels: https://www.pexels.com/video/hand-pressing-buttons-on-toyota-steering-wheel-11330932/",
+    "Video by utopia 36 on Pexels: https://www.pexels.com/video/female-hands-steering-peugeot-12769429/",
+    "Video by Anastasia  Shuraeva on Pexels: https://www.pexels.com/video/person-holding-a-steering-wheel-8033619/",
+    "Video by Bence Szemerey on Pexels: https://www.pexels.com/video/close-up-on-hands-driving-car-10579034/",
+    "Video by Thirdman on Pexels: https://www.pexels.com/video/a-person-holding-a-steering-wheel-6945116/",
+    "Video by CALI_ MEDIA _ on Pexels: https://www.pexels.com/video/bmw-m3-driving-on-scenic-street-at-dusk-30604039/",
+    "Video by Dhruv   Jangid on Pexels: https://www.pexels.com/video/driving-through-city-at-night-with-neon-lights-36518063/",
+    "Video by Paul Bill on Pexels: https://www.pexels.com/video/nighttime-city-street-with-moving-cars-36926091/",
+    "Video by Erik Mclean on Pexels: https://www.pexels.com/video/sports-car-at-night-13795953/",
+    "Video by Omzi 📸 on Pexels: https://www.pexels.com/video/black-and-white-scenic-drive-at-dusk-32118413/"
+  ],
+  "playlist": "Full Guides (Long Videos)",
+  "youtube_id": "wQJNhk1h-hI",
+  "youtube_url": "https://youtu.be/wQJNhk1h-hI",
+  "uploaded_at": "2026-12-07T04:14:44",
+  "privacy_locked": false
+}

@@ -1,0 +1,81 @@
+{
+  "title": "3 Steps to Properly Clean a Cast Iron Skillet Without Ruining It",
+  "hook": "Stop scrubbing your cast iron skillet.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Stop scrubbing your cast iron skillet.",
+      "visual_search": "dirty cast iron skillet kitchen sink"
+    },
+    {
+      "section": "Step 1",
+      "narration": "First, rinse the pan with warm water while it is still slightly warm, using a stiff brush instead of harsh soap.",
+      "visual_search": "washing cast iron pan warm water"
+    },
+    {
+      "section": "Step 2",
+      "narration": "Second, dry it completely on a warm stove burner to prevent moisture from causing rust.",
+      "visual_search": "cast iron skillet on stove burner"
+    },
+    {
+      "section": "Step 3",
+      "narration": "Third, rub a tiny drop of oil across the surface with a paper towel to protect the seasoning.",
+      "visual_search": "applying oil to cast iron skillet paper towel"
+    },
+    {
+      "section": "Call to action",
+      "narration": "Like if this helped, follow for daily life hacks. Do you use soap on yours? Comment yes or no.",
+      "visual_search": "clean shiny cast iron skillet"
+    }
+  ],
+  "description": "Learn how to clean a cast iron skillet the right way in three simple steps. Protect your cookware, prevent rust, and keep your seasoning intact without using harsh detergents. Follow Learn in 60 Seconds for quick daily tips.",
+  "tags": [
+    "cast iron skillet",
+    "how to clean cast iron",
+    "kitchen hacks",
+    "cooking tips",
+    "skillet care",
+    "cast iron seasoning",
+    "cleaning tips",
+    "home hacks",
+    "kitchen tools",
+    "easy cleaning",
+    "learn in 60 seconds"
+  ],
+  "hashtags": [
+    "#CastIron",
+    "#CleaningHacks",
+    "#KitchenTips"
+  ],
+  "thumbnail_text": "CLEAN CAST IRON RIGHT",
+  "why_it_will_work": "Taps into high-demand search volume for cleaning guides while using our proven 3-step format and strong negative-hook opening.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Howto & Style",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-07T04:05:19.156395",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261207_040518_1/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261207_040518_1/thumbnail.jpg",
+  "duration_sec": 23.5,
+  "chapters": [],
+  "credits": [
+    "Video by Gary  Barnes on Pexels: https://www.pexels.com/video/droplets-of-water-in-kitchen-sink-6247913/",
+    "Video by Evgenij Mikhailov on Pexels: https://www.pexels.com/video/chef-garnishing-grilled-meat-in-cast-iron-pan-34228455/",
+    "Video by Evgenij Mikhailov on Pexels: https://www.pexels.com/video/sizzling-steak-cooking-in-cast-iron-pan-34228462/",
+    "Video by setengah lima sore on Pexels: https://www.pexels.com/video/outdoor-campfire-cooking-with-cast-iron-pot-33601350/",
+    "Video by Kuiyibo Campos on Pexels: https://www.pexels.com/video/a-pan-on-a-gas-stove-with-a-frying-pan-18105249/",
+    "Video by Gary  Barnes on Pexels: https://www.pexels.com/video/person-pouring-oil-into-frying-pan-6247886/",
+    "Video by Kuiyibo Campos on Pexels: https://www.pexels.com/video/a-person-is-holding-a-piece-of-cheese-in-their-hand-28478271/",
+    "Video by Evgenij Mikhailov on Pexels: https://www.pexels.com/video/sizzling-barbecued-ribs-in-cast-iron-skillet-34228451/",
+    "Video by Nadin Sh on Pexels: https://www.pexels.com/video/outdoor-cooking-with-fresh-vegetables-in-skillet-32286889/"
+  ],
+  "playlist": "Smart How-To Hacks",
+  "youtube_id": "-0hpZMofhwk",
+  "youtube_url": "https://youtu.be/-0hpZMofhwk",
+  "uploaded_at": "2026-12-07T04:14:48",
+  "privacy_locked": false
+}

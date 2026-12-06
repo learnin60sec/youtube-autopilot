@@ -1,0 +1,57 @@
+{
+  "title": "Can You Pass This Quick Motorcycle Clutch Quiz?",
+  "hook": "Can you pass this clutch test?",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Can you pass this clutch test?",
+      "visual_search": "motorcycle rider hand on clutch lever"
+    },
+    {
+      "section": "Question",
+      "narration": "When coming to a sudden emergency stop on a motorcycle, should you pull the clutch in immediately? Think for a second.",
+      "visual_search": "motorcycle riding on open highway road"
+    },
+    {
+      "section": "Reveal",
+      "narration": "The answer is no. Pulling the clutch right away disconnects the engine, losing valuable engine braking power that helps you slow down faster.",
+      "visual_search": "motorcycle emergency stop braking"
+    },
+    {
+      "section": "Call to action",
+      "narration": "Like if you passed, follow for daily riding tips. Did you guess right? Comment yes or no.",
+      "visual_search": "motorcycle parked scenic view"
+    }
+  ],
+  "description": "Test your motorcycle knowledge with this quick safety quiz. Learn proper emergency braking techniques to ride safer and smarter every single day. Subscribe to Learn in 60 Seconds for fast, useful automotive tips.",
+  "tags": [
+    "motorcycle safety",
+    "motorcycle quiz",
+    "riding tips",
+    "motorcycle clutch",
+    "beginner biker",
+    "emergency braking",
+    "motorcycle skills",
+    "biker tips",
+    "moto safety",
+    "learn in 60 seconds"
+  ],
+  "hashtags": [
+    "#Motorcycle",
+    "#RidingTips",
+    "#BikerLife"
+  ],
+  "thumbnail_text": "PASS THIS QUIZ",
+  "why_it_will_work": "Leverages our best-performing category (Autos & Vehicles) and highly engaging quiz format that viewers love to comment on.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Autos & Vehicles",
+  "status": "draft",
+  "quality_problems": [
+    "fact-check: The claim that pulling the clutch immediately during a sudden emergency stop loses valuable engine braking power contradicts standard motorcycle safety courses (like MSF), which teach that pulling the clutch in simultaneously with the brakes prevents stalling and is standard emergency braking procedure."
+  ],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-07T04:05:19.850351"
+}
