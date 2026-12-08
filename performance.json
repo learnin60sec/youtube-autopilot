@@ -1,54 +1,69 @@
 {
-  "generated_at": "2026-12-06T22:35:12.161759+00:00",
-  "subscribers": 82,
-  "total_views": 97891,
-  "public_videos": 125,
-  "shorts_views_90_days": 88920,
+  "generated_at": "2026-12-08T04:45:39.940863+00:00",
+  "subscribers": 81,
+  "total_views": 98120,
+  "public_videos": 127,
+  "shorts_views_90_days": 89032,
   "best": [
     {
       "id": "7FAGqelBzvY",
       "title": "3 Motorcycle Cornering Mistakes Every Beginner Makes",
-      "views": 871,
+      "views": 948,
       "likes": 3,
       "comments": 0,
-      "age_days": 1.0,
-      "views_per_day": 871.0,
+      "age_days": 2.3,
+      "views_per_day": 420.0,
       "like_rate_pct": 0.3,
       "format": "short",
       "category": "Autos & Vehicles",
       "hook": "Stop looking down in corners.",
       "published": "2026-12-05T22:35:35+00:00",
-      "score": 29.56
+      "score": 26.39
     },
     {
       "id": "JlzjgUDSyT0",
       "title": "Why Your Car Has This Emergency Trunk Release",
-      "views": 970,
+      "views": 975,
       "likes": 7,
       "comments": 0,
-      "age_days": 2.0,
-      "views_per_day": 489.1,
+      "age_days": 3.2,
+      "views_per_day": 300.9,
       "like_rate_pct": 0.7,
       "format": "short",
       "category": "Autos & Vehicles",
       "hook": "Never get locked inside your trunk.",
       "published": "2026-12-04T22:59:15+00:00",
-      "score": 27.25
+      "score": 25.15
     },
     {
       "id": "tuiP05dLnjQ",
       "title": "3 Motorcycle Shifting Mistakes Every Beginner Makes",
-      "views": 1011,
+      "views": 1013,
       "likes": 12,
       "comments": 0,
-      "age_days": 3.2,
-      "views_per_day": 315.9,
+      "age_days": 4.5,
+      "views_per_day": 227.3,
       "like_rate_pct": 1.2,
       "format": "short",
       "category": "Autos & Vehicles",
       "hook": "Stop slamming your motorcycle into gears.",
       "published": "2026-12-03T17:46:54+00:00",
-      "score": 25.61
+      "score": 24.19
+    },
+    {
+      "id": "01Xm7Eq3mjI",
+      "title": "3 Motorcycle Turning Mistakes Every Beginner Makes",
+      "views": 8111,
+      "likes": 66,
+      "comments": 5,
+      "age_days": 66.5,
+      "views_per_day": 122.0,
+      "like_rate_pct": 0.8,
+      "format": "long",
+      "category": "Autos & Vehicles",
+      "hook": "If your motorcycle feels heavy and awkward every single time you try to navigate a curve, you are probably making one of three very common beginner mistakes.",
+      "published": "2026-10-02T16:39:22+00:00",
+      "score": 23.8
     },
     {
       "id": "SGhnS2NaV9E",
@@ -56,29 +71,14 @@
       "views": 957,
       "likes": 4,
       "comments": 0,
-      "age_days": 3.2,
-      "views_per_day": 299.1,
+      "age_days": 4.5,
+      "views_per_day": 214.7,
       "like_rate_pct": 0.4,
       "format": "short",
       "category": "Autos & Vehicles",
       "hook": "Never get trapped at the gas pump.",
       "published": "2026-12-03T17:47:05+00:00",
-      "score": 24.97
-    },
-    {
-      "id": "iq6_vMCasI8",
-      "title": "Why Your Car Has This Hidden Gas Cap Holder (Part 1)",
-      "views": 1012,
-      "likes": 5,
-      "comments": 0,
-      "age_days": 4.4,
-      "views_per_day": 231.5,
-      "like_rate_pct": 0.5,
-      "format": "short",
-      "category": "Autos & Vehicles",
-      "hook": "Stop losing your gas cap.",
-      "published": "2026-12-02T13:41:22+00:00",
-      "score": 23.91
+      "score": 23.54
     }
   ],
   "worst": [
@@ -88,7 +88,7 @@
       "views": 7,
       "likes": 0,
       "comments": 0,
-      "age_days": 38.1,
+      "age_days": 39.3,
       "views_per_day": 0.2,
       "like_rate_pct": 0.0,
       "format": "long",
@@ -103,7 +103,7 @@
       "views": 12,
       "likes": 0,
       "comments": 0,
-      "age_days": 67.2,
+      "age_days": 68.5,
       "views_per_day": 0.2,
       "like_rate_pct": 0.0,
       "format": "short",
@@ -118,7 +118,7 @@
       "views": 6,
       "likes": 0,
       "comments": 0,
-      "age_days": 40.1,
+      "age_days": 41.3,
       "views_per_day": 0.1,
       "like_rate_pct": 0.0,
       "format": "long",
@@ -129,28 +129,28 @@
     }
   ],
   "category_views_per_day": {
-    "Autos & Vehicles": 48.5,
-    "Howto & Style": 30.5,
-    "Science & Technology": 6.4,
+    "Autos & Vehicles": 38.3,
+    "Howto & Style": 25.7,
+    "Science & Technology": 6.3,
     "Education": 0.5
   },
   "category_video_counts": {
-    "Autos & Vehicles": 114,
-    "Howto & Style": 7,
+    "Autos & Vehicles": 115,
+    "Howto & Style": 8,
     "Science & Technology": 3,
     "Education": 1
   },
   "retention": {
-    "avg_view_pct_shorts": 69.4,
-    "avg_view_pct_long": 45.7,
-    "long_watch_hours_90d": 154.1,
+    "avg_view_pct_shorts": 69.9,
+    "avg_view_pct_long": 45.6,
+    "long_watch_hours_90d": 159.9,
     "tips": [
       "Shorts are watched less than 70%: cut words, get to the point faster, keep Shorts nearer 20-30 seconds."
     ],
     "best_for_subscribers": [
       {
         "title": "3 Motorcycle Turning Mistakes Every Beginner Makes",
-        "subscribers": 30
+        "subscribers": 31
       },
       {
         "title": "Stop Doing This When Driving Over Potholes",

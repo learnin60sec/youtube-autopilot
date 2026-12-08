@@ -1,0 +1,58 @@
+{
+  "title": "Why Your Car Has This Hidden Horn Fuse (Part 1)",
+  "hook": "Stop honking your horn when it breaks.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Stop honking your horn when it breaks.",
+      "visual_search": "driver pressing steering wheel horn frustration"
+    },
+    {
+      "section": "Explanation",
+      "narration": "Before you buy a new steering wheel assembly, check your under-hood fuse box. That sudden silence usually means a burnt-out relay or a blown circuit protecting the loud membrane from electrical surges.",
+      "visual_search": "automotive fuse box open close up"
+    },
+    {
+      "section": "Call to action and loop",
+      "narration": "Like if this helped, follow for daily driving tips. Did you know this? Comment yes or no. So always stop honking your horn when it breaks.",
+      "visual_search": "mechanic checking car fuses with flashlight"
+    }
+  ],
+  "description": "Discover why your car horn suddenly stops working and how to check the simple fuse box fix before spending money at the mechanic shop. Master basic automotive maintenance in seconds with our quick guide.\n\nLearn in 60 Seconds brings you fast, practical car tips every single day. Hit follow so you never miss a trick to keep your vehicle running smoothly.",
+  "tags": [
+    "car horn not working",
+    "car fuse box",
+    "how to fix car horn",
+    "car maintenance for beginners",
+    "driving tips",
+    "auto repair tips",
+    "car troubleshooting",
+    "under hood fuse box",
+    "fix car horn yourself",
+    "learn in 60 seconds",
+    "automotive basics",
+    "car electrical fix"
+  ],
+  "hashtags": [
+    "#cartips",
+    "#mechanic",
+    "#diy"
+  ],
+  "thumbnail_text": "FIX DEAD HORN FAST",
+  "why_it_will_work": "Builds on high-intent search traffic for basic automotive troubleshooting and quick maintenance hacks that save money.",
+  "fact_check_notes": [],
+  "series": {
+    "name": "Car Horn Fixes",
+    "part": 1,
+    "next_part_idea": "How to replace the actual horn relay switch under the hood"
+  },
+  "category": "Autos & Vehicles",
+  "status": "draft",
+  "quality_problems": [
+    "fact-check: Steering wheel assemblies are rarely replaced just for a horn failure; Horns use diaphragms, not 'loud membranes'; The script repeats confusing and contradictory instructions about honking a broken horn"
+  ],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-08T10:15:51.074330"
+}
