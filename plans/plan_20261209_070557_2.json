@@ -1,0 +1,76 @@
+{
+  "title": "How to Clean Your Airfryer Basket in Seconds",
+  "hook": "Stop scrubbing your airfryer basket endlessly.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Stop scrubbing your airfryer basket endlessly.",
+      "visual_search": "dirty airfryer basket kitchen"
+    },
+    {
+      "section": "Body",
+      "narration": "People think you need heavy metal scouring pads to get rid of baked-on grease. Instead, pour in hot water and a single dishwasher tablet, then let it sit for ten minutes. The enzymes lift stuck food completely off without scratching the non-stick coating.",
+      "visual_search": "pouring hot water into kitchen appliance"
+    },
+    {
+      "section": "Call to Action",
+      "narration": "Like if this helped, follow for daily home tips. Did you know this trick? Comment yes or no.",
+      "visual_search": "clean sparkling kitchen counter"
+    },
+    {
+      "section": "Loop",
+      "narration": "Cleaning takes zero effort when...",
+      "visual_search": "rinsing clean kitchen basket"
+    }
+  ],
+  "description": "Learn the easiest way to clean stubborn grease off your airfryer basket without ruining the non-stick surface. Simple home hacks save time and effort every single day. Subscribe for more quick how-to guides.",
+  "tags": [
+    "how to clean",
+    "life hacks for home",
+    "life hacks & tips",
+    "kitchen cleaning hacks",
+    "airfryer cleaning",
+    "easy cleaning tips",
+    "home maintenance",
+    "quick cleaning tricks",
+    "household tips",
+    "cleaning guide",
+    "time saving hacks",
+    "kitchen tricks"
+  ],
+  "hashtags": [
+    "#cleaninghacks",
+    "#homehacks",
+    "#lifehacks"
+  ],
+  "thumbnail_text": "STOP SCRUBBING",
+  "why_it_will_work": "Taps into the massive Howto & Style search volume for quick cleaning solutions that save time.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Howto & Style",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-09T07:05:59.053231",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261209_070557_2/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261209_070557_2/thumbnail.jpg",
+  "duration_sec": 22.8,
+  "chapters": [],
+  "credits": [
+    "Video by Thirdman on Pexels: https://www.pexels.com/video/a-woman-placing-fruits-in-a-woven-basket-on-a-kitchen-counter-top-7217939/",
+    "Video by Gary  Barnes on Pexels: https://www.pexels.com/video/droplets-of-water-in-kitchen-sink-6247913/",
+    "Video by Çağrı KANMAZ on Pexels: https://www.pexels.com/video/pouring-water-into-coffee-maker-27938487/",
+    "Video by cottonbro studio on Pexels: https://www.pexels.com/video/a-woman-pouring-hot-water-in-a-pour-over-coffemaker-7418648/",
+    "Video by Anna Pou on Pexels: https://www.pexels.com/video/a-woman-pouring-hot-water-on-the-teapot-8295360/",
+    "Video by Ron Lach on Pexels: https://www.pexels.com/video/a-person-organizing-a-kitchen-counter-10568459/",
+    "Video by Andrés Camacho on Pexels: https://www.pexels.com/video/modern-kitchen-counter-with-appliances-and-faucet-34822125/",
+    "Video by Sergei Starostin on Pexels: https://www.pexels.com/video/rinsing-peeled-potatoes-in-kitchen-sink-39564564/"
+  ],
+  "playlist": "Smart How-To Hacks",
+  "youtube_id": "ThafWjKYMlc",
+  "youtube_url": "https://youtu.be/ThafWjKYMlc",
+  "uploaded_at": "2026-12-09T07:16:09",
+  "privacy_locked": false
+}

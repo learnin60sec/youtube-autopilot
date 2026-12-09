@@ -1,0 +1,59 @@
+{
+  "title": "Why Your Car Has This Secret Under-Dash Hook",
+  "hook": "Never hang your coat right there.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Never hang your coat right there.",
+      "visual_search": "driver interior car view close up"
+    },
+    {
+      "section": "Body",
+      "narration": "Most drivers think those small plastic hooks near the floor or under the dashboard are meant for shopping bags. They are actually emergency routing clips for loose floor mats. If your mat slides forward, it can trap your accelerator pedal down. Snapping the mat into this hidden clip locks it safely in place.",
+      "visual_search": "car floor mat pedal footwell"
+    },
+    {
+      "section": "Call to Action",
+      "narration": "Like if this helped, follow for daily driving tips. Is your mat secured? Comment yes or no.",
+      "visual_search": "car dashboard steering wheel closeup"
+    },
+    {
+      "section": "Loop",
+      "narration": "Checking this takes seconds, which is why...",
+      "visual_search": "person checking car interior"
+    }
+  ],
+  "description": "Discover the hidden purpose of those little clips under your car dashboard. Learning basic car safety features can prevent dangerous accelerator jams and keep you safe on the road. Subscribe for more quick driving tips.",
+  "tags": [
+    "driving tips for beginners",
+    "driving tips and tricks",
+    "car safety features",
+    "hidden car features",
+    "car hacks",
+    "driver safety",
+    "new driver tips",
+    "auto advice",
+    "car maintenance",
+    "vehicle secrets",
+    "driving 101",
+    "learn to drive"
+  ],
+  "hashtags": [
+    "#cartips",
+    "#drivingtips",
+    "#carhacks"
+  ],
+  "thumbnail_text": "SECRET FLOOR CLIP",
+  "why_it_will_work": "Leverages the proven high-performing 'Why your car has this...' vehicle feature format that viewers love on this channel.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Autos & Vehicles",
+  "status": "draft",
+  "quality_problems": [
+    "fact-check: Car dashboards do not feature 'secret under-dash hooks' for routing floor mats near the floor or under the dashboard as described.; Floor mat retention hooks are typically located on the vehicle floor carpet, not as hanging hooks under the dashboard."
+  ],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-09T07:05:58.569646"
+}
