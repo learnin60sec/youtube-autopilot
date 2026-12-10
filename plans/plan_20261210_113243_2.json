@@ -1,0 +1,80 @@
+{
+  "title": "How to Parallel Park in 3 Easy Steps",
+  "hook": "Parallel parking is easier than you think.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Parallel parking is easier than you think.",
+      "visual_search": "car parallel parking narrow space city street"
+    },
+    {
+      "section": "Body",
+      "narration": "First, pull up parallel to the car next to you, about two feet away. Second, reverse straight back until your rear bumper aligns with theirs, then turn your wheel all the way. Third, once your car hits a forty-five degree angle, straighten the wheel, then cut it the opposite way to slide right in.",
+      "visual_search": "overhead drone view car parallel parking successfully"
+    },
+    {
+      "section": "Call to Action",
+      "narration": "Like if this helped, follow for daily driving tips.",
+      "visual_search": "hand tapping subscribe button on phone screen"
+    },
+    {
+      "section": "Question",
+      "narration": "Do you hate parallel parking? Comment yes or no.",
+      "visual_search": "stressed driver holding steering wheel looking back"
+    },
+    {
+      "section": "Loop",
+      "narration": "Parallel parking is easier than you think",
+      "visual_search": "clean car parked perfectly on city curb"
+    }
+  ],
+  "description": "Master parallel parking in three simple steps. Quick, clear instructions designed for new drivers to park with confidence every single time.",
+  "tags": [
+    "driving tips parking",
+    "driving tips for beginners",
+    "how to parallel park",
+    "driving tips and tricks",
+    "parking tutorial",
+    "new driver tips",
+    "driving lessons",
+    "car parking",
+    "easy parallel parking",
+    "driving guide"
+  ],
+  "hashtags": [
+    "#parallelparking",
+    "#drivingtips",
+    "#cartips"
+  ],
+  "thumbnail_text": "PARK IN 3 STEPS",
+  "why_it_will_work": "Answers a high-volume search query directly with a clean 3-step format tailored for short-form retention.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-10T11:32:44.475894",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261210_113243_2/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261210_113243_2/thumbnail.jpg",
+  "duration_sec": 25.6,
+  "chapters": [],
+  "credits": [
+    "Video by Orhan Pergel on Pexels: https://www.pexels.com/video/a-city-street-with-a-car-driving-down-it-27257953/",
+    "Video by Ricky Esquivel on Pexels: https://www.pexels.com/video/a-car-parked-on-the-side-of-an-elevated-narrow-road-3109516/",
+    "Video by Mahmut Yılmaz on Pexels: https://www.pexels.com/video/aerial-view-of-car-lot-in-autumn-39445420/",
+    "Video by David Pickup |  Advertising & Marketing  🇬🇧 on Pexels: https://www.pexels.com/video/aerial-view-of-busy-parking-lot-and-shopping-area-30446711/",
+    "Video by David Pickup |  Advertising & Marketing  🇬🇧 on Pexels: https://www.pexels.com/video/aerial-view-of-busy-urban-parking-lot-33610563/",
+    "Video by Hamza Awan on Pexels: https://www.pexels.com/video/aerial-view-of-busy-parking-lot-with-moving-vehicles-40242636/",
+    "Video by RDNE Stock project on Pexels: https://www.pexels.com/video/close-up-on-man-hand-scrolling-phone-gallery-10374888/",
+    "Video by Erik Mclean on Pexels: https://www.pexels.com/video/hands-on-hyundai-steering-wheel-13675325/",
+    "Video by paashuu on Pexels: https://www.pexels.com/video/a-green-car-parked-in-a-parking-lot-16000243/"
+  ],
+  "playlist": "Driving & Car Tips in 60 Seconds",
+  "youtube_id": "aoKv7L0rtYY",
+  "youtube_url": "https://youtu.be/aoKv7L0rtYY",
+  "uploaded_at": "2026-12-10T11:34:55",
+  "privacy_locked": false
+}
