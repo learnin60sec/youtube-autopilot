@@ -1,0 +1,52 @@
+{
+  "title": "Why Your Car Has This Secret Headrest Metal Spike",
+  "hook": "Never throw away your car headrest.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Never throw away your car headrest.",
+      "visual_search": "pulling car seat headrest out close up"
+    },
+    {
+      "section": "Explanation",
+      "narration": "If your car ever sinks underwater or catches fire, pull it completely out. The sharp steel posts are engineered to easily smash side windows when leverage fails.",
+      "visual_search": "car window breaking emergency tool view"
+    },
+    {
+      "section": "CTA",
+      "narration": "Like if this helped, follow for daily driving tips. Have you tried this? Comment below.",
+      "visual_search": "driver adjusting car seat safely"
+    }
+  ],
+  "description": "Did you know the metal posts on your car headrest have a life-saving emergency purpose? Watch to learn how to use them if you ever need to escape a locked vehicle.\n\nLearn in 60 Seconds gives you fast, practical car safety facts.",
+  "tags": [
+    "driving tips",
+    "car safety hacks",
+    "emergency escape",
+    "new driver tips",
+    "car features",
+    "hidden car features",
+    "driving tips for beginners",
+    "car safety",
+    "autos",
+    "vehicles"
+  ],
+  "hashtags": [
+    "#carsafety",
+    "#drivinghacks",
+    "#autos"
+  ],
+  "thumbnail_text": "HIDDEN ESCAPE TOOL",
+  "why_it_will_work": "Uses the surprising fact style which consistently captures viewer curiosity and drives high retention.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Autos & Vehicles",
+  "status": "draft",
+  "quality_problems": [
+    "script length 48 words (want 50-120)"
+  ],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-12T13:29:04.427237"
+}

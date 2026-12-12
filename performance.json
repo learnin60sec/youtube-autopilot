@@ -1,69 +1,69 @@
 {
-  "generated_at": "2026-12-11T07:53:32.666787+00:00",
-  "subscribers": 86,
-  "total_views": 101586,
-  "public_videos": 132,
-  "shorts_views_90_days": 91182,
+  "generated_at": "2026-12-12T07:58:57.851038+00:00",
+  "subscribers": 90,
+  "total_views": 102452,
+  "public_videos": 135,
+  "shorts_views_90_days": 91302,
   "best": [
     {
       "id": "RXP9b8pd7ME",
       "title": "3 Steering Wheel Mistakes Every Beginner Makes (Part 1)",
-      "views": 924,
+      "views": 921,
       "likes": 2,
       "comments": 0,
-      "age_days": 1.1,
-      "views_per_day": 859.4,
+      "age_days": 2.1,
+      "views_per_day": 443.0,
       "like_rate_pct": 0.2,
       "format": "short",
       "category": "Autos & Vehicles",
       "hook": "Stop crossing your arms while steering.",
       "published": "2026-12-10T06:05:14+00:00",
-      "score": 29.45
+      "score": 26.57
     },
     {
       "id": "ThafWjKYMlc",
       "title": "How to Clean Your Airfryer Basket in Seconds",
-      "views": 889,
+      "views": 891,
       "likes": 1,
       "comments": 0,
-      "age_days": 2.3,
-      "views_per_day": 394.2,
+      "age_days": 3.3,
+      "views_per_day": 273.4,
       "like_rate_pct": 0.1,
       "format": "short",
       "category": "Howto & Style",
       "hook": "Stop scrubbing your airfryer basket endlessly.",
       "published": "2026-12-09T01:46:19+00:00",
-      "score": 26.02
+      "score": 24.43
     },
     {
       "id": "k8nCLKk046U",
       "title": "What Happens If You Drive With a Loose Gas Cap",
-      "views": 943,
+      "views": 947,
       "likes": 6,
       "comments": 0,
-      "age_days": 3.1,
-      "views_per_day": 301.3,
+      "age_days": 4.1,
+      "views_per_day": 229.1,
       "like_rate_pct": 0.6,
       "format": "short",
       "category": "Autos & Vehicles",
       "hook": "Never ignore that check engine light.",
       "published": "2026-12-08T04:47:09+00:00",
-      "score": 25.1
+      "score": 23.92
     },
     {
       "id": "01Xm7Eq3mjI",
       "title": "3 Motorcycle Turning Mistakes Every Beginner Makes",
-      "views": 8642,
-      "likes": 68,
+      "views": 8787,
+      "likes": 70,
       "comments": 5,
-      "age_days": 69.6,
-      "views_per_day": 124.1,
+      "age_days": 70.6,
+      "views_per_day": 124.4,
       "like_rate_pct": 0.8,
       "format": "long",
       "category": "Autos & Vehicles",
       "hook": "If your motorcycle feels heavy and awkward every single time you try to navigate a curve, you are probably making one of three very common beginner mistakes.",
       "published": "2026-10-02T16:39:22+00:00",
-      "score": 23.87
+      "score": 23.88
     },
     {
       "id": "7FAGqelBzvY",
@@ -71,14 +71,14 @@
       "views": 953,
       "likes": 3,
       "comments": 0,
-      "age_days": 5.4,
-      "views_per_day": 176.9,
+      "age_days": 6.4,
+      "views_per_day": 149.1,
       "like_rate_pct": 0.3,
       "format": "short",
       "category": "Autos & Vehicles",
       "hook": "Stop looking down in corners.",
       "published": "2026-12-05T22:35:35+00:00",
-      "score": 22.65
+      "score": 21.91
     }
   ],
   "worst": [
@@ -88,7 +88,7 @@
       "views": 7,
       "likes": 0,
       "comments": 0,
-      "age_days": 42.5,
+      "age_days": 43.5,
       "views_per_day": 0.2,
       "like_rate_pct": 0.0,
       "format": "long",
@@ -103,7 +103,7 @@
       "views": 12,
       "likes": 0,
       "comments": 0,
-      "age_days": 71.6,
+      "age_days": 72.6,
       "views_per_day": 0.2,
       "like_rate_pct": 0.0,
       "format": "short",
@@ -118,7 +118,7 @@
       "views": 6,
       "likes": 0,
       "comments": 0,
-      "age_days": 44.5,
+      "age_days": 45.5,
       "views_per_day": 0.1,
       "like_rate_pct": 0.0,
       "format": "long",
@@ -129,24 +129,22 @@
     }
   ],
   "category_views_per_day": {
-    "Autos & Vehicles": 38.8,
-    "Howto & Style": 68.7,
-    "Science & Technology": 6.0,
+    "Autos & Vehicles": 33.3,
+    "Howto & Style": 53.5,
+    "Science & Technology": 5.9,
     "Education": 0.5
   },
   "category_video_counts": {
-    "Autos & Vehicles": 119,
+    "Autos & Vehicles": 122,
     "Howto & Style": 9,
     "Science & Technology": 3,
     "Education": 1
   },
   "retention": {
-    "avg_view_pct_shorts": 69.7,
+    "avg_view_pct_shorts": 70.1,
     "avg_view_pct_long": 45.4,
-    "long_watch_hours_90d": 170.6,
-    "tips": [
-      "Shorts are watched less than 70%: cut words, get to the point faster, keep Shorts nearer 20-30 seconds."
-    ],
+    "long_watch_hours_90d": 173.9,
+    "tips": [],
     "best_for_subscribers": [
       {
         "title": "3 Motorcycle Turning Mistakes Every Beginner Makes",
@@ -161,7 +159,7 @@
         "subscribers": 3
       },
       {
-        "title": "eoRCImVDGyg",
+        "title": "Stop Using Your Engine Brake Like This (Part 2)",
         "subscribers": 3
       },
       {

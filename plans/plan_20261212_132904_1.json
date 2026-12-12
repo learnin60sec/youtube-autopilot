@@ -1,0 +1,56 @@
+{
+  "title": "What Happens If You Rest Your Hand on the Gear Shifter (Part 1)",
+  "hook": "Stop resting your hand on the shifter.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Stop resting your hand on the shifter.",
+      "visual_search": "driver hand resting on manual gear stick close up"
+    },
+    {
+      "section": "Explanation",
+      "narration": "That tiny weight pushes internal selector forks against rotating collars. Over time, it causes constant metal friction and wears down your transmission synchros.",
+      "visual_search": "car manual transmission gears mechanical inside view"
+    },
+    {
+      "section": "CTA",
+      "narration": "Like if this helped, follow for daily driving tips. Did you know this? Comment yes or no.",
+      "visual_search": "hands on steering wheel driving POV"
+    }
+  ],
+  "description": "Stop resting your hand on your car's gear shifter! This common beginner driving habit causes premature internal transmission wear. Learn how simple changes protect your vehicle.\n\nSubscribe to Learn in 60 Seconds for quick, actionable driving tips and car maintenance tricks.",
+  "tags": [
+    "driving tips for beginners",
+    "driving tips",
+    "manual car driving",
+    "car maintenance mistakes",
+    "how to drive manual",
+    "driving tricks",
+    "car tips",
+    "new driver advice",
+    "transmission care",
+    "learn to drive"
+  ],
+  "hashtags": [
+    "#drivingtips",
+    "#carmaintenance",
+    "#manual"
+  ],
+  "thumbnail_text": "STOP DOING THIS",
+  "why_it_will_work": "Leverages the high-performing 'What Happens If' style combined with essential driving tips for beginners.",
+  "fact_check_notes": [],
+  "series": {
+    "name": "Gear Shifter Habits",
+    "part": 1,
+    "next_part_idea": "Why you should never leave your car in gear at a long red light."
+  },
+  "category": "Autos & Vehicles",
+  "status": "draft",
+  "quality_problems": [
+    "script length 47 words (want 50-120)"
+  ],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-12T13:29:04.426979"
+}
