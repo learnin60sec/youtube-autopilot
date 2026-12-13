@@ -1,0 +1,75 @@
+{
+  "title": "3 Highway Merging Mistakes Every Beginner Makes",
+  "hook": "Most drivers mess up highway merging.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Most drivers mess up highway merging.",
+      "visual_search": "car merging onto busy highway dashcam"
+    },
+    {
+      "section": "Body",
+      "narration": "Here are three merging mistakes. First, stopping on the ramp instead of matching highway speed. Second, looking in your side mirror instead of turning your head to check your blind spot. Third, waiting until the very end of the lane to force your way in. Match traffic speed early, check your blind spot directly, and merge smoothly.",
+      "visual_search": "driver checking blind spot before lane change"
+    },
+    {
+      "section": "Call to Action",
+      "narration": "Like if this helped, follow for daily driving tips. Which mistake do you see most? Comment below.",
+      "visual_search": "highway traffic flowing smoothly drone shot"
+    },
+    {
+      "section": "Loop",
+      "narration": "Because most drivers mess up highway merging.",
+      "visual_search": "car entering freeway slip road"
+    }
+  ],
+  "description": "Avoid dangerous highway merging mistakes with these quick driving tips for beginners. Learn how to merge safely and smoothly every time you hit the freeway.",
+  "tags": [
+    "driving tips for new drivers",
+    "highway merging",
+    "driving tips",
+    "beginner driver",
+    "driving lessons",
+    "safe driving",
+    "driving guide",
+    "road safety",
+    "car tips",
+    "driving skills"
+  ],
+  "hashtags": [
+    "#newdriver",
+    "#drivingtips",
+    "#roadsafety"
+  ],
+  "thumbnail_text": "MERGING MISTAKES",
+  "why_it_will_work": "Builds directly on the successful 3-mistakes format that consistently drives high viewer retention on the channel.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Howto & Style",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-13T11:41:37.641200",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261213_114136_2/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261213_114136_2/thumbnail.jpg",
+  "duration_sec": 26.9,
+  "chapters": [],
+  "credits": [
+    "Video by Sururi Ballıdağ Director on Pexels: https://www.pexels.com/video/busy-city-highway-with-heavy-traffic-flow-37684403/",
+    "Video by Kuiyibo Campos on Pexels: https://www.pexels.com/video/aerial-view-of-busy-urban-highway-traffic-40458400/",
+    "Video by Airam Dato-on on Pexels: https://www.pexels.com/video/woman-looking-into-rear-view-mirror-in-car-33067604/",
+    "Video by K on Pexels: https://www.pexels.com/video/dynamic-drive-on-sunny-city-road-29142341/",
+    "Video by Gustavo Fring on Pexels: https://www.pexels.com/video/a-woman-and-a-man-talking-inside-a-car-6817082/",
+    "Video by Ron Lach on Pexels: https://www.pexels.com/video/a-teen-boy-starting-a-car-9518354/",
+    "Video by Shafiq 🇺🇸 on Pexels: https://www.pexels.com/video/drone-aerial-view-of-california-highway-30676135/",
+    "Video by David Pickup |  Advertising & Marketing  🇬🇧 on Pexels: https://www.pexels.com/video/aerial-highway-traffic-scene-in-countryside-33635214/",
+    "Video by Altaf Shah on Pexels: https://www.pexels.com/video/black-car-driving-on-highway-in-b-w-37184124/"
+  ],
+  "playlist": "Smart How-To Hacks",
+  "youtube_id": "dhyTaPKEnr4",
+  "youtube_url": "https://youtu.be/dhyTaPKEnr4",
+  "uploaded_at": "2026-12-13T11:44:02",
+  "privacy_locked": false
+}

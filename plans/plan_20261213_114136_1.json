@@ -1,0 +1,75 @@
+{
+  "title": "Stop Wrecking Your Tires On Speed Bumps",
+  "hook": "Stop slamming your brakes on speed bumps.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Stop slamming your brakes on speed bumps.",
+      "visual_search": "car hitting speed bump dashboard view"
+    },
+    {
+      "section": "Body",
+      "narration": "Myth: holding the brake pedal down as you cross protects your suspension. Fact: braking compresses your front suspension right when it needs to absorb the bump, doubling the impact force. Let off the brake completely just before your tires hit. This lets your suspension move freely and keeps your car smooth.",
+      "visual_search": "car suspension working close up"
+    },
+    {
+      "section": "Call to Action",
+      "narration": "Like if this helped, follow for daily driving tips. Did you know this? Comment yes or no.",
+      "visual_search": "hands driving steering wheel close up"
+    },
+    {
+      "section": "Loop",
+      "narration": "So remember, stop slamming your brakes on speed bumps.",
+      "visual_search": "car driving over speed bump street level"
+    }
+  ],
+  "description": "Learn the right way to drive over speed bumps without ruining your car suspension. Most drivers brake at the wrong time and damage their front end. Watch to learn this essential beginner driving tip.",
+  "tags": [
+    "driving tips for beginners",
+    "driving tips",
+    "car maintenance",
+    "beginner driver",
+    "driving hacks",
+    "car tips",
+    "smooth driving",
+    "driving advice",
+    "new driver help",
+    "vehicle care"
+  ],
+  "hashtags": [
+    "#drivingtips",
+    "#cartips",
+    "#beginnerdriver"
+  ],
+  "thumbnail_text": "STOP BRAKING HERE",
+  "why_it_will_work": "Leverages the high-performing beginner driving topic area with a strong Myth vs Fact structure that corrects a universal daily driving habit.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-13T11:41:37.114423",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261213_114136_1/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261213_114136_1/thumbnail.jpg",
+  "duration_sec": 26.0,
+  "chapters": [],
+  "credits": [
+    "Video by Dr. Mohammad  Hoque on Pexels: https://www.pexels.com/video/car-dashboard-speedometer-with-cloudy-sky-view-29492584/",
+    "Video by Airam Dato-on on Pexels: https://www.pexels.com/video/in-car-view-of-city-drive-experience-36067574/",
+    "Video by Alex Vo on Pexels: https://www.pexels.com/video/close-up-of-car-wheel-on-hydraulic-lift-40308617/",
+    "Video by Erik Mclean on Pexels: https://www.pexels.com/video/close-up-of-car-brake-system-repair-41120510/",
+    "Video by Alex Vo on Pexels: https://www.pexels.com/video/black-suv-wheel-rotation-close-up-indoors-40308615/",
+    "Video by Erik Mclean on Pexels: https://www.pexels.com/video/close-up-of-automotive-repair-using-power-tool-41120486/",
+    "Video by Erik Mclean on Pexels: https://www.pexels.com/video/close-up-of-steering-wheel-grip-40345334/",
+    "Video by Furkan Elveren on Pexels: https://www.pexels.com/video/a-person-is-driving-a-car-with-their-hands-on-the-steering-wheel-27445075/",
+    "Video by Oleksii Mamchenko on Pexels: https://www.pexels.com/video/red-sports-car-driving-through-suburban-street-39306088/"
+  ],
+  "playlist": "Driving & Car Tips in 60 Seconds",
+  "youtube_id": "ZLog44pUB-8",
+  "youtube_url": "https://youtu.be/ZLog44pUB-8",
+  "uploaded_at": "2026-12-13T11:43:58",
+  "privacy_locked": false
+}
