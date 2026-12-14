@@ -1,0 +1,62 @@
+{
+  "title": "Why Your Car Has This Hidden Fuel Door Arrow",
+  "hook": "Stop guessing which side your gas tank is on every single time you pull up to a pump.",
+  "script": [
+    {
+      "section": "Intro",
+      "narration": "Stop guessing which side your gas tank is on every single time you pull up to a pump. Most drivers pull into a gas station, jump out, and realize they parked on the wrong side. But hidden right on your dashboard fuel gauge is a tiny symbol that solves this forever. If you look closely at your fuel level indicator, right next to the gas pump icon, you will almost always see a small triangle or arrow pointing left or right. That arrow points directly to the side of the vehicle where your fuel filler door is located. Car manufacturers added this decades ago so drivers would never have to crane their necks out the window or step out of the car in bad weather to check. But wait, what happens if your car does not have an arrow at all? There is actually a secondary rule that automotive designers use on almost every vehicle on the road, and the last trick we will cover is the one most experienced drivers still get completely wrong.",
+      "visual_search": "car dashboard fuel gauge close up"
+    },
+    {
+      "section": "The Dashboard Secret",
+      "narration": "Let us take a closer look at your car's instrument cluster. When you are driving down the highway and need to find a gas station quickly, the last thing you want to do is guess which side of the vehicle the fuel tank is on. That is why car designers added a tiny arrow right next to the fuel pump icon on your dashboard gauge. If the arrow points to the left, your fuel door is on the driver's side. If it points to the right, it is on the passenger's side. This simple feature saves you from craning your neck or getting out of your car at an awkward angle at a crowded petrol station. It is a brilliant little detail built into almost every modern car, truck, and SUV on the road today. If you're learning something, subscribe, it helps a lot. But have you ever wondered why some cars have the fuel door on the driver's side while others are on the passenger's side? The answer comes down to manufacturing choices that go back decades.",
+      "visual_search": "modern car interior dashboard digital display"
+    },
+    {
+      "section": "Manufacturer Logic",
+      "narration": "Have you ever wondered why some cars have the fuel door on the driver side while others are on the passenger side? It comes down to safety regulations and historical manufacturing practices. In countries that drive on the right side of the road, like the United States, many early models placed the fuel filler on the passenger side so drivers pulling over on the shoulder wouldn't stand exposed to passing traffic while pumping gas. However, many European and Asian manufacturers place it on the driver side for packaging efficiency under the hood. As vehicle chassis designs evolved with strict safety crumple zones, fuel tank placement became a complex engineering puzzle involving weight distribution and crash protection. But the next detail about how fuel doors actually lock and release surprises most drivers.",
+      "visual_search": "car at gas station pump"
+    },
+    {
+      "section": "The Fuel Door Release Mechanism",
+      "narration": "Beyond just knowing which side the pump is on, modern fuel doors have mechanical safeguards that many owners never realize exist. If your electronic fuel door release button fails inside the cabin, you might assume you are stranded with a half-empty tank. However, almost every modern car features a manual emergency release pull cord hidden inside the trunk or cargo area, usually tucked right behind the interior lining directly opposite where the fuel door sits on the exterior. Pulling this hidden cable manually retracts the locking pin, letting you open the door from the outside. But before you go checking your trunk, let's look at the most useful trick of all: how to use your gas cap properly without damaging your vehicle's emissions system.",
+      "visual_search": "person opening car trunk interior"
+    },
+    {
+      "section": "The Final Gas Cap Trick",
+      "narration": "Here is the ultimate tip that saves you time and prevents annoying check engine lights. Almost every modern fuel door has a small plastic hook, notch, or magnetic pad built right into the inside of the door itself. Instead of letting your gas cap dangle and scratch your car's freshly painted exterior panel, you are supposed to hang or clip the cap onto that built-in holder while you fuel up. This keeps the tether from rubbing against your clear coat and ensures a clean, secure seal every single time you close it. Drop a comment below and let us know: did your car have the fuel door arrow you never noticed before? To keep learning, watch another video on our channel right now to master more everyday car features in seconds.",
+      "visual_search": "driver removing gas cap at pump"
+    }
+  ],
+  "description": "Learn the hidden dashboard secret that tells you which side your gas tank is on instantly. Discover simple driving tips and car features explained clearly in under a minute.",
+  "tags": [
+    "driving tips for beginners",
+    "driving tips and tricks",
+    "car features",
+    "fuel door arrow",
+    "dashboard symbols",
+    "how to drive a car",
+    "car hacks",
+    "learn in 60 seconds",
+    "auto advice",
+    "beginner driver tips"
+  ],
+  "hashtags": [
+    "#drivingtips",
+    "#carknows",
+    "#cartricks"
+  ],
+  "thumbnail_text": "GAS TANK SECRET",
+  "why_it_will_work": "Leverages high-volume searches for beginner driving tips and everyday car features that viewers instantly want to verify on their own vehicles.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Autos & Vehicles",
+  "status": "draft",
+  "quality_problems": [
+    "script length 739 words (want 900-2000)"
+  ],
+  "ai_provider": "gemini",
+  "format": "long",
+  "language": "English",
+  "created_at": "2026-12-14T11:34:11.190847"
+}

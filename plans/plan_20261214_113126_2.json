@@ -1,0 +1,75 @@
+{
+  "title": "What a Flashing Check Engine Light Really Means",
+  "hook": "Most drivers fail this emergency quiz.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Most drivers fail this emergency quiz.",
+      "visual_search": "car dashboard blinking warning light close up"
+    },
+    {
+      "section": "Quiz Question",
+      "narration": "Your check engine light starts flashing rapidly while driving. Should you finish your trip home, or pull over immediately?",
+      "visual_search": "driver looking worried at car instrument cluster"
+    },
+    {
+      "section": "Answer & Explanation",
+      "narration": "The answer is pull over immediately. A steady light indicates an emissions issue you can schedule for service. A blinking light signals an active engine misfire, dumping raw fuel into your catalytic converter and risking thousands in catastrophic heat damage.",
+      "visual_search": "mechanic using diagnostic scanner under car hood"
+    },
+    {
+      "section": "CTA & Loop",
+      "narration": "Follow for daily driving tips. Did you get it right? Comment yes or no. If your dashboard ever blinks, remember...",
+      "visual_search": "car pulling over safely to highway shoulder"
+    }
+  ],
+  "description": "Do you know what a flashing check engine light means versus a solid light? Learn the critical difference and why you must pull over immediately to prevent costly catalytic converter damage.\n\nSubscribe to Learn in 60 Seconds for daily driving and car maintenance tips.",
+  "tags": [
+    "driving tips for new drivers",
+    "driving tips and tricks",
+    "driving tips for beginners",
+    "check engine light",
+    "flashing check engine light",
+    "car dashboard symbols",
+    "mechanic tips",
+    "driving tips",
+    "car maintenance",
+    "driving quiz"
+  ],
+  "hashtags": [
+    "#drivingtips",
+    "#carhacks",
+    "#mechanic"
+  ],
+  "thumbnail_text": "FLASHING VS SOLID",
+  "why_it_will_work": "Taps into beginner driver curiosity and quiz engagement while answering an essential search query about dashboard emergencies.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-14T11:32:01.475331",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261214_113126_2/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261214_113126_2/thumbnail.jpg",
+  "duration_sec": 28.6,
+  "chapters": [],
+  "credits": [
+    "Video by khezez  | خزاز on Pexels: https://www.pexels.com/video/close-up-of-car-dashboard-speedometer-35585177/",
+    "Video by Asiye Betül Dokuyucu on Pexels: https://www.pexels.com/video/classic-car-interior-dashboard-close-up-36474525/",
+    "Video by Konstantin Mishchenko on Pexels: https://www.pexels.com/video/close-up-shot-of-a-car-s-center-console-5787631/",
+    "Video by RDNE Stock project on Pexels: https://www.pexels.com/video/man-sitting-on-the-ambulance-driver-seat-6520256/",
+    "Video by Erik Mclean on Pexels: https://www.pexels.com/video/mechanic-working-on-car-engine-in-garage-39733713/",
+    "Video by Artem Podrez on Pexels: https://www.pexels.com/video/man-looking-under-a-car-8987413/",
+    "Video by iddea photo on Pexels: https://www.pexels.com/video/mechanic-inspecting-car-engine-in-garage-41531912/",
+    "Video by Videas on Pexels: https://www.pexels.com/video/a-car-driving-on-a-highway-with-a-view-of-the-road-26598500/",
+    "Video by Altaf Shah on Pexels: https://www.pexels.com/video/monochrome-highway-drive-with-overpass-37525768/"
+  ],
+  "playlist": "Driving & Car Tips in 60 Seconds",
+  "youtube_id": "Kvs8BhKoPbA",
+  "youtube_url": "https://youtu.be/Kvs8BhKoPbA",
+  "uploaded_at": "2026-12-14T11:52:33",
+  "privacy_locked": false
+}

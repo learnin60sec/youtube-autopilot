@@ -1,0 +1,85 @@
+{
+  "title": "How to Spot a Stolen Motorcycle (Part 1)",
+  "hook": "Never buy a used motorcycle like this.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Never buy a used motorcycle like this.",
+      "visual_search": "used motorcycle for sale in parking lot"
+    },
+    {
+      "section": "Step 1",
+      "narration": "Step one: inspect the steering neck VIN. Ensure the stamped metal digits match the title paperwork perfectly, with zero signs of grinding, restamping, or fresh cover-up paint.",
+      "visual_search": "close up vehicle identification number stamped on motorcycle frame"
+    },
+    {
+      "section": "Step 2",
+      "narration": "Step two: check the ignition cylinder. If the keyhole has heavy gouges, wobbles, or shows mismatched wires underneath, someone likely forced it with a flathead screwdriver.",
+      "visual_search": "mechanic inspecting motorcycle ignition switch keyhole"
+    },
+    {
+      "section": "Step 3",
+      "narration": "Step three: cross-reference the engine case number with the frame code to confirm major parts were not swapped from another bike.",
+      "visual_search": "motorcycle engine casing serial number close up"
+    },
+    {
+      "section": "CTA & Cliffhanger",
+      "narration": "Like if this helped. Have you ever bought a used bike? Comment below, and follow so you don't miss Part 2!",
+      "visual_search": "rider walking away from motorcycle at sunset"
+    }
+  ],
+  "description": "Learn how to spot a stolen motorcycle before buying in this quick guide. Protect your money by checking the frame VIN, inspecting the ignition tumbler for damage, and verifying engine serial numbers.\n\nNever hand over cash for a used motorcycle until you complete these essential pre-purchase inspection checks.",
+  "tags": [
+    "how to drive a motorcycle",
+    "stolen bike",
+    "bike sale",
+    "motorcycle tips",
+    "used motorcycle inspection",
+    "motorcycle buying guide",
+    "how to check motorcycle vin",
+    "motorcycle security",
+    "driving tips for beginners",
+    "mechanic tips"
+  ],
+  "hashtags": [
+    "#motorcycle",
+    "#drivingtips",
+    "#motorcycles"
+  ],
+  "thumbnail_text": "IS IT STOLEN?",
+  "why_it_will_work": "Leverages the massive viral interest around stolen bikes and marketplace sales while delivering clear, practical inspection advice for motorcycle buyers.",
+  "fact_check_notes": [],
+  "series": {
+    "name": "Used Bike Buying Guide",
+    "part": 1,
+    "next_part_idea": "How to run a free VIN check and verify title brands and liens before handing over cash"
+  },
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-14T11:31:43.325215",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261214_113126_1/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261214_113126_1/thumbnail.jpg",
+  "duration_sec": 33.2,
+  "chapters": [],
+  "credits": [
+    "Video by paashuu on Pexels: https://www.pexels.com/video/a-motorcycle-parked-in-a-parking-lot-with-palm-trees-16244939/",
+    "Video by paashuu on Pexels: https://www.pexels.com/video/a-motorcycle-parked-in-a-parking-lot-next-to-a-car-16244938/",
+    "Video by khezez  | خزاز on Pexels: https://www.pexels.com/video/close-up-of-motorcycle-kickstand-engagement-29977294/",
+    "Video by ROMAN ODINTSOV on Pexels: https://www.pexels.com/video/close-up-of-a-motorcycle-8745448/",
+    "Video by Tom Shutkin on Pexels: https://www.pexels.com/video/motorcycle-repair-in-urban-neighborhood-41219458/",
+    "Video by cottonbro studio on Pexels: https://www.pexels.com/video/man-checking-motorcycle-5199293/",
+    "Video by Anastasia  Shuraeva on Pexels: https://www.pexels.com/video/close-up-shot-of-a-man-on-a-motorcycle-9606878/",
+    "Video by Emrul Kausar Emon on Pexels: https://www.pexels.com/video/precision-assembly-of-motorcycle-engine-components-34948753/",
+    "Video by Dronepilot Chile on Pexels: https://www.pexels.com/video/man-on-motorcycle-looking-at-sea-view-11172232/",
+    "Video by Tom Shutkin on Pexels: https://www.pexels.com/video/sunset-motorcycle-ride-through-countryside-41435268/"
+  ],
+  "playlist": "Driving & Car Tips in 60 Seconds",
+  "youtube_id": "0hhd6f2JMro",
+  "youtube_url": "https://youtu.be/0hhd6f2JMro",
+  "uploaded_at": "2026-12-14T11:52:29",
+  "privacy_locked": false
+}

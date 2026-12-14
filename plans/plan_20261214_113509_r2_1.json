@@ -1,0 +1,170 @@
+{
+  "title": "How Car Brakes Actually Work (And Why They Squeak)",
+  "hook": "Every time you tap your brake pedal, a small sealed system multiplies the push of your foot enough to stop thousands of pounds of moving metal.",
+  "script": [
+    {
+      "section": "Intro",
+      "narration": "Every time you tap your brake pedal, a small sealed system multiplies the push of your foot enough to stop thousands of pounds of moving metal. You barely move your ankle, yet your car slows down smoothly and safely at highway speeds. Most drivers press that pedal hundreds of times a week without knowing what is actually happening underneath the hood and inside the wheels. Over the next few minutes, you will learn step by step how car brakes turn a gentle tap into massive stopping power, why your brakes sometimes squeak even when nothing is broken, and how to tell the difference between a harmless noise and a real warning. Stay until near the end, because the most useful tip—recognizing the one brake sound that saves your rotors from expensive damage—is right before the final recap. Let us start right at your right foot.",
+      "visual_search": "driver foot pressing car brake pedal close up"
+    },
+    {
+      "section": "Step 1: The Pedal and Booster",
+      "narration": "Everything begins the moment your foot touches the brake pedal. By itself, a human leg is not strong enough to stop a heavy car moving fast, so engineers built two force multipliers right before the fluid even moves. The first multiplier is simple leverage. Your brake pedal is a long lever attached to a pivot point high under the dashboard. Because the pedal arm is much longer than the short rod it pushes on the other side, your light foot movement turns into a stronger mechanical push. Right behind that rod sits the second multiplier: the brake booster. It looks like a large round drum mounted on the firewall under the hood. In most gas-powered cars, the engine creates vacuum pressure while it runs, and the brake booster uses that vacuum to help push the rod forward for you. That is why if you press the brake pedal a few times with the engine turned off, the pedal suddenly feels stiff and rock hard—the stored vacuum runs out, leaving only your leg power. Wait until you see what happens right after the booster, because if even a tiny pocket of air sneaks into the next part, your pedal changes completely.",
+      "visual_search": "car engine bay mechanic pointing under hood"
+    },
+    {
+      "section": "Step 2: Master Cylinder and Fluid",
+      "narration": "Attached directly to the front of the brake booster is a tube-shaped part called the master cylinder, topped by a small plastic tank holding clear or amber brake fluid. When the booster pushes into the master cylinder, a piston inside forces that brake fluid down narrow metal pipes and flexible rubber hoses leading to all four wheels. Here is why liquid works so well for this job: you cannot easily squeeze a liquid into a smaller space. Think about squeezing a sealed plastic bottle filled completely with water—it feels solid right away, and any push on one end travels straight to the other end. Now imagine squeezing a bottle filled with air—it squishes easily before anything moves. Because brake fluid stays solid under pressure, pushing the pedal sends instant, even pressure straight to every corner of the car at the exact same time. If you're learning something, subscribe, it helps a lot. Moving fluid through pipes is only half the trick, though—the real stopping force happens inside each wheel in a part most drivers rarely notice.",
+      "visual_search": "pouring brake fluid into car reservoir under hood"
+    },
+    {
+      "section": "Step 3: Calipers, Pads, and Rotors",
+      "narration": "Look through the spokes of a modern car wheel and you will usually see a shiny metal disc spinning right behind the rim. That disc is called the brake rotor, and it is bolted firmly so it spins at the exact same speed as your tire. Straddling the edge of that spinning rotor is a clamp-shaped part called the brake caliper. Inside the caliper sits a piston connected to the brake fluid line, along with two thick blocks of friction material called brake pads—one on each side of the metal disc. The instant pressurized fluid reaches the caliper, it pushes that piston outward, squeezing both brake pads tightly against the spinning rotor, much like pinching a spinning bicycle wheel with your fingers. That squeezing creates massive friction, and friction slows the rotor down by turning your car's forward motion into heat. That is why brake rotors get scorching hot during long downhill drives, and why many front rotors have small cooling vents built right down the middle to let air escape. All that heat and friction explains why pads wear out over time—and it leads directly to why brakes start making strange noises.",
+      "visual_search": "car brake disc rotor and caliper wheel removed"
+    },
+    {
+      "section": "Why Brakes Squeak in the Morning",
+      "narration": "Almost every driver has backed out of a driveway after a rainy night, tapped the brakes, and heard a sharp squeak or light scraping sound. Before you panic about a huge repair bill, understand what is happening on the rotor surface. Most brake rotors are made of bare cast iron so they stay strong under intense heat, and bare iron reacts quickly with water and damp air. Even overnight dew or a light rainstorm can form a thin orange layer of surface rust across the shiny metal disc. The first couple of times you gently press the brake pedal, the brake pads wipe that thin film of rust clean off the rotor, and the sound is simply the pads brushing away that rough coating. Once you make two or three normal stops, the metal looks shiny again and the noise disappears completely. That morning squeak is normal and harmless—but the next kind of squeak is actually built into your car on purpose to get your attention.",
+      "visual_search": "car parked outside in rain wet driveway"
+    },
+    {
+      "section": "The Built-In Pad Warning Tab",
+      "narration": "Here is the most practical thing to listen for as a driver. On most brake pads, manufacturers attach a small, springy strip of metal called a wear indicator right near the edge of the friction material. When your brake pads are thick and healthy, that metal tab never touches anything. As thousands of stops slowly wear the pad material down closer to the end of its life, the pad gets thin enough that the little metal tab finally brushes against the spinning rotor. When it does, it makes a steady, high-pitched metallic squeal whenever you drive or lightly touch the brakes. That squeal is not an emergency breakdown—it is a built-in early warning telling you there is still a thin layer of pad left, so now is the right time to schedule a pad replacement. If you ignore that squeal for too long and wear all the friction material away, the sound changes into a deep, rough metal-on-metal grinding you can feel right through the pedal. At that point, the steel backing plate is carving grooves straight into your rotor, which means replacing rotors too instead of just pads. Have your brakes ever started squeaking right after rain, or did it turn out to be worn pads? Let me know in the comments.",
+      "visual_search": "mechanic inspecting worn car brake pad close up"
+    },
+    {
+      "section": "Why Brake Fluid Goes Bad",
+      "narration": "There is one more hidden reason brakes can feel wrong even when your pads and rotors look fine: old brake fluid. Most standard brake fluid is designed to handle high heat, yet it slowly absorbs tiny amounts of moisture from the air over years of driving. That moisture creates two problems inside your sealed brake system. First, water inside the metal lines can cause rust from the inside out. Second, remember how hard your brakes work to turn motion into heat. Under heavy braking, that heat travels from the pads into the caliper and warms up the fluid sitting inside. Pure brake fluid stays liquid at very high temperatures, while trapped water boils much sooner and turns into tiny gas bubbles. Remember our water bottle example: liquid cannot be compressed, but gas bubbles can. When gas bubbles form in your brake lines, pressing the pedal squeezes those bubbles first, giving you a soft, spongy pedal feel before the pads clamp down. Keeping your brake fluid cap tightly closed and checking fluid condition during routine maintenance keeps that pedal firm and responsive.",
+      "visual_search": "car mechanic checking fluid under hood service garage"
+    },
+    {
+      "section": "Quick Recap",
+      "narration": "Let us do a quick twenty-second recap of everything your brakes do in a single stop. Your foot pushes a lever pedal, which gets extra muscle from the vacuum brake booster. That push drives incompressible fluid through the master cylinder straight to the calipers at each wheel, clamping brake pads against spinning rotors to turn forward motion into heat. Surface rust after rain causes brief morning squeaks, while a steady high-pitched squeal is the built-in wear tab warning you before metal grinds on metal. And keeping clean, moisture-free brake fluid keeps your pedal firm. If you want to protect the rest of your car from everyday wear, watch our video on speed bumps and tires next.",
+      "visual_search": "car driving smoothly on city road slowing at intersection"
+    }
+  ],
+  "description": "Ever wondered how a light tap on your brake pedal stops a heavy car in seconds—or why your brakes start squeaking? In this simple breakdown, you will learn how the brake booster, master cylinder, brake fluid, calipers, pads, and rotors all work together every time you slow down.\n\nWe also cover the difference between harmless morning surface rust squeaks after rain, the built-in metal wear indicator that warns you before your brake pads run out, and why old brake fluid can make your pedal feel spongy. Whether you are a new driver learning driving tips for beginners or just want to understand your car before visiting a mechanic, this guide keeps it clear and simple.",
+  "tags": [
+    "how car brakes work",
+    "why brakes squeak",
+    "brake pads explained",
+    "car brakes explained simply",
+    "driving tips for beginners",
+    "driving tips and tricks",
+    "car maintenance tips",
+    "how disc brakes work",
+    "brake fluid explained",
+    "squeaky brakes",
+    "automotive basics",
+    "new driver tips"
+  ],
+  "hashtags": [
+    "#CarTips",
+    "#HowItWorks",
+    "#DrivingTips"
+  ],
+  "thumbnail_text": "WHY BRAKES SQUEAK",
+  "why_it_will_work": "Searches for beginner driving tips and everyday car mechanics remain consistently strong, and pairing a clear explanation of an everyday system with practical mechanic-ready warning signs matches the channel's top-performing car-care hooks.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "long",
+  "language": "English",
+  "created_at": "2026-12-14T11:35:48.213690",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261214_113509_r2_1/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261214_113509_r2_1/thumbnail.jpg",
+  "duration_sec": 440.1,
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Intro"
+    },
+    {
+      "t": 44,
+      "title": "Step 1: The Pedal and Booster"
+    },
+    {
+      "t": 106,
+      "title": "Step 2: Master Cylinder and Fluid"
+    },
+    {
+      "t": 164,
+      "title": "Step 3: Calipers, Pads, and Rotors"
+    },
+    {
+      "t": 226,
+      "title": "Why Brakes Squeak in the Morning"
+    },
+    {
+      "t": 277,
+      "title": "The Built-In Pad Warning Tab"
+    },
+    {
+      "t": 341,
+      "title": "Why Brake Fluid Goes Bad"
+    },
+    {
+      "t": 403,
+      "title": "Quick Recap"
+    }
+  ],
+  "credits": [
+    "Video by K on Pexels: https://www.pexels.com/video/close-up-of-race-car-driver-head-9737839/",
+    "Video by Alena Darmel on Pexels: https://www.pexels.com/video/close-up-of-a-foot-stepping-on-a-go-kart-pedal-8155680/",
+    "Video by Özgür Sürmeli on Pexels: https://www.pexels.com/video/child-shifting-gears-in-a-car-interior-close-up-34593373/",
+    "Video by Marcos Monteiro on Pexels: https://www.pexels.com/video/close-up-shot-of-a-bass-drum-pedal-6422745/",
+    "Video by Bence Szemerey on Pexels: https://www.pexels.com/video/close-up-on-hands-driving-car-10579034/",
+    "Video by Artem Podrez on Pexels: https://www.pexels.com/video/an-auto-mechanic-checking-the-engine-of-a-car-8986474/",
+    "Video by Vitaliy  Izonin on Pexels: https://www.pexels.com/video/a-man-is-working-on-a-car-engine-20693191/",
+    "Video by Vitaliy  Izonin on Pexels: https://www.pexels.com/video/car-maintenance-with-open-hood-in-garage-32329376/",
+    "Video by svetlana photographer on Pexels: https://www.pexels.com/video/mechanic-cleaning-hands-after-car-repair-33129175/",
+    "Video by Kampus Production on Pexels: https://www.pexels.com/video/a-person-pouring-water-on-a-car-engine-7844143/",
+    "Video by WeStarMoney  Rec on Pexels: https://www.pexels.com/video/a-man-checking-his-car-s-engine-4101692/",
+    "Video by Artem Podrez on Pexels: https://www.pexels.com/video/black-and-white-film-of-starting-car-engine-8987276/",
+    "Video by Vitaliy  Izonin on Pexels: https://www.pexels.com/video/a-car-engine-with-its-hood-open-20693197/",
+    "Video by Kampus Production on Pexels: https://www.pexels.com/video/an-elderly-man-teaching-his-grandchildren-while-refilling-water-into-the-car-windshield-washer-tank-7844133/",
+    "Video by Kampus Production on Pexels: https://www.pexels.com/video/a-kid-pouring-water-on-a-car-engine-7844135/",
+    "Video by Kampus Production on Pexels: https://www.pexels.com/video/people-putting-water-in-a-car-7844144/",
+    "Video by svetlana photographer on Pexels: https://www.pexels.com/video/mechanic-working-on-car-engine-repair-33129049/",
+    "Video by Kampus Production on Pexels: https://www.pexels.com/video/people-putting-water-in-a-car-7844147/",
+    "Video by Gustavo Fring on Pexels: https://www.pexels.com/video/a-mechanic-working-on-a-car-s-disc-brake-6870344/",
+    "Video by Gustavo Fring on Pexels: https://www.pexels.com/video/close-up-of-a-mechanic-measuring-a-brake-rotor-6870335/",
+    "Video by Mustafa Akkuş on Pexels: https://www.pexels.com/video/yellow-brake-caliper-of-supercar-14052381/",
+    "Video by Gustavo Fring on Pexels: https://www.pexels.com/video/a-mechanic-repairing-a-car-wheel-6870337/",
+    "Video by utopia 36 on Pexels: https://www.pexels.com/video/a-car-with-its-wheels-and-tires-on-the-ground-18101976/",
+    "Video by utopia 36 on Pexels: https://www.pexels.com/video/fixing-a-car-14514415/",
+    "Video by Taryn Elliott on Pexels: https://www.pexels.com/video/a-wheel-of-an-aston-martin-5309318/",
+    "Video by Erik Mclean on Pexels: https://www.pexels.com/video/a-white-sport-compact-car-parked-in-the-pouring-rain-16815340/",
+    "Video by Erik Mclean on Pexels: https://www.pexels.com/video/side-view-of-a-white-car-parked-in-the-pouring-rain-16815344/",
+    "Video by Erik Mclean on Pexels: https://www.pexels.com/video/vibrant-sports-car-parked-in-suburban-driveway-38895613/",
+    "Video by Erik Mclean on Pexels: https://www.pexels.com/video/sleek-red-sports-car-in-rainy-driveway-39419698/",
+    "Video by Juan Hernandez Jr on Pexels: https://www.pexels.com/video/parked-car-in-rainy-weather-calm-ambience-38630293/",
+    "Video by Abdulvahap Demir on Pexels: https://www.pexels.com/video/a-car-is-shown-in-the-rain-with-a-rear-view-mirror-18581809/",
+    "Video by utopia 36 on Pexels: https://www.pexels.com/video/close-up-view-of-a-mechanic-working-on-a-car-suspension-14514791/",
+    "Video by Alex Vo on Pexels: https://www.pexels.com/video/mechanic-working-on-car-suspension-system-40300734/",
+    "Video by Gustavo Fring on Pexels: https://www.pexels.com/video/mechanic-checking-car-shock-absorber-6870333/",
+    "Video by Gustavo Fring on Pexels: https://www.pexels.com/video/a-mechanic-holding-a-lamp-while-checking-a-car-6870346/",
+    "Video by Alex Vo on Pexels: https://www.pexels.com/video/mechanic-repairing-car-suspension-system-in-garage-40300733/",
+    "Video by Artem Podrez on Pexels: https://www.pexels.com/video/a-mechanic-looking-at-an-engine-in-a-garage-8986886/",
+    "Video by Artem Podrez on Pexels: https://www.pexels.com/video/an-engine-of-a-car-8986488/",
+    "Video by Artem Podrez on Pexels: https://www.pexels.com/video/a-mechanic-looking-under-a-car-8987017/",
+    "Video by Gustavo Fring on Pexels: https://www.pexels.com/video/a-person-checking-oil-level-in-a-car-6870339/",
+    "Video by Artem Podrez on Pexels: https://www.pexels.com/video/a-man-checking-the-engine-of-the-car-8986485/",
+    "Video by utopia 36 on Pexels: https://www.pexels.com/video/a-man-is-working-on-the-hood-of-a-car-14514835/",
+    "Video by Artem Podrez on Pexels: https://www.pexels.com/video/a-person-checking-the-engine-of-the-car-8986479/",
+    "Video by Artem Podrez on Pexels: https://www.pexels.com/video/a-mechanic-looking-at-a-dipstick-8986882/",
+    "Video by svetlana photographer on Pexels: https://www.pexels.com/video/hands-on-car-engine-repair-close-up-scene-33129205/",
+    "Video by Ahnaf Piash on Pexels: https://www.pexels.com/video/cars-are-driving-on-the-road-at-an-intersection-25258881/",
+    "Video by K on Pexels: https://www.pexels.com/video/motor-vehicles-driving-down-a-road-3999413/",
+    "Video by K on Pexels: https://www.pexels.com/video/a-time-lapse-video-of-a-roadway-while-driving-a-car-4317422/",
+    "Video by SHOX ART on Pexels: https://www.pexels.com/video/bustling-city-intersection-with-varied-traffic-33745418/"
+  ],
+  "playlist": "Full Guides (Long Videos)",
+  "youtube_id": "-jZ0eAxQ42U",
+  "youtube_url": "https://youtu.be/-jZ0eAxQ42U",
+  "uploaded_at": "2026-12-14T11:52:24",
+  "privacy_locked": false
+}
