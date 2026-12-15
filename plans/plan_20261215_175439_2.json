@@ -1,0 +1,62 @@
+{
+  "title": "What Happens If You Skip a Used Bike VIN Check (Part 2)",
+  "hook": "Part 2! Skip this check and lose everything.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Part 2! Skip this check and lose everything. What happens if you pay cash without checking the paperwork?",
+      "visual_search": "police towing motorcycle roadside lights flashing"
+    },
+    {
+      "section": "What Happens If",
+      "narration": "If a lender holds a lien, they can repossess your bike. If it has a salvage brand, insurers may refuse coverage.",
+      "visual_search": "person inspecting used motorcycle paperwork documents"
+    },
+    {
+      "section": "How to Verify",
+      "narration": "First, run the VIN on the free NICB VINCheck website for theft or total loss records. Then read the physical title for salvage brands or a listed lienholder.",
+      "visual_search": "typing motorcycle vin number on smartphone"
+    },
+    {
+      "section": "CTA and Loop",
+      "narration": "Like if this helped, follow for smart buying tips. Ever run a VIN check? Comment yes or no. Remember the rule in",
+      "visual_search": "person holding motorcycle keys smiling"
+    }
+  ],
+  "description": "Part 2 of the Used Bike Buying Guide! Before you hand over cash for a used motorcycle, find out what happens if you skip checking the VIN, title brands, and active liens.\n\nHere is how to run a free VIN check using the NICB VINCheck tool for theft and total loss records, plus what to inspect on the physical title so you never buy a bike that can be repossessed or refused by insurance.",
+  "tags": [
+    "used motorcycle buying guide",
+    "free vin check",
+    "nicb vincheck",
+    "how to check motorcycle title",
+    "motorcycle lien check",
+    "salvage title motorcycle",
+    "buying a used motorcycle",
+    "stolen motorcycle check",
+    "howto and style",
+    "learn in 60 seconds",
+    "used bike inspection",
+    "motorcycle tips for beginners"
+  ],
+  "hashtags": [
+    "#usedmotorcycle",
+    "#vincheck",
+    "#buyingguide"
+  ],
+  "thumbnail_text": "FREE VIN CHECK",
+  "why_it_will_work": "Stolen bike content is exploding in the current US trends (over 24M views on the top bike-theft Short), and this delivers the promised Part 2 sequel to one of your channel's highest-performing videos.",
+  "fact_check_notes": [],
+  "series": {
+    "name": "Used Bike Buying Guide",
+    "part": 2
+  },
+  "category": "Autos & Vehicles",
+  "status": "draft",
+  "quality_problems": [
+    "fact-check: \"Skip this check and lose everything\" is exaggerated.; NICB VINCheck, US-style physical titles, salvage brands, and lien repossession rules apply specifically to the United States (and NICB only covers participating insurers) without stating the location.; The script cuts off mid-sentence at the end (\"Remember the rule in\")."
+  ],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-15T17:54:45.694165"
+}

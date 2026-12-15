@@ -1,0 +1,59 @@
+{
+  "title": "Why Passenger Mirrors Make Cars Look Farther",
+  "hook": "Most drivers misjudge this side mirror warning.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Most drivers misjudge this side mirror warning. That tiny text means the glass is curved.",
+      "visual_search": "car changing lanes fast highway traffic"
+    },
+    {
+      "section": "Explained Simply",
+      "narration": "Your driver mirror is flat, showing true distance. Your passenger mirror is convex, curving outward to widen your view and shrink blind spots.",
+      "visual_search": "close up car side mirror reflection road"
+    },
+    {
+      "section": "The Takeaway",
+      "narration": "The catch is cars look smaller, tricking your brain into thinking they are farther away. Always check your shoulder before changing lanes.",
+      "visual_search": "driver checking blind spot over shoulder"
+    },
+    {
+      "section": "CTA and Loop",
+      "narration": "Like if this helped, follow for daily driving tips. Notice the difference? Comment yes or no. That optical illusion is why",
+      "visual_search": "person driving car hands on steering wheel"
+    }
+  ],
+  "description": "Have you ever noticed how cars look smaller in your passenger side mirror? That famous warning text is there because the glass is actually curved, not flat like your driver-side mirror.\n\nIn this 60-second driving tip for beginners and new drivers, learn how convex side mirrors shrink dangerous blind spots while creating a subtle depth illusion—and why a quick shoulder check still matters every time you merge.",
+  "tags": [
+    "driving tips for beginners",
+    "driving tips for new drivers",
+    "objects in mirror are closer than they appear",
+    "car side mirror explained",
+    "convex mirror car",
+    "blind spot driving tips",
+    "learn in 60 seconds",
+    "car facts",
+    "autos and vehicles",
+    "beginner driving mistakes",
+    "highway driving tips",
+    "how car mirrors work"
+  ],
+  "hashtags": [
+    "#drivingtips",
+    "#cars",
+    "#learnin60seconds"
+  ],
+  "thumbnail_text": "MIRROR ILLUSION EXPLAINED",
+  "why_it_will_work": "It targets high-volume 'driving tips for beginners' searches while using the exact 'Most drivers...' curiosity hook style that consistently earns top daily views on your channel.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Autos & Vehicles",
+  "status": "draft",
+  "quality_problems": [
+    "fact-check: 'Most drivers misjudge this side mirror warning' is an unverified generalization.; Claiming the driver mirror is flat and the passenger mirror has warning text is only true in some regions (like North America) without saying so; in Europe and elsewhere, driver mirrors are often convex or aspherical and lack that text."
+  ],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-15T17:54:42.088140"
+}
