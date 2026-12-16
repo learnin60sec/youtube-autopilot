@@ -1,0 +1,74 @@
+{
+  "title": "How to Clean Suede Shoes in 3 Steps",
+  "hook": "Never use water on dirty suede.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Never use water on dirty suede.",
+      "visual_search": "dirty suede sneakers close up"
+    },
+    {
+      "section": "Step 1",
+      "narration": "Step one: make sure the shoe is completely dry, then brush away loose dirt in one direction using a clean, soft toothbrush.",
+      "visual_search": "person brushing suede shoe with soft brush"
+    },
+    {
+      "section": "Step 2",
+      "narration": "Step two: erase stubborn scuffs and marks by rubbing them gently with a clean pencil eraser.",
+      "visual_search": "pencil eraser rubbing mark on suede"
+    },
+    {
+      "section": "Step 3 and Loop",
+      "narration": "Step three: brush vigorously back and forth to lift the fibers and restore the texture. Like and follow for daily style hacks. Did you know the eraser trick? Comment yes or no, and remember...",
+      "visual_search": "clean restored suede shoes on display"
+    }
+  ],
+  "description": "Learn how to clean suede shoes without ruining the delicate material. Follow these 3 easy steps using everyday household items like an eraser and toothbrush.\n\nWater can permanently stain and flatten suede nap. Use this quick dry-cleaning method to remove scuffs and dirt instantly.\n\nSubscribe to Learn in 60 Seconds for fast, practical everyday style and cleaning hacks.",
+  "tags": [
+    "how to clean suede shoes",
+    "how to clean suede",
+    "clean suede sneakers",
+    "suede cleaning hack",
+    "shoe cleaning tips",
+    "life hacks and tips",
+    "clothing care tips",
+    "pencil eraser shoe hack",
+    "suede shoe care",
+    "easy life hacks"
+  ],
+  "hashtags": [
+    "#cleaninghacks",
+    "#shoehack",
+    "#howto"
+  ],
+  "thumbnail_text": "SAVE YOUR SUEDE",
+  "why_it_will_work": "Ranks directly for the popular search query 'how to clean suede shoes' while offering a counter-intuitive warning hook that prevents common shoe damage.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Howto & Style",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-17T04:23:11.462673",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261217_042307_2/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261217_042307_2/thumbnail.jpg",
+  "duration_sec": 24.7,
+  "chapters": [],
+  "credits": [
+    "Video by Roger Mercuri on Pexels: https://www.pexels.com/video/casual-woman-in-hoodie-with-converse-sneakers-31732972/",
+    "Video by Alena Darmel on Pexels: https://www.pexels.com/video/a-person-tying-a-shoelace-8992073/",
+    "Video by Sarah  Chai on Pexels: https://www.pexels.com/video/person-holding-toilet-brush-7250700/",
+    "Video by Yaroslav Shuraev on Pexels: https://www.pexels.com/video/a-person-washing-the-used-paint-brush-4360686/",
+    "Video by Yeşim Çolak on Pexels: https://www.pexels.com/video/close-up-clip-of-eraser-on-paper-surface-36080865/",
+    "Video by Nina Athill on Pexels: https://www.pexels.com/video/bustling-market-with-colorful-shoes-display-41242652/",
+    "Video by Anastasia  Shuraeva on Pexels: https://www.pexels.com/video/getting-bowling-shoes-9821713/",
+    "Video by Tima Miroshnichenko on Pexels: https://www.pexels.com/video/a-woman-putting-white-sneakers-on-a-stand-8738293/"
+  ],
+  "playlist": "Smart How-To Hacks",
+  "youtube_id": "nGbGyFey_pI",
+  "youtube_url": "https://youtu.be/nGbGyFey_pI",
+  "uploaded_at": "2026-12-17T04:25:54",
+  "privacy_locked": false
+}

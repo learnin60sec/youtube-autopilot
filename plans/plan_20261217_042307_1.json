@@ -1,0 +1,74 @@
+{
+  "title": "3 Turning Mistakes Every Beginner Makes",
+  "hook": "Stop making these dangerous turning mistakes.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Stop making these dangerous turning mistakes.",
+      "visual_search": "car turning sharply at city intersection"
+    },
+    {
+      "section": "Mistake 1",
+      "narration": "First, turning your wheels while waiting to turn left. If rear-ended, you get pushed directly into oncoming traffic. Keep your wheels pointed straight until you move.",
+      "visual_search": "car waiting to turn left at traffic light"
+    },
+    {
+      "section": "Mistakes 2 and 3",
+      "narration": "Second, swinging wide into adjacent lanes like you are driving a semi-truck. Stay in your lane. Third, braking mid-turn instead of slowing down before entering the curve.",
+      "visual_search": "driver hands turning steering wheel smoothly"
+    },
+    {
+      "section": "CTA and Loop",
+      "narration": "Like and follow for daily driving tips. Did you know the front wheel rule? Comment yes or no, and...",
+      "visual_search": "aerial view of cars navigating road curve"
+    }
+  ],
+  "description": "Are you making these common turning mistakes? Learn the essential defensive driving habits every beginner and teen driver needs to know at intersections.\n\nFrom wheel positioning while waiting for oncoming traffic to lane discipline, master safe turns in under a minute.\n\nSubscribe to Learn in 60 Seconds for daily driving tips and vehicle safety hacks.",
+  "tags": [
+    "driving tips for beginners",
+    "driving tips turning",
+    "driving tips for new drivers",
+    "driving tips for teens",
+    "how to drive a car",
+    "defensive driving tips",
+    "beginner driver mistakes",
+    "car turning tips",
+    "driving hacks",
+    "road safety tips"
+  ],
+  "hashtags": [
+    "#drivingtips",
+    "#newdriver",
+    "#carhacks"
+  ],
+  "thumbnail_text": "DON'T TURN LIKE THIS",
+  "why_it_will_work": "Directly targets high-volume search queries for 'driving tips turning' and 'driving tips for beginners', tapping into the proven popularity of driving mistake breakdowns on the channel.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-17T04:23:10.982110",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261217_042307_1/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261217_042307_1/thumbnail.jpg",
+  "duration_sec": 25.7,
+  "chapters": [],
+  "credits": [
+    "Video by Anderson Alves on Pexels: https://www.pexels.com/video/urban-night-traffic-at-busy-intersection-40450862/",
+    "Video by Joolsmagools  ®️ on Pexels: https://www.pexels.com/video/city-tram-on-urban-street-intersection-36532817/",
+    "Video by URBANSURF .me on Pexels: https://www.pexels.com/video/cars-waiting-at-the-traffic-lights-at-night-10727425/",
+    "Video by K on Pexels: https://www.pexels.com/video/urban-traffic-scene-with-modern-car-and-storefronts-32535750/",
+    "Video by Erik Mclean on Pexels: https://www.pexels.com/video/hands-on-hyundai-steering-wheel-13675325/",
+    "Video by Furkan Elveren on Pexels: https://www.pexels.com/video/a-person-driving-a-car-with-their-hands-on-the-steering-wheel-27374367/",
+    "Video by Taryn Elliott on Pexels: https://www.pexels.com/video/bird-s-eye-view-of-cars-on-the-road-8354614/",
+    "Video by Piotr Wojnowski on Pexels: https://www.pexels.com/video/aerial-view-of-curving-rural-road-39897020/"
+  ],
+  "playlist": "Driving & Car Tips in 60 Seconds",
+  "youtube_id": "fYUvWpCmV1s",
+  "youtube_url": "https://youtu.be/fYUvWpCmV1s",
+  "uploaded_at": "2026-12-17T04:25:49",
+  "privacy_locked": false
+}

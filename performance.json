@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-16T07:36:09.255420+00:00",
-  "subscribers": 95,
-  "total_views": 107436,
-  "public_videos": 140,
-  "shorts_views_90_days": 96065,
+  "generated_at": "2026-12-16T22:51:33.962322+00:00",
+  "subscribers": 96,
+  "total_views": 107566,
+  "public_videos": 142,
+  "shorts_views_90_days": 97484,
   "best": [
     {
       "id": "Kvs8BhKoPbA",
       "title": "What a Flashing Check Engine Light Really Means",
-      "views": 1005,
+      "views": 1041,
       "likes": 10,
       "comments": 0,
-      "age_days": 2.1,
-      "views_per_day": 490.0,
+      "age_days": 2.7,
+      "views_per_day": 387.5,
       "like_rate_pct": 1.0,
       "format": "short",
       "category": "Autos & Vehicles",
       "hook": "Most drivers fail this emergency quiz.",
       "published": "2026-12-14T06:22:51+00:00",
-      "score": 27.41
+      "score": 26.39
     },
     {
       "id": "0hhd6f2JMro",
@@ -26,52 +26,52 @@
       "views": 906,
       "likes": 4,
       "comments": 0,
-      "age_days": 2.1,
-      "views_per_day": 441.8,
+      "age_days": 2.7,
+      "views_per_day": 337.2,
       "like_rate_pct": 0.4,
       "format": "short",
       "category": "Autos & Vehicles",
       "hook": "Never buy a used motorcycle like this.",
       "published": "2026-12-14T06:22:57+00:00",
-      "score": 26.66
+      "score": 25.49
     },
     {
       "id": "ZLog44pUB-8",
       "title": "Stop Wrecking Your Tires On Speed Bumps",
-      "views": 999,
+      "views": 1000,
       "likes": 9,
       "comments": 0,
-      "age_days": 3.1,
-      "views_per_day": 326.8,
+      "age_days": 3.7,
+      "views_per_day": 270.8,
       "like_rate_pct": 0.9,
       "format": "short",
       "category": "Autos & Vehicles",
       "hook": "Stop slamming your brakes on speed bumps.",
       "published": "2026-12-13T06:14:12+00:00",
-      "score": 25.61
+      "score": 24.79
     },
     {
       "id": "dhyTaPKEnr4",
       "title": "3 Highway Merging Mistakes Every Beginner Makes",
-      "views": 910,
+      "views": 911,
       "likes": 6,
       "comments": 0,
-      "age_days": 3.1,
-      "views_per_day": 297.7,
+      "age_days": 3.7,
+      "views_per_day": 246.7,
       "like_rate_pct": 0.7,
       "format": "short",
       "category": "Autos & Vehicles",
       "hook": "Most drivers mess up highway merging.",
       "published": "2026-12-13T06:14:24+00:00",
-      "score": 25.1
+      "score": 24.29
     },
     {
       "id": "01Xm7Eq3mjI",
       "title": "3 Motorcycle Turning Mistakes Every Beginner Makes",
-      "views": 9399,
+      "views": 9482,
       "likes": 75,
       "comments": 5,
-      "age_days": 74.6,
+      "age_days": 75.3,
       "views_per_day": 126.0,
       "like_rate_pct": 0.8,
       "format": "long",
@@ -88,7 +88,7 @@
       "views": 12,
       "likes": 0,
       "comments": 0,
-      "age_days": 76.6,
+      "age_days": 77.2,
       "views_per_day": 0.2,
       "like_rate_pct": 0.0,
       "format": "short",
@@ -103,7 +103,7 @@
       "views": 7,
       "likes": 0,
       "comments": 0,
-      "age_days": 47.4,
+      "age_days": 48.1,
       "views_per_day": 0.1,
       "like_rate_pct": 0.0,
       "format": "long",
@@ -118,7 +118,7 @@
       "views": 6,
       "likes": 0,
       "comments": 0,
-      "age_days": 49.5,
+      "age_days": 50.1,
       "views_per_day": 0.1,
       "like_rate_pct": 0.0,
       "format": "long",
@@ -129,28 +129,26 @@
     }
   ],
   "category_views_per_day": {
-    "Autos & Vehicles": 35.3,
-    "Howto & Style": 32.4,
+    "Autos & Vehicles": 32.0,
+    "Howto & Style": 32.6,
     "Science & Technology": 5.6,
     "Education": 0.5
   },
   "category_video_counts": {
-    "Autos & Vehicles": 127,
-    "Howto & Style": 9,
+    "Autos & Vehicles": 128,
+    "Howto & Style": 8,
     "Science & Technology": 3,
     "Education": 1
   },
   "retention": {
-    "avg_view_pct_shorts": 68.8,
-    "avg_view_pct_long": 43.9,
-    "long_watch_hours_90d": 207.8,
-    "tips": [
-      "Shorts are watched less than 70%: cut words, get to the point faster, keep Shorts nearer 20-30 seconds."
-    ],
+    "avg_view_pct_shorts": 70.0,
+    "avg_view_pct_long": 44.0,
+    "long_watch_hours_90d": 213.3,
+    "tips": [],
     "best_for_subscribers": [
       {
         "title": "3 Motorcycle Turning Mistakes Every Beginner Makes",
-        "subscribers": 37
+        "subscribers": 38
       },
       {
         "title": "Why Your Motorcycle Swerves When You Lean",
