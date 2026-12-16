@@ -1,0 +1,58 @@
+{
+  "title": "Why Police Touch Your Taillight During Stops",
+  "hook": "Most drivers miss this subtle police move.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Most drivers miss this subtle police move.",
+      "visual_search": "police officer walking up to car traffic stop night"
+    },
+    {
+      "section": "Surprising Fact",
+      "narration": "When a police officer approaches your car during a traffic stop, they almost always tap your taillight. This classic officer safety tactic leaves their fingerprint on your vehicle to prove contact.",
+      "visual_search": "police officer hand tapping red car taillight close up"
+    },
+    {
+      "section": "Detail",
+      "narration": "It also guarantees the trunk is latched securely so nobody can surprise them from inside.",
+      "visual_search": "car trunk latch closing securely"
+    },
+    {
+      "section": "Outro and Loop",
+      "narration": "Follow for daily driving tips! Did you know this? Next time you pull over...",
+      "visual_search": "driver looking in side mirror at police lights"
+    }
+  ],
+  "description": "Ever wondered why police officers touch the back of your car during a traffic stop? This quick video explains the officer safety protocol behind touching your taillight or trunk lid.\n\nLearn daily driving safety tips and traffic laws in under 60 seconds with our fast tutorial series.\n\nSubscribe to Learn in 60 Seconds for daily driving tips, car safety advice, and beginner driver tricks!",
+  "tags": [
+    "driving tips",
+    "driving tips for new drivers",
+    "traffic stop tips",
+    "police traffic stop",
+    "car safety tips",
+    "beginner driver tips",
+    "driving tricks",
+    "why police touch taillight",
+    "police safety facts",
+    "auto facts",
+    "learn in 60 seconds"
+  ],
+  "hashtags": [
+    "#drivingtips",
+    "#carsafety",
+    "#drivereducation"
+  ],
+  "thumbnail_text": "WHY POLICE TAP TAILLIGHTS",
+  "why_it_will_work": "Leverages the massive viral interest in police stop videos ('4 cops pulled over...') by answering a genuine, educational driver safety question about traffic stops.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Autos & Vehicles",
+  "status": "draft",
+  "quality_problems": [
+    "fact-check: Claiming officers 'almost always' tap taillights is exaggerated, as the practice has largely been phased out in modern policing due to dashcams, bodycams, and tactical safety risks.; Tapping a taillight does not check if the trunk is latched; officers must physically push down on the trunk lid to verify it is secure."
+  ],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-16T13:07:37.795486"
+}

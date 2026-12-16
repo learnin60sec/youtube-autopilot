@@ -1,0 +1,76 @@
+{
+  "title": "How to Check Used Bike VIN and Title (Part 2)",
+  "hook": "Part 2! Never buy a bike without checking this.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Part 2! Never buy a bike without checking this.",
+      "visual_search": "inspecting motorcycle frame vin number tag"
+    },
+    {
+      "section": "Myth vs Fact 1",
+      "narration": "You think paid history reports are required, but you can check stolen and total-loss status for free on NICB's VINCheck website.",
+      "visual_search": "typing vin number on laptop keyboard screen"
+    },
+    {
+      "section": "Myth vs Fact 2",
+      "narration": "Don't assume a physical title means zero debt. Always verify with the DMV that no active lien exists, or the bank can repossess your bike.",
+      "visual_search": "hand holding clean vehicle title paper"
+    },
+    {
+      "section": "Outro and Loop",
+      "narration": "Follow for daily motorcycle tips! Would you try this check? Always remember...",
+      "visual_search": "motorcycle rider nodding head in helmet"
+    }
+  ],
+  "description": "Part 2 of our Used Bike Buying Guide! Learn how to run a free VIN check to spot stolen or salvage motorcycles and verify title liens before paying cash.\n\nAvoid getting scammed on used motorcycle sales by using official tools like NICB VINCheck and local DMV title verification.\n\nSubscribe to Learn in 60 Seconds for short, practical motorcycle and car buying tips!",
+  "tags": [
+    "how to drive a motorcycle",
+    "used bike buying guide",
+    "motorcycle vin check",
+    "stolen motorcycle check",
+    "used motorcycle tips",
+    "motorcycle title check",
+    "avoid motorcycle scams",
+    "motorcycle tips for beginners",
+    "used motorcycle buyer guide",
+    "learn in 60 seconds"
+  ],
+  "hashtags": [
+    "#motorcycle",
+    "#usedbikes",
+    "#bikelife"
+  ],
+  "thumbnail_text": "FREE VIN & TITLE CHECK",
+  "why_it_will_work": "Fulfills the promised sequel to the top-performing 'How to Spot a Stolen Motorcycle (Part 1)' video while tapping into hot search trends around stolen bikes and used vehicle buying.",
+  "fact_check_notes": [],
+  "series": {
+    "name": "Used Bike Buying Guide",
+    "part": 2
+  },
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-16T13:08:41.351903",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261216_130723_2/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261216_130723_2/thumbnail.jpg",
+  "duration_sec": 22.1,
+  "chapters": [],
+  "credits": [
+    "Video by setengah lima sore on Pexels: https://www.pexels.com/video/exciting-motorcycle-dirt-track-racing-in-indonesia-31623358/",
+    "Video by Thangaraj Editor on Pexels: https://www.pexels.com/video/motorcycle-repair-in-garage-workshop-34946392/",
+    "Video by SFUMARRA on Pexels: https://www.pexels.com/video/close-up-of-hands-typing-on-laptop-keyboard-40305641/",
+    "Video by Mike Jones on Pexels: https://www.pexels.com/video/a-person-typing-on-laptop-keyboard-9047447/",
+    "Video by RDNE Stock project on Pexels: https://www.pexels.com/video/a-person-holding-a-brown-paper-bag-with-a-quote-7563939/",
+    "Video by Monstera Production on Pexels: https://www.pexels.com/video/close-up-video-of-a-person-holding-a-paper-9305955/",
+    "Video by KUTLUER ERDAL Triumph rider on Pexels: https://www.pexels.com/video/urban-motorcycle-ride-in-narrow-alleyway-37154836/"
+  ],
+  "playlist": "Driving & Car Tips in 60 Seconds",
+  "youtube_id": "4QJAHVeCKd4",
+  "youtube_url": "https://youtu.be/4QJAHVeCKd4",
+  "uploaded_at": "2026-12-16T13:29:42",
+  "privacy_locked": false
+}
