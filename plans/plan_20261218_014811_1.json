@@ -1,0 +1,60 @@
+{
+  "title": "Can You Pass This Emergency Driving Quiz? (Part 1)",
+  "hook": "Most drivers fail this emergency braking quiz.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Most drivers fail this emergency braking quiz.",
+      "visual_search": "car driving fast down highway dashboard view"
+    },
+    {
+      "section": "Quiz Question",
+      "narration": "Your brakes suddenly soft-fail on the highway. What is your first move: pull the handbrake hard, or pump the brake pedal?",
+      "visual_search": "driver stepping on brake pedal close up"
+    },
+    {
+      "section": "Answer Reveal",
+      "narration": "The answer is pump the brake pedal! Slamming the parking brake at high speed can lock your rear wheels and cause a dangerous spin. Pumping can restore lost hydraulic pressure.",
+      "visual_search": "car smoothly slowing down on road"
+    },
+    {
+      "section": "Outro & CTA",
+      "narration": "Did you get this right? Comment yes or no. Like this video, and follow so you don't miss Part 2!",
+      "visual_search": "driver holding steering wheel safely"
+    }
+  ],
+  "description": "Test your driving knowledge with this emergency driving quiz! Learn what to do if your brakes fail while driving on the highway. Perfect driving tips for beginners and new drivers learning vehicle safety.\n\nSubscribe to Learn in 60 Seconds for quick daily driving tips and tricks to keep you safe on the road.",
+  "tags": [
+    "driving tips for beginners",
+    "driving tips and tricks",
+    "new drivers",
+    "driving emergency tips",
+    "brake failure quiz",
+    "how to drive safely",
+    "driving tips for teens",
+    "car safety tips",
+    "learn to drive"
+  ],
+  "hashtags": [
+    "#DrivingTips",
+    "#CarTips",
+    "#LearnToDrive"
+  ],
+  "thumbnail_text": "EMERGENCY BRAKE QUIZ",
+  "why_it_will_work": "Leverages the strong performance of driving quizzes on the channel, targets key search terms for new drivers, and creates high engagement through a interactive quiz hook and series structure.",
+  "fact_check_notes": [],
+  "series": {
+    "name": "Emergency Driving Quizzes",
+    "part": 1,
+    "next_part_idea": "What to do if your gas pedal gets stuck under the floor mat while driving."
+  },
+  "category": "Autos & Vehicles",
+  "status": "draft",
+  "quality_problems": [
+    "fact-check: Unsubstantiated claim that 'most drivers fail' the quiz.; The claim about handbrakes causing a spin is misleading for modern vehicles with Electronic Parking Brakes (EPB), which safely engage emergency braking via ABS."
+  ],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-18T01:49:00.057672"
+}

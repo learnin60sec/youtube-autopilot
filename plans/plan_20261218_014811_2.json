@@ -1,0 +1,73 @@
+{
+  "title": "Why Your Car Cuts Power on Slippery Roads",
+  "hook": "Most drivers panic when this light flashes.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Most drivers panic when this light flashes.",
+      "visual_search": "car dashboard warning light flashing close up"
+    },
+    {
+      "section": "Explanation Part 1",
+      "narration": "When accelerating on snow or wet roads, your car's computer continuously monitors how fast your wheels spin. If one tire loses grip and spins out of control, traction control instantly steps in.",
+      "visual_search": "car tire spinning on icy snow road"
+    },
+    {
+      "section": "Explanation Part 2",
+      "narration": "It automatically cuts engine throttle and taps that wheel brake so your tires regain traction instantly.",
+      "visual_search": "car maintaining control driving in snow"
+    },
+    {
+      "section": "Outro & CTA",
+      "narration": "Like if this helped, follow for daily driving tips. Does your car have traction control? Comment yes or no. Whenever you drive on slick winter roads...",
+      "visual_search": "car driving safely through winter storm"
+    }
+  ],
+  "description": "Ever wondered why your car suddenly loses power on wet or icy roads? In this short guide, we explain how traction control systems work in simple terms.\n\nLearn essential winter driving tips for beginners and new drivers to stay safe in snowy condition. Subscribe for daily 60-second driving explanations!",
+  "tags": [
+    "how to drive in snow",
+    "driving tips for beginners",
+    "traction control explained",
+    "car dashboard symbols",
+    "winter driving tips",
+    "driving tips and tricks",
+    "car mechanics explained",
+    "driving tips for teens"
+  ],
+  "hashtags": [
+    "#DrivingTips",
+    "#WinterDriving",
+    "#CarMechanics"
+  ],
+  "thumbnail_text": "WHY POWER CUTS",
+  "why_it_will_work": "Captures high search volume for 'how to drive in snow' while answering a common driver concern about traction control dashboard lights using the channel's proven high-retention simple explanation format.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-18T01:50:36.145088",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261218_014811_2/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261218_014811_2/thumbnail.jpg",
+  "duration_sec": 26.2,
+  "chapters": [],
+  "credits": [
+    "Video by Asiye Betül Dokuyucu on Pexels: https://www.pexels.com/video/classic-car-dashboard-close-up-interior-36474526/",
+    "Video by khezez  | خزاز on Pexels: https://www.pexels.com/video/close-up-of-car-dashboard-speedometer-35585177/",
+    "Video by Mirza  Muneeb on Pexels: https://www.pexels.com/video/snowy-night-drive-on-icy-road-30157068/",
+    "Video by binary Ego on Pexels: https://www.pexels.com/video/car-driving-in-snow-14034842/",
+    "Video by I Am Sorin on Pexels: https://www.pexels.com/video/car-driving-along-road-in-winter-11007606/",
+    "Video by serkan atay on Pexels: https://www.pexels.com/video/a-car-driving-down-a-road-in-the-snow-19850345/",
+    "Video by I Am Sorin on Pexels: https://www.pexels.com/video/view-from-car-driving-in-winter-11007625/",
+    "Video by Meghna Ramakrishnan on Pexels: https://www.pexels.com/video/snowy-winter-drive-through-canadian-blizzard-30358980/",
+    "Video by HÜSEYİN AVCI on Pexels: https://www.pexels.com/video/driving-on-a-snowy-road-in-winter-35815439/"
+  ],
+  "playlist": "Driving & Car Tips in 60 Seconds",
+  "youtube_id": "ehzhm6ggkpM",
+  "youtube_url": "https://youtu.be/ehzhm6ggkpM",
+  "uploaded_at": "2026-12-18T02:05:51",
+  "privacy_locked": false
+}
