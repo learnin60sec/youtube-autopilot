@@ -1,0 +1,54 @@
+{
+  "title": "Why Your Car Gas Pedal Has a Hidden Click",
+  "hook": "Push your gas pedal all down.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Push your gas pedal all down.",
+      "visual_search": "driver foot pressing gas pedal floor"
+    },
+    {
+      "section": "Explanation",
+      "narration": "Notice that extra click at the very bottom of the travel? That is the kick-down switch. In automatic cars, pressing past it forces an immediate downshift for maximum acceleration when passing.",
+      "visual_search": "car speeding fast on highway interior view"
+    },
+    {
+      "section": "Call to action and loop",
+      "narration": "Try it on your next drive. Like if this helped, follow for daily car tips. Did you know about this switch? Comment yes or no.",
+      "visual_search": "modern car dashboard accelerator pedal"
+    }
+  ],
+  "description": "Did you know your car gas pedal has a hidden click at the very bottom? Learn how the kick-down switch works to give you instant acceleration when passing other vehicles.\n\nQuick automotive knowledge and driving tips for new drivers.",
+  "tags": [
+    "driving tips for new drivers",
+    "driving tips and tricks",
+    "car secrets",
+    "how to drive an automatic",
+    "car features",
+    "acceleration tips",
+    "driving advice",
+    "car hacks",
+    "vehicle features",
+    "beginner driver tips",
+    "car guide",
+    "auto knowledge"
+  ],
+  "hashtags": [
+    "#cartips",
+    "#drivinghacks",
+    "#carfacts"
+  ],
+  "thumbnail_text": "HIDDEN PEDAL CLICK",
+  "why_it_will_work": "Taps into curiosity about hidden car features that most drivers never notice or understand.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Howto & Style",
+  "status": "draft",
+  "quality_problems": [
+    "fact-check: A physical click or mechanical kick-down switch at the bottom of the accelerator pedal is only present in select vehicles (primarily certain European makes), not all or most automatic cars."
+  ],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-19T01:47:43.327019"
+}

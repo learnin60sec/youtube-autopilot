@@ -1,0 +1,68 @@
+{
+  "title": "What Happens If You Drive With Your Hand on the Shifter",
+  "hook": "Stop resting your hand right there.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Stop resting your hand right there.",
+      "visual_search": "driver hand resting on gear shifter close up"
+    },
+    {
+      "section": "Explanation",
+      "narration": "Resting your hand on the gear shifter puts constant weight on the internal selector fork. Over time, this friction wears down the brass synchronizers and causes premature transmission damage.",
+      "visual_search": "manual car transmission internal gears mechanics"
+    },
+    {
+      "section": "Call to action and loop",
+      "narration": "Keep both hands on the wheel. Like if this helped, follow for daily driving tips. Do you rest your hand on the shifter? Comment yes or no.",
+      "visual_search": "hands on steering wheel driving safely"
+    }
+  ],
+  "description": "Stop resting your hand on the gear shifter while driving. This common habit causes premature wear and tear on your car's transmission system.\n\nLearn essential driving tips and automotive maintenance facts in under 60 seconds.",
+  "tags": [
+    "driving tips for beginners",
+    "driving tips and tricks",
+    "how to drive a car",
+    "car maintenance",
+    "driving habits",
+    "manual transmission",
+    "automatic transmission",
+    "car tips",
+    "driving advice",
+    "learn to drive",
+    "beginner drivers",
+    "car care tips"
+  ],
+  "hashtags": [
+    "#drivingtips",
+    "#carmaintenance",
+    "#cartips"
+  ],
+  "thumbnail_text": "STOP DOING THIS",
+  "why_it_will_work": "Leverages viewer curiosity about common bad driving habits, matching high-performing educational automotive content.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-19T01:46:43.100254",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261219_014642_1/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261219_014642_1/thumbnail.jpg",
+  "duration_sec": 18.3,
+  "chapters": [],
+  "credits": [
+    "Video by Erik Mclean on Pexels: https://www.pexels.com/video/adjusting-car-seat-heater-level-close-up-41269614/",
+    "Video by Anastasia  Shuraeva on Pexels: https://www.pexels.com/video/a-man-repairing-a-broken-car-8469666/",
+    "Video by Polina Istomina on Pexels: https://www.pexels.com/video/dynamic-racing-car-pov-on-track-37622449/",
+    "Video by Furkan Elveren on Pexels: https://www.pexels.com/video/a-person-is-driving-a-car-with-their-hands-on-the-steering-wheel-27445075/",
+    "Video by Furkan Elveren on Pexels: https://www.pexels.com/video/a-person-driving-a-car-with-their-hands-on-the-steering-wheel-27374367/"
+  ],
+  "playlist": "Driving & Car Tips in 60 Seconds",
+  "youtube_id": "tDIzh2qe20Y",
+  "youtube_url": "https://youtu.be/tDIzh2qe20Y",
+  "uploaded_at": "2026-12-19T01:48:40",
+  "privacy_locked": false
+}
