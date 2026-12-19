@@ -1,0 +1,83 @@
+{
+  "title": "Stop Doing This When Merging (Part 1)",
+  "hook": "Stop slamming your brakes on ramps.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Stop slamming your brakes on ramps.",
+      "visual_search": "driver slamming car brakes on highway ramp"
+    },
+    {
+      "section": "Body",
+      "narration": "Many new drivers panic at the end of an on-ramp and stop completely. This forces the car behind you to slam on their brakes too, creating a massive pile-up hazard.",
+      "visual_search": "cars merging dangerously fast on highway"
+    },
+    {
+      "section": "Body",
+      "narration": "Instead, match highway speed before you reach the solid white line so you can slide smoothly into traffic.",
+      "visual_search": "smooth highway driving interior view"
+    },
+    {
+      "section": "Call to Action",
+      "narration": "Like if this helped, follow so you don't miss Part 2!",
+      "visual_search": "hands on steering wheel highway driving"
+    },
+    {
+      "section": "Loop / Question",
+      "narration": "Do you speed up or coast? Comment below, because you need to stop slamming your brakes on ramps.",
+      "visual_search": "dashboard speedometer close up"
+    }
+  ],
+  "description": "Learn the most critical rule for merging onto fast-moving highways safely. Stop making common beginner mistakes and master your driving skills today.",
+  "tags": [
+    "driving tips",
+    "driving tips for beginners",
+    "highway merging",
+    "new drivers",
+    "driving lessons",
+    "car safety",
+    "driver education",
+    "traffic rules",
+    "beginner drivers",
+    "driving guide"
+  ],
+  "hashtags": [
+    "#drivingtips",
+    "#newdriver",
+    "#cartips"
+  ],
+  "thumbnail_text": "STOP MERGING WRONG",
+  "why_it_will_work": "Taps into strong search demand for beginner driving tips with an urgent, corrective hook that stops the scroll.",
+  "fact_check_notes": [],
+  "series": {
+    "name": "Highway Merging Secrets",
+    "part": 1,
+    "next_part_idea": "How to handle a merging lane that ends unexpectedly"
+  },
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-20T01:00:15.735022",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261220_010014_1/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261220_010014_1/thumbnail.jpg",
+  "duration_sec": 23.8,
+  "chapters": [],
+  "credits": [
+    "Video by Image Hunter on Pexels: https://www.pexels.com/video/driving-car-on-road-13229385/",
+    "Video by Altaf Shah on Pexels: https://www.pexels.com/video/birds-eye-view-on-traffic-on-highway-11573669/",
+    "Video by Hasan basri Yentekün on Pexels: https://www.pexels.com/video/highway-drive-with-sports-cars-on-a-sunny-day-40354632/",
+    "Video by Joffray Jouve on Pexels: https://www.pexels.com/video/a-car-driving-on-a-highway-at-night-19653393/",
+    "Video by musafirdost08 on Pexels: https://www.pexels.com/video/driving-during-sunrise-on-quiet-highway-35485780/",
+    "Video by Gentayangan on Pexels: https://www.pexels.com/video/smooth-highway-drive-under-blue-sky-34683240/",
+    "Video by Furkan Elveren on Pexels: https://www.pexels.com/video/a-person-is-driving-a-car-with-their-hands-on-the-steering-wheel-27445075/",
+    "Video by khezez  | خزاز on Pexels: https://www.pexels.com/video/close-up-of-car-dashboard-speedometer-35585177/"
+  ],
+  "playlist": "Driving & Car Tips in 60 Seconds",
+  "youtube_id": "HRp7QDXnTAY",
+  "youtube_url": "https://youtu.be/HRp7QDXnTAY",
+  "uploaded_at": "2026-12-20T01:02:11",
+  "privacy_locked": false
+}

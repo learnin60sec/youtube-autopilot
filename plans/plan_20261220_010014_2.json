@@ -1,0 +1,62 @@
+{
+  "title": "3 Parking Mistakes Every Beginner Makes",
+  "hook": "Never turn your wheels like this.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Never turn your wheels like this.",
+      "visual_search": "driver turning steering wheel aggressively"
+    },
+    {
+      "section": "Body",
+      "narration": "Mistake one: turning your steering wheel while the car is completely stationary. This damages your steering linkage and wears down your tires.",
+      "visual_search": "close up of car tire turning on asphalt"
+    },
+    {
+      "section": "Body",
+      "narration": "Mistake two: relying only on mirrors instead of looking over your shoulder. Mistake three: forgetting to engage your parking brake before putting the car in park.",
+      "visual_search": "driver looking over shoulder backing up"
+    },
+    {
+      "section": "Call to Action",
+      "narration": "Like this video if you learned something new today, and follow for daily car tips.",
+      "visual_search": "car dashboard parking gear shift"
+    },
+    {
+      "section": "Loop / Question",
+      "narration": "Did you know this? Comment yes or no, because you should never turn your wheels like this.",
+      "visual_search": "parking lot overhead view cars"
+    }
+  ],
+  "description": "Avoid these three common parking mistakes that damage your vehicle and make parallel or stall parking much harder than it needs to be.",
+  "tags": [
+    "driving tips",
+    "parking tips",
+    "car maintenance",
+    "beginner drivers",
+    "how to drive",
+    "driving lessons",
+    "car mistakes",
+    "parking tutorial",
+    "driving advice",
+    "vehicle care"
+  ],
+  "hashtags": [
+    "#parking",
+    "#drivingtips",
+    "#carmaintenance"
+  ],
+  "thumbnail_text": "3 PARKING MISTAKES",
+  "why_it_will_work": "Uses proven listicle format combined with a myth-busting hook about steering wheel wear that drives high engagement.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Autos & Vehicles",
+  "status": "draft",
+  "quality_problems": [
+    "fact-check: Dry steering (turning wheels while stationary) is generally discouraged for excessive tire wear, but stating it damages the steering linkage is an exaggeration for modern power steering systems.; Mistake three is factually confused: putting an automatic car in 'park' engages the transmission parking pawl, and the parking brake is a separate mechanism. Forgetting the parking brake is common, but the phrasing implies it must be done before putting the car in park incorrectly."
+  ],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-20T01:00:16.662283"
+}
