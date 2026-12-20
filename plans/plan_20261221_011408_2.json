@@ -1,0 +1,77 @@
+{
+  "title": "Highway Merging Secrets (Part 2)",
+  "hook": "Part 2! Never panic when lanes end.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Part 2! Never panic when lanes end.",
+      "visual_search": "highway merging lane ending sign"
+    },
+    {
+      "section": "Quiz",
+      "narration": "Quick driving quiz. When a merging lane ends unexpectedly, should you stop completely on the ramp, or match highway speed and zip merge? Think fast.",
+      "visual_search": "car driving up highway entrance ramp"
+    },
+    {
+      "section": "Answer",
+      "narration": "If you guessed stop completely, you risk a rear-end collision. Always match the flow of traffic and zipper merge smoothly into the gap.",
+      "visual_search": "cars merging smoothly on busy highway"
+    },
+    {
+      "section": "Call to action",
+      "narration": "Like if this helped, follow for daily driving tips. Have you ever gotten stuck on a short ramp? Comment below.",
+      "visual_search": "heavy traffic merging on freeway"
+    }
+  ],
+  "description": "Part 2 of Highway Merging Secrets! Discover exactly how to handle a merging lane that ends unexpectedly without slamming your brakes. Essential advice for handling highway ramps safely.",
+  "tags": [
+    "highway merging secrets",
+    "driving tips for beginners",
+    "highway driving tips",
+    "how to merge on highway",
+    "driving tips and tricks",
+    "traffic merging help",
+    "new driver tips",
+    "safe driving",
+    "road safety",
+    "driving quiz"
+  ],
+  "hashtags": [
+    "#highwaymerging",
+    "#drivingtips",
+    "#cardrivers"
+  ],
+  "thumbnail_text": "LANE ENDS MISTAKE",
+  "why_it_will_work": "Directly continues a successful channel series format, fulfilling viewer curiosity about unexpected lane endings on highways.",
+  "fact_check_notes": [],
+  "series": {
+    "name": "Highway Merging Secrets",
+    "part": 2
+  },
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-21T01:14:11.784826",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261221_011408_2/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261221_011408_2/thumbnail.jpg",
+  "duration_sec": 23.0,
+  "chapters": [],
+  "credits": [
+    "Video by Thanaa Rabbaa on Pexels: https://www.pexels.com/video/rainy-day-city-road-with-red-bus-lane-34409939/",
+    "Video by Gentayangan on Pexels: https://www.pexels.com/video/smooth-highway-drive-under-blue-sky-34683240/",
+    "Video by Amanat Ali Warraich on Pexels: https://www.pexels.com/video/a-car-is-driving-down-the-highway-next-to-a-fence-20492250/",
+    "Video by Basit Manzoor on Pexels: https://www.pexels.com/video/driving-through-scenic-mountain-view-highway-37248034/",
+    "Video by serkan atay on Pexels: https://www.pexels.com/video/an-aerial-view-of-a-highway-with-cars-on-it-19452742/",
+    "Video by João  Pavese on Pexels: https://www.pexels.com/video/busy-highway-traffic-on-a-sunny-day-33506248/",
+    "Video by Sururi Ballıdağ Director on Pexels: https://www.pexels.com/video/heavy-istanbul-traffic-during-daytime-rush-hour-29136155/",
+    "Video by Grigoriy Bunkov on Pexels: https://www.pexels.com/video/high-angle-view-of-vehicles-on-an-freeway-11440637/"
+  ],
+  "playlist": "Driving & Car Tips in 60 Seconds",
+  "youtube_id": "m7guekCrgqY",
+  "youtube_url": "https://youtu.be/m7guekCrgqY",
+  "uploaded_at": "2026-12-21T01:25:11",
+  "privacy_locked": false
+}

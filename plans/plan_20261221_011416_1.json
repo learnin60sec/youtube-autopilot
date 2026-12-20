@@ -1,0 +1,132 @@
+{
+  "title": "Why Your Car Stalls When You Release the Clutch Too Fast",
+  "hook": "Stop dumping your clutch unless you want to stall out in the middle of a busy intersection.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Stop dumping your clutch unless you want to stall out in the middle of a busy intersection. If you are learning how to drive a manual car, you have definitely felt that violent jerk followed by absolute silence when the engine suddenly dies. It is frustrating, embarrassing, and honestly, a little scary the first few times it happens. But today, you are going to learn exactly why your car does that. We are going to look under the hood at how the engine and transmission connect, and more importantly, how you can stop stalling forever by mastering just one simple pedal movement. By the end of this quick video, you will know exactly where your clutch bite point is and how to release it smoothly every single time, whether you are parking in a tight driveway or starting on a steep hill. No more guessing, no more bouncing around, and no more holding up traffic behind you. Let's dive right into how your car actually talks to your feet.",
+      "visual_search": "driver foot operating clutch pedal in manual car"
+    },
+    {
+      "section": "The Bite Point Explained",
+      "narration": "To understand why your car violently bucks or dies, you first need to know what the clutch actually does underneath your feet. It is really just two heavy metal discs spinning at completely different speeds. When you press the clutch pedal all the way down to the floor, those two discs are held safely apart. But when you slowly lift your foot back up, they begin to press together. The bite point is that exact, magical millimeter where the spinning engine flywheel and the transmission clutch disc finally touch and start grabbing each other. Think of it like gently dropping a spinning record onto a stationary turntable. If you drop it too fast, the motor jams. If you slide it in smoothly, they spin together as one. Right at this bite point, your car is transitioning from relying entirely on the engine to starting to move the heavy weight of the entire vehicle. Mastering this tiny zone is the ultimate secret to never stalling again. But what happens inside the engine the exact microsecond you miss that sweet spot?",
+      "visual_search": "manual transmission clutch disc mechanical diagram animation"
+    },
+    {
+      "section": "Why Stalling Happens",
+      "narration": "Think about what is actually happening underneath your car when you drive a manual. Inside, you have two metal discs spinning at very different speeds. One is connected directly to your engine, and the other is connected to your wheels. When you release the clutch pedal too fast, those two spinning discs slam together instantly. If your car is moving too slowly or your engine simply does not have enough power at that exact second, the sudden friction overpowers the engine and chokes it completely dead. It is very similar to jamming a thick stick straight into the spokes of a fast-spinning bicycle wheel. The momentum just stops cold. If you're learning something, subscribe, it helps a lot. But what if I told you there is a specific pedal trick that lets you skip this entire rough phase completely?",
+      "visual_search": "car engine stalling dashboard warning lights glowing"
+    },
+    {
+      "section": "Finding the Sweet Spot",
+      "narration": "To stop stalling every time you try to get the car moving, you need to master a simple two-stage release. Instead of just lifting your foot up in one continuous motion, try breaking it down into steps. First, lift the clutch pedal up smoothly and relatively quickly until you reach that bite point where you actually feel the engine vibration change and the car's nose lift slightly. Pause right there. Hold your foot completely still at that exact sweet spot for just one second while the car begins to roll forward under its own power. Once you feel the vehicle moving smoothly, you can finally lift the rest of the way off the pedal without any sudden jumps. Practice this pause in an empty parking lot, and you will quickly build the muscle memory needed for smooth starts every single time. But what happens when you are facing a steep uphill slope and need even more control?",
+      "visual_search": "driver hands shifting manual gear stick inside car"
+    },
+    {
+      "section": "The Advanced Trick",
+      "narration": "Once you master the basics, here is the advanced trick that changes everything. It comes down to what you do with your heel. Most beginners make the mistake of lifting their entire leg up off the floor when letting the clutch out. Instead, try keeping your heel planted firmly on the floorboard at all times, and use only your ankle to pivot. Think of it like operating the gas pedal. Keeping your heel anchored acts like a stabilizing pivot point, giving your foot micro-control over the clutch pressure. This tiny adjustment completely eliminates jerky starts and makes smooth shifting feel totally natural. Now, what is the hardest part of driving a manual car for you? Let us know in the comments below. But before you head out to practice this, there is one rare mistake even experienced drivers make on hills that ruins a clutch in minutes.",
+      "visual_search": "close up of driver foot heel planted on car floor"
+    },
+    {
+      "section": "Recap and Outro",
+      "narration": "To recap everything we covered today: always keep your heel planted for better control, locate that crucial bite point where the gears connect, pause for a second to let the engine match speeds, and avoid dumping the pedal too fast. Building this simple muscle memory takes a little time, but once you get it down, you will never stall out at a busy green light or on a hill ever again. It is all about practice and getting a feel for your specific vehicle's pedals. Here is our question for you: what was the hardest part of learning to drive stick shift for you? Drop your answer in the comments below. And if you want to master even more essential driving skills, make sure to click on the next video on your screen right now. Thanks for watching, and drive safely out there.",
+      "visual_search": "car driving smoothly on empty highway at sunset"
+    }
+  ],
+  "description": "Learn why manual cars stall when you release the clutch too fast and how to find the bite point every time. Master stick shift driving basics quickly with this simple guide.",
+  "tags": [
+    "how to drive a manual car",
+    "how to drive stick shift",
+    "driving tips for beginners",
+    "manual transmission",
+    "clutch bite point",
+    "how to stop stalling",
+    "stick shift basics",
+    "learn manual driving",
+    "driving tutorial",
+    "car tips"
+  ],
+  "hashtags": [
+    "#manualcar",
+    "#stickshift",
+    "#drivingtips"
+  ],
+  "thumbnail_text": "STOP STALLING",
+  "why_it_will_work": "Taps into high-volume beginner searches for manual driving while delivering instant, practical mechanical clarity.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "long",
+  "language": "English",
+  "created_at": "2026-12-21T01:14:33.804159",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261221_011416_1/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261221_011416_1/thumbnail.jpg",
+  "duration_sec": 278.4,
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Hook"
+    },
+    {
+      "t": 49,
+      "title": "The Bite Point Explained"
+    },
+    {
+      "t": 104,
+      "title": "Why Stalling Happens"
+    },
+    {
+      "t": 147,
+      "title": "Finding the Sweet Spot"
+    },
+    {
+      "t": 193,
+      "title": "The Advanced Trick"
+    },
+    {
+      "t": 238,
+      "title": "Recap and Outro"
+    }
+  ],
+  "credits": [
+    "Video by Alena Darmel on Pexels: https://www.pexels.com/video/close-up-of-a-foot-stepping-on-a-go-kart-pedal-8155680/",
+    "Video by Özgür Sürmeli on Pexels: https://www.pexels.com/video/child-shifting-gears-in-a-car-interior-close-up-34593373/",
+    "Video by Erik Mclean on Pexels: https://www.pexels.com/video/a-man-is-driving-a-car-with-his-hand-on-the-steering-wheel-16685623/",
+    "Video by KoolShooters on Pexels: https://www.pexels.com/video/a-person-grabbing-a-gun-inside-a-car-8104919/",
+    "Video by Burak Bahadır  Büyükkılınç on Pexels: https://www.pexels.com/video/turning-ignition-key-in-vehicle-interior-41646525/",
+    "Video by Coverr on Pexels: https://www.pexels.com/video/video-of-a-mechanical-screwdriver-853934/",
+    "Video by Yusuf Çelik on Pexels: https://www.pexels.com/video/a-person-removing-tires-8316568/",
+    "Video by Andrey Kirievskiy on Pexels: https://www.pexels.com/video/sparks-during-metal-processing-14315016/",
+    "Video by Ricky Esquivel on Pexels: https://www.pexels.com/video/shifting-gears-of-a-car-4707185/",
+    "Video by Rajesh Kumar on Pexels: https://www.pexels.com/video/car-gear-shift-18911703/",
+    "Video by Ankit on Pexels: https://www.pexels.com/video/a-machine-working-1183118/",
+    "Video by Erik Mclean on Pexels: https://www.pexels.com/video/dashboard-in-car-after-launching-engine-13850345/",
+    "Video by Obada Abdullah on Pexels: https://www.pexels.com/video/closeup-of-illuminated-car-dashboard-gauges-30752440/",
+    "Video by Yash Patel on Pexels: https://www.pexels.com/video/modern-car-dashboard-with-digital-display-36079508/",
+    "Video by Ali  Alcántara on Pexels: https://www.pexels.com/video/a-man-driving-a-car-with-a-steering-wheel-and-dashboard-17770564/",
+    "Video by Dan Bleden on Pexels: https://www.pexels.com/video/close-up-of-an-illuminated-car-tachometer-16431350/",
+    "Video by Erik Mclean on Pexels: https://www.pexels.com/video/close-up-of-hand-shifting-car-gear-in-modern-vehicle-41272390/",
+    "Video by Rob  Cot on Pexels: https://www.pexels.com/video/shift-gear-2075171/",
+    "Video by Erik Mclean on Pexels: https://www.pexels.com/video/a-person-is-driving-a-car-with-a-steering-wheel-16304650/",
+    "Video by Gustavo Fring on Pexels: https://www.pexels.com/video/a-man-cleaning-a-car-4823673/",
+    "Video by Andrew Kota on Pexels: https://www.pexels.com/video/man-plug-in-a-key-while-starting-engine-of-a-car-3916351/",
+    "Video by K on Pexels: https://www.pexels.com/video/close-up-of-race-car-driver-head-9737839/",
+    "Video by Bence Szemerey on Pexels: https://www.pexels.com/video/close-up-on-hands-driving-car-10579034/",
+    "Video by Kamaji Ogino on Pexels: https://www.pexels.com/video/a-close-up-footage-of-a-person-removing-high-heels-shoe-5075511/",
+    "Video by Tim  Samuel on Pexels: https://www.pexels.com/video/video-of-a-person-driving-and-holding-the-steering-wheel-5834300/",
+    "Video by Kampus Production on Pexels: https://www.pexels.com/video/person-driving-a-car-8630309/",
+    "Video by Sergen Yetimoğlu on Pexels: https://www.pexels.com/video/a-car-driving-on-a-highway-at-sunset-27622908/",
+    "Video by Arsel Ozgurdal on Pexels: https://www.pexels.com/video/a-car-driving-on-a-road-at-sunset-9573936/",
+    "Video by Jer Rey on Pexels: https://www.pexels.com/video/a-car-driving-on-a-highway-with-a-bridge-in-the-background-17956701/",
+    "Video by Dominik Zítka on Pexels: https://www.pexels.com/video/empty-urban-highway-with-passing-cars-at-night-40496294/",
+    "Video by Mustafa ÇETİN on Pexels: https://www.pexels.com/video/scenic-drive-at-sunset-on-country-road-32509203/"
+  ],
+  "playlist": "Full Guides (Long Videos)",
+  "youtube_id": "InYcwzoCm40",
+  "youtube_url": "https://youtu.be/InYcwzoCm40",
+  "uploaded_at": "2026-12-21T01:24:57",
+  "privacy_locked": false
+}

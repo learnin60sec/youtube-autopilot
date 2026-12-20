@@ -1,84 +1,84 @@
 {
-  "generated_at": "2026-12-19T19:28:37.991459+00:00",
-  "subscribers": 101,
-  "total_views": 112094,
-  "public_videos": 147,
-  "shorts_views_90_days": 100450,
+  "generated_at": "2026-12-20T19:43:59.069593+00:00",
+  "subscribers": 102,
+  "total_views": 113397,
+  "public_videos": 148,
+  "shorts_views_90_days": 101505,
   "best": [
+    {
+      "id": "HRp7QDXnTAY",
+      "title": "Stop Doing This When Merging (Part 1)",
+      "views": 858,
+      "likes": 7,
+      "comments": 0,
+      "age_days": 1.0,
+      "views_per_day": 851.2,
+      "like_rate_pct": 0.8,
+      "format": "short",
+      "category": "Autos & Vehicles",
+      "hook": "Stop slamming your brakes on ramps.",
+      "published": "2026-12-19T19:32:32+00:00",
+      "score": 29.71
+    },
     {
       "id": "tDIzh2qe20Y",
       "title": "What Happens If You Drive With Your Hand on the Shifter",
-      "views": 911,
+      "views": 1008,
       "likes": 5,
       "comments": 0,
-      "age_days": 1.0,
-      "views_per_day": 911.0,
+      "age_days": 2.0,
+      "views_per_day": 510.2,
       "like_rate_pct": 0.5,
       "format": "short",
       "category": "Autos & Vehicles",
       "hook": "Stop resting your hand right there.",
       "published": "2026-12-18T20:18:55+00:00",
-      "score": 29.85
+      "score": 27.34
     },
     {
       "id": "ehzhm6ggkpM",
       "title": "Why Your Car Cuts Power on Slippery Roads",
-      "views": 908,
+      "views": 935,
       "likes": 7,
       "comments": 0,
-      "age_days": 2.0,
-      "views_per_day": 464.9,
-      "like_rate_pct": 0.8,
+      "age_days": 3.0,
+      "views_per_day": 315.5,
+      "like_rate_pct": 0.7,
       "format": "short",
       "category": "Autos & Vehicles",
       "hook": "Most drivers panic when this light flashes.",
       "published": "2026-12-17T20:36:07+00:00",
-      "score": 27.08
+      "score": 25.35
     },
     {
       "id": "fYUvWpCmV1s",
       "title": "3 Turning Mistakes Every Beginner Makes",
-      "views": 916,
+      "views": 917,
       "likes": 10,
       "comments": 0,
-      "age_days": 2.9,
-      "views_per_day": 320.7,
+      "age_days": 3.9,
+      "views_per_day": 237.2,
       "like_rate_pct": 1.1,
       "format": "short",
       "category": "Autos & Vehicles",
       "hook": "Stop making these dangerous turning mistakes.",
       "published": "2026-12-16T22:55:59+00:00",
-      "score": 25.62
+      "score": 24.32
     },
     {
       "id": "4QJAHVeCKd4",
       "title": "How to Check Used Bike VIN and Title (Part 2)",
-      "views": 1047,
+      "views": 1049,
       "likes": 10,
       "comments": 0,
-      "age_days": 3.5,
-      "views_per_day": 301.0,
+      "age_days": 4.5,
+      "views_per_day": 233.7,
       "like_rate_pct": 1.0,
       "format": "short",
       "category": "Autos & Vehicles",
       "hook": "Part 2! Never buy a bike without checking this.",
       "published": "2026-12-16T08:00:01+00:00",
-      "score": 25.3
-    },
-    {
-      "id": "01Xm7Eq3mjI",
-      "title": "3 Motorcycle Turning Mistakes Every Beginner Makes",
-      "views": 9858,
-      "likes": 81,
-      "comments": 5,
-      "age_days": 78.1,
-      "views_per_day": 126.2,
-      "like_rate_pct": 0.8,
-      "format": "long",
-      "category": "Autos & Vehicles",
-      "hook": "If your motorcycle feels heavy and awkward every single time you try to navigate a curve, you are probably making one of three very common beginner mistakes.",
-      "published": "2026-10-02T16:39:22+00:00",
-      "score": 23.94
+      "score": 24.21
     }
   ],
   "worst": [
@@ -88,7 +88,7 @@
       "views": 6,
       "likes": 0,
       "comments": 0,
-      "age_days": 53.0,
+      "age_days": 54.0,
       "views_per_day": 0.1,
       "like_rate_pct": 0.0,
       "format": "long",
@@ -103,7 +103,7 @@
       "views": 12,
       "likes": 0,
       "comments": 0,
-      "age_days": 80.1,
+      "age_days": 81.1,
       "views_per_day": 0.1,
       "like_rate_pct": 0.0,
       "format": "short",
@@ -118,7 +118,7 @@
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "age_days": 3.5,
+      "age_days": 4.5,
       "views_per_day": 0.0,
       "like_rate_pct": 0,
       "format": "long",
@@ -129,32 +129,32 @@
     }
   ],
   "category_views_per_day": {
-    "Autos & Vehicles": 38.8,
-    "Howto & Style": 33.0,
+    "Autos & Vehicles": 38.3,
+    "Howto & Style": 29.3,
     "Science & Technology": 5.3,
     "Education": 0.4
   },
   "category_video_counts": {
-    "Autos & Vehicles": 133,
+    "Autos & Vehicles": 134,
     "Howto & Style": 10,
     "Science & Technology": 3,
     "Education": 1
   },
   "retention": {
-    "avg_view_pct_shorts": 69.4,
-    "avg_view_pct_long": 44.3,
-    "long_watch_hours_90d": 220.5,
+    "avg_view_pct_shorts": 69.2,
+    "avg_view_pct_long": 44.2,
+    "long_watch_hours_90d": 222.7,
     "tips": [
       "Shorts are watched less than 70%: cut words, get to the point faster, keep Shorts nearer 20-30 seconds."
     ],
     "best_for_subscribers": [
       {
         "title": "3 Motorcycle Turning Mistakes Every Beginner Makes",
-        "subscribers": 38
+        "subscribers": 39
       },
       {
         "title": "Why Your Motorcycle Swerves When You Lean",
-        "subscribers": 7
+        "subscribers": 8
       },
       {
         "title": "Stop Doing This When Driving Over Potholes",
