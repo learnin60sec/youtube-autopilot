@@ -1,0 +1,70 @@
+{
+  "title": "Stop These Left Turn Mistakes (Part 1)",
+  "hook": "Stop turning your steering wheel early.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Stop turning your steering wheel early.",
+      "visual_search": "driver turning steering wheel inside car close up"
+    },
+    {
+      "section": "Explanation",
+      "narration": "When waiting to make a left turn at an intersection, keep your front wheels pointing straight ahead. If you turn them prematurely and get hit from behind, your car gets pushed directly into oncoming traffic.",
+      "visual_search": "car waiting at intersection to make left turn"
+    },
+    {
+      "section": "Call to action and Loop",
+      "narration": "Like if this helped, follow for Part 2! Do you keep your wheels straight? Follow so you don't miss Part 2!",
+      "visual_search": "traffic light turning green at busy intersection"
+    }
+  ],
+  "description": "Learn a crucial defensive driving habit for left turns that keeps you safe at busy intersections. Simple driving tips for beginners and new drivers to avoid major collisions.\n\nMaster essential car control rules in under sixty seconds.",
+  "tags": [
+    "driving tips for beginners",
+    "driving tips for teens",
+    "driving tips turning",
+    "how to drive a car",
+    "defensive driving",
+    "car safety",
+    "driving lessons",
+    "new driver tips",
+    "driving rules",
+    "road safety"
+  ],
+  "hashtags": [
+    "#drivingtips",
+    "#newdriver",
+    "#carsafety"
+  ],
+  "thumbnail_text": "LEFT TURN MISTAKE",
+  "why_it_will_work": "Leverages real search trends for driving tips for beginners and addresses a common safety hazard that new drivers frequently overlook.",
+  "fact_check_notes": [],
+  "series": {
+    "name": "Left Turn Safety",
+    "part": 1,
+    "next_part_idea": "How to properly gauge the gap when turning left across oncoming traffic."
+  },
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-22T04:19:06.788023",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261222_041904_1/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261222_041904_1/thumbnail.jpg",
+  "duration_sec": 17.3,
+  "chapters": [],
+  "credits": [
+    "Video by Furkan Elveren on Pexels: https://www.pexels.com/video/a-person-driving-a-car-with-their-hands-on-the-steering-wheel-27374367/",
+    "Video by Dr. Mohammad  Hoque on Pexels: https://www.pexels.com/video/busy-urban-intersection-traffic-on-sunny-day-31844752/",
+    "Video by Yasemin Gül on Pexels: https://www.pexels.com/video/busy-city-intersection-with-traffic-lights-39573529/",
+    "Video by Messiedo Xadinho on Pexels: https://www.pexels.com/video/busy-highway-traffic-with-green-light-in-daylight-36114875/",
+    "Video by SHOX ART on Pexels: https://www.pexels.com/video/busy-urban-intersection-with-trams-and-traffic-34405273/"
+  ],
+  "playlist": "Driving & Car Tips in 60 Seconds",
+  "youtube_id": "9rRSN2Ty33Y",
+  "youtube_url": "https://youtu.be/9rRSN2Ty33Y",
+  "uploaded_at": "2026-12-22T04:22:05",
+  "privacy_locked": false
+}

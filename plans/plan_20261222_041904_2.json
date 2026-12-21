@@ -1,0 +1,67 @@
+{
+  "title": "What Happens If You Drive With Low Tire Pressure",
+  "hook": "Driving on low air destroys tires.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Driving on low air destroys tires.",
+      "visual_search": "car dashboard low tire pressure warning light"
+    },
+    {
+      "section": "Explanation",
+      "narration": "Under-inflated tires flex too much as you roll. This extreme friction builds up massive heat, causing the rubber tread to separate and leading to dangerous blowouts at highway speeds.",
+      "visual_search": "car tire rolling fast on highway asphalt"
+    },
+    {
+      "section": "Call to action and Loop",
+      "narration": "Like if this helped, follow for daily driving tips. When did you last check your tire pressure?",
+      "visual_search": "driver checking tire pressure with digital gauge"
+    }
+  ],
+  "description": "Discover why ignoring your tire pressure warning light can lead to sudden blowouts. Essential car maintenance and driving tips explained simply in under a minute.\n\nKeep your vehicle safe and improve your fuel economy with these quick automotive guides.",
+  "tags": [
+    "driving tips and tricks",
+    "how to drive a car",
+    "car maintenance",
+    "tire pressure check",
+    "driving tips for beginners",
+    "auto advice",
+    "car safety",
+    "mechanic tips",
+    "vehicle care",
+    "driving basics"
+  ],
+  "hashtags": [
+    "#carmaintenance",
+    "#drivingtips",
+    "#cartips"
+  ],
+  "thumbnail_text": "LOW TIRE DANGER",
+  "why_it_will_work": "Applies the 'What happens if' style to a universal car maintenance issue that impacts every driver on the road.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-22T04:19:08.892870",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261222_041904_2/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261222_041904_2/thumbnail.jpg",
+  "duration_sec": 18.1,
+  "chapters": [],
+  "credits": [
+    "Video by Matheus Bertelli on Pexels: https://www.pexels.com/video/car-tire-detailing-in-garage-setup-32010543/",
+    "Video by khezez  | خزاز on Pexels: https://www.pexels.com/video/close-up-of-car-dashboard-speedometer-35585177/",
+    "Video by khezez  | خزاز on Pexels: https://www.pexels.com/video/dynamic-car-ride-on-urban-highway-at-sunrise-35585202/",
+    "Video by KADO FUETA on Pexels: https://www.pexels.com/video/car-driving-along-a-highway-on-a-rainy-night-17243521/",
+    "Video by Magda Ehlers on Pexels: https://www.pexels.com/video/suv-tire-washing-with-high-pressure-hose-37175111/",
+    "Video by Matheus Bertelli on Pexels: https://www.pexels.com/video/close-up-tire-detailing-and-cleaning-process-32010555/"
+  ],
+  "playlist": "Driving & Car Tips in 60 Seconds",
+  "youtube_id": "RW0f5PZn-2U",
+  "youtube_url": "https://youtu.be/RW0f5PZn-2U",
+  "uploaded_at": "2026-12-22T04:22:10",
+  "privacy_locked": false
+}
