@@ -1,0 +1,70 @@
+{
+  "title": "Why Your Car Engine Has This Hidden Emergency Shutoff",
+  "hook": "Stop! Your engine hides a secret switch.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Stop! Your engine hides a secret switch.",
+      "visual_search": "under car hood closeup engine compartment"
+    },
+    {
+      "section": "Body",
+      "narration": "Many modern vehicles feature an inertia switch designed to automatically cut off the fuel pump during a severe collision. This safety mechanism prevents fires by stopping fuel flow if an impact occurs. It can sometimes trigger from a massive pothole, leaving your car cranking but refusing to start until reset.",
+      "visual_search": "car engine parts mechanic hands"
+    },
+    {
+      "section": "Call to action & Loop",
+      "narration": "Like if this helped, follow for daily driving tips. Did you knew this switch existed? Comment yes or no, because...",
+      "visual_search": "dashboard engine warning light"
+    }
+  ],
+  "description": "Discover the hidden safety feature inside your car's engine bay. Learn how the inertia fuel pump cutoff switch works and what causes it to accidentally trigger during everyday driving.\n\nSubscribe to Learn in 60 Seconds for quick daily driving tips and automotive secrets.",
+  "tags": [
+    "car secrets",
+    "engine switch",
+    "driving tips",
+    "car safety",
+    "beginner driver",
+    "auto repair",
+    "car features",
+    "under the hood",
+    "vehicle tips",
+    "driving advice",
+    "car maintenance"
+  ],
+  "hashtags": [
+    "#drivingtips",
+    "#carkeys",
+    "#carsafety"
+  ],
+  "thumbnail_text": "HIDDEN SWITCH",
+  "why_it_will_work": "Leverages the high-performing 'hidden car feature' topic angle that consistently pulls strong engagement and shares from curious drivers.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-23T02:43:13.040624",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261223_024308_1/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261223_024308_1/thumbnail.jpg",
+  "duration_sec": 26.0,
+  "chapters": [],
+  "credits": [
+    "Video by utopia 36 on Pexels: https://www.pexels.com/video/a-man-is-working-on-the-engine-of-a-car-18104139/",
+    "Video by Dani Nasr on Pexels: https://www.pexels.com/video/close-up-of-car-engine-13358202/",
+    "Video by cottonbro studio on Pexels: https://www.pexels.com/video/an-auto-mechanic-assembling-greasy-car-parts-7568437/",
+    "Video by cottonbro studio on Pexels: https://www.pexels.com/video/a-mechanic-assembling-car-parts-7019387/",
+    "Video by Artem Podrez on Pexels: https://www.pexels.com/video/an-auto-mechanic-repairing-a-car-engine-8987289/",
+    "Video by Emrul Kausar Emon on Pexels: https://www.pexels.com/video/mechanic-assembling-classic-motorcycle-engine-34948766/",
+    "Video by Konstantin Mishchenko on Pexels: https://www.pexels.com/video/close-up-of-a-dashboard-5787612/",
+    "Video by khezez  | خزاز on Pexels: https://www.pexels.com/video/close-up-of-car-dashboard-speedometer-35585177/"
+  ],
+  "playlist": "Driving & Car Tips in 60 Seconds",
+  "youtube_id": "RE0sUM5xrQU",
+  "youtube_url": "https://youtu.be/RE0sUM5xrQU",
+  "uploaded_at": "2026-12-23T03:00:08",
+  "privacy_locked": false
+}
