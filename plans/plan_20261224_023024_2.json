@@ -1,0 +1,76 @@
+{
+  "title": "How to Parallel Park in 3 Easy Steps",
+  "hook": "Parallel parking is actually this easy.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Parallel parking is actually this easy.",
+      "visual_search": "car parallel parking on busy street"
+    },
+    {
+      "section": "Step 1",
+      "narration": "First, line up your rear bumper with the car next to the empty space.",
+      "visual_search": "cars parked on city street from inside car"
+    },
+    {
+      "section": "Step 2",
+      "narration": "Second, turn your steering wheel all the way toward the curb and reverse until your car is at a forty-five degree angle.",
+      "visual_search": "steering wheel turning inside car"
+    },
+    {
+      "section": "Step 3",
+      "narration": "Third, straighten your wheel, back up straight, then cut the wheel the other way to slide right in. Like if this helped, follow for daily driving tips. Did this make parking easy? Comment yes or no.",
+      "visual_search": "car sliding smoothly into tight parking spot"
+    }
+  ],
+  "description": "Master parallel parking in just three simple steps. This quick tutorial breaks down the exact angles and steering techniques every beginner driver needs to know. Comment yes or no if this helped you.",
+  "tags": [
+    "driving tips for beginners",
+    "how to parallel park",
+    "driving tips and tricks",
+    "parallel parking tutorial",
+    "driving tips for teens",
+    "how to drive a car",
+    "new driver help",
+    "parking guide",
+    "easy parallel parking",
+    "driving lessons",
+    "car parking tips",
+    "beginner driver"
+  ],
+  "hashtags": [
+    "#parallelparking",
+    "#drivingtips",
+    "#cardriver"
+  ],
+  "thumbnail_text": "PARALLEL PARK FAST",
+  "why_it_will_work": "Parallel parking is one of the most stressful maneuvers for new drivers, making step-by-step how-to videos extremely searchable and engaging.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-24T02:30:28.162549",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261224_023024_2/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261224_023024_2/thumbnail.jpg",
+  "duration_sec": 23.1,
+  "chapters": [],
+  "credits": [
+    "Video by Hamza Awan on Pexels: https://www.pexels.com/video/aerial-view-of-busy-parking-lot-with-moving-vehicles-40242636/",
+    "Video by Alex Cas on Pexels: https://www.pexels.com/video/a-city-street-with-cars-and-motorcycles-on-it-19065755/",
+    "Video by apertur 2.8 on Pexels: https://www.pexels.com/video/sunset-reflection-in-car-side-mirror-on-city-street-35705340/",
+    "Video by Furkan Elveren on Pexels: https://www.pexels.com/video/a-person-driving-a-car-with-their-hands-on-the-steering-wheel-27374367/",
+    "Video by Furkan Elveren on Pexels: https://www.pexels.com/video/a-person-is-driving-a-car-with-their-hands-on-the-steering-wheel-27445075/",
+    "Video by Erik Mclean on Pexels: https://www.pexels.com/video/orange-sports-car-in-empty-parking-garage-40061515/",
+    "Video by Videas on Pexels: https://www.pexels.com/video/white-car-in-dimly-lit-parking-garage-35099109/",
+    "Video by Giovanni Spoletini on Pexels: https://www.pexels.com/video/black-car-in-urban-parking-lot-with-city-skyline-39371330/"
+  ],
+  "playlist": "Driving & Car Tips in 60 Seconds",
+  "youtube_id": "ipQQGjD9wwk",
+  "youtube_url": "https://youtu.be/ipQQGjD9wwk",
+  "uploaded_at": "2026-12-24T02:33:36",
+  "privacy_locked": false
+}

@@ -1,0 +1,73 @@
+{
+  "title": "Stop These 3 Blind Spot Mistakes (Part 1)",
+  "hook": "Never set your mirrors like this.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Never set your mirrors like this.",
+      "visual_search": "driver adjusting side mirror in car"
+    },
+    {
+      "section": "Mistake",
+      "narration": "If you can see the side of your car, your mirrors overlap too much and create a massive blind spot.",
+      "visual_search": "car side view mirror showing vehicle body"
+    },
+    {
+      "section": "Fix",
+      "narration": "Instead, lean your head against the window and adjust your mirror outward until your car is just barely out of view. Now cars won't disappear in your blind spot. Follow so you don't miss Part 2!",
+      "visual_search": "driver looking at wide angle side mirror"
+    }
+  ],
+  "description": "Learn the correct way to adjust your car side mirrors to eliminate dangerous blind spots. Master this essential driving tip to stay safe on the road. Follow for daily driving tips and tricks for new drivers.",
+  "tags": [
+    "driving tips for beginners",
+    "driving tips and tricks",
+    "how to drive a car",
+    "driving tips for new drivers",
+    "blind spot mirror adjustment",
+    "car safety tips",
+    "beginner driver guide",
+    "driving lessons",
+    "road safety",
+    "car mirror setup",
+    "learn to drive",
+    "driving help"
+  ],
+  "hashtags": [
+    "#drivingtips",
+    "#cartips",
+    "#newdriver"
+  ],
+  "thumbnail_text": "STOP BLIND SPOTS",
+  "why_it_will_work": "Mirrors and blind spots are perennial pain points for new drivers searching for practical driving tips.",
+  "fact_check_notes": [],
+  "series": {
+    "name": "Blind Spot Masterclass",
+    "part": 1,
+    "next_part_idea": "How to check your blind spots with shoulder checks and avoid merging collisions"
+  },
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-24T02:30:27.447374",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261224_023024_1/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261224_023024_1/thumbnail.jpg",
+  "duration_sec": 17.9,
+  "chapters": [],
+  "credits": [
+    "Video by khezez  | خزاز on Pexels: https://www.pexels.com/video/driver-inside-car-adjusting-mirror-during-daylight-35585187/",
+    "Video by Videas on Pexels: https://www.pexels.com/video/car-side-mirror-reflection-showing-road-scene-29484561/",
+    "Video by Hafize  Balcı on Pexels: https://www.pexels.com/video/a-car-mirror-with-the-words-the-best-way-to-see-the-world-is-through-the-rear-view-mirror-26730364/",
+    "Video by Airam Dato-on on Pexels: https://www.pexels.com/video/woman-looking-into-rear-view-mirror-in-car-33067604/",
+    "Video by Diana ✨ on Pexels: https://www.pexels.com/video/a-car-mirror-is-shown-in-the-rear-view-mirror-18575779/",
+    "Video by khezez  | خزاز on Pexels: https://www.pexels.com/video/thoughtful-woman-driving-in-car-rearview-mirror-35585181/"
+  ],
+  "playlist": "Driving & Car Tips in 60 Seconds",
+  "youtube_id": "fmUFFp2fSEY",
+  "youtube_url": "https://youtu.be/fmUFFp2fSEY",
+  "uploaded_at": "2026-12-24T02:33:31",
+  "privacy_locked": false
+}
