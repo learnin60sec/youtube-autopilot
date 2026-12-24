@@ -1,0 +1,79 @@
+{
+  "title": "Stop These 3 Night Driving Mistakes New Drivers Make",
+  "hook": "Driving at night feels calm until one everyday habit leaves you driving blind.",
+  "script": [
+    {
+      "section": "Intro",
+      "narration": "Driving at night feels calm until one everyday habit leaves you driving blind. After sunset, your eyes lose sharpness, shadows hide hazards, and oncoming lights turn a normal road into a guessing game. In the next few minutes, you will learn the three most common night driving mistakes new drivers make, plus the simple fixes that immediately make night driving less stressful. Even if you already feel comfortable behind the wheel during the day, darkness changes how fast you notice curves, pedestrians, and stalled cars. Make sure you stick around for the third mistake near the end, because it is the most dangerous habit on this list and most drivers do not even realize they are doing it. Let's start with why night roads trick your eyes in the first place.",
+      "visual_search": "car driving highway at night"
+    },
+    {
+      "section": "Why Night Driving Tricks Your Eyes",
+      "narration": "During the day, sunlight bounces off everything around you, so your brain gets constant clues about distance, lane width, and how fast another car is moving. At night, almost all of that background detail disappears. Your eyes can only work with the narrow cone of light coming from your headlights and whatever streetlamps happen to be nearby. Because the human eye relies heavily on contrast and color to judge depth, low light makes it much harder to tell whether a car ahead is slowing down or whether a curve is tighter than it looks. Your peripheral vision also drops off sharply in the dark, which means hazards coming from the side of the road—like animals, cyclists, or pedestrians wearing dark clothes—stay hidden until the last second. Many drivers respond to this sudden loss of visibility by reaching straight for one switch on the steering column, thinking more light is always better. That instinct actually causes our first major mistake.",
+      "visual_search": "dark road headlights driver perspective"
+    },
+    {
+      "section": "Mistake 1: Misusing Your High Beams",
+      "narration": "Mistake number one is using your high beams in the wrong situations, especially in fog, heavy rain, or snow. When visibility drops in bad weather, flipping on your brights feels like the logical move. In reality, high beams are angled higher than low beams so they can reach farther down a dark road. When you turn them on in fog or thick rain, all that extra light hits the tiny water droplets floating right in front of your car and bounces straight back into your eyes. Instead of seeing farther, you create a glowing white wall of glare that hides the road even more. The fix in fog, rain, or snow is always to stick with your low beams, which aim downward onto the pavement where you actually need to see. The other half of this mistake is forgetting to dim your high beams early enough around traffic. Always switch back to low beams as soon as you see oncoming headlights or catch up behind another driver, so you do not blind them through their windshield or mirrors. If you're learning something, subscribe, it helps a lot. Now, even if your headlights are set perfectly, there is a place your eyes naturally drift at night that can leave you momentarily blind.",
+      "visual_search": "car headlights driving in fog night"
+    },
+    {
+      "section": "Mistake 2: Staring at Light and Bright Dashboards",
+      "narration": "Mistake number two is staring directly into oncoming headlights while keeping your dashboard and screens too bright. When another car approaches with bright lights, your eyes are naturally drawn to the strongest light source in view. The problem is that looking straight at those headlights forces your pupils to shrink quickly. Once the car passes, your eyes need several seconds to readjust to the darkness, and during those seconds, you can barely see the road ahead. The fix is simple: keep your eyes aimed slightly down and to the right toward the white edge line of your lane until the car passes. That line keeps you centered safely without wrecking your night vision. At the same time, look inside your cabin. Most modern cars have huge glowing screens and bright instrument clusters. At night, a bright dashboard reflects off the inside of your windshield and makes your eyes adapt to the bright interior instead of the dark road outside. Turn down your dashboard dimmer switch until the gauges are easy to read without glowing, and never drive with an overhead dome light on. Still, clean vision inside the car only solves half the glare problem—wait until you see what is hiding on the glass right in front of you.",
+      "visual_search": "oncoming car headlights at night"
+    },
+    {
+      "section": "The Hidden Glare Trap on Your Glass",
+      "narration": "Before we get to the biggest mistake of all, you need to fix a sneaky glare trap that ruins night driving for millions of drivers: a dirty inside windshield. Even if you wash the outside of your car regularly, a thin, almost invisible film builds up on the inside of the glass over time. It comes from dust, moisture from your breath, and vapors released by dashboard plastics sitting in the sun. During the day, you barely notice that hazy layer. At night, the moment streetlights or oncoming headlights hit your windshield, that film scatters the light into streaks and blinding starbursts. Wipers cannot fix it because it is on the wrong side of the glass. Every couple of weeks, wipe the inside of your windshield with automotive glass cleaner and a clean microfiber towel, then buff it dry with a second towel so no streaks remain. Also check that your headlights are set to full on—not just daytime running lights—so your taillights turn on too. Now that your glass and lights are working for you, let's look at the most dangerous mistake we saved for last.",
+      "visual_search": "cleaning inside car windshield microfiber"
+    },
+    {
+      "section": "Mistake 3: Outdriving Your Headlights",
+      "narration": "Mistake number three—and the most dangerous habit on any dark road—is outdriving your headlights. Here is what that actually means. Your low beams only light up a limited stretch of road in front of your bumper. Meanwhile, stopping your car takes two separate distances added together: the distance you travel while your brain spots a hazard and moves your foot to the brake, plus the distance your tires need to bring the car to a full stop. If you drive so fast at night that your total stopping distance is longer than the stretch of road your headlights illuminate, you are outdriving your headlights. By the time a deer, a tire tread, or an unlit parked car enters your beam, it is already too close for you to stop in time. The fix has two parts. First, slow down on dark roads so you can comfortably stop inside the space you can clearly see. Second, use your high beams whenever you are on a dark, open road with no oncoming cars and no traffic ahead, and always leave extra following distance behind the vehicle in front of you. Watching how their taillights bounce or dip ahead also gives you an early warning about hills, curves, and rough pavement.",
+      "visual_search": "car headlights dark country road night"
+    },
+    {
+      "section": "Your 10-Second Night Driving Routine",
+      "narration": "Putting all of this together takes less than ten seconds before you pull out of a driveway at night. First, check that your headlights are actually turned on and your taillights are lit, rather than relying on daytime running lights. Second, dim your dashboard brightness so your eyes stay adjusted to the dark. Third, if the glass looks streaky under streetlights, pull over safely and wipe the inside of the windshield before hitting higher speeds. Once you are moving, keep your eyes scanning far ahead, track the right lane line when oncoming headlights glare, and match your speed to what your beams can actually show you. What is the hardest part about driving at night for you—oncoming headlights, rain glare, or judging distance? Let me know in the comments.",
+      "visual_search": "driver checking car dashboard lights night"
+    },
+    {
+      "section": "Recap",
+      "narration": "Let's do a quick twenty-second recap so these habits stick every time you drive after dark. Mistake one: never use high beams in fog, rain, or snow, and always dim them early for traffic. Mistake two: stop staring into oncoming headlights—follow the right edge line instead, and dim your dashboard so your eyes stay adapted to the dark. And mistake three: never outdrive your headlights—keep your speed low enough to stop within the road you can actually see. One clean windshield and a few smart adjustments make night driving calmer and much safer. If you want to keep sharpening your skills behind the wheel, check out our video on blind spot mistakes next so you stay alert both day and night.",
+      "visual_search": "city traffic driving smoothly at night"
+    }
+  ],
+  "description": "Night driving can feel intimidating for new drivers, especially when oncoming headlights, rain glare, and dark roads cut your visibility down. In this video, you will learn the 3 most common night driving mistakes new drivers make and the quick, practical fixes that keep you safe after sunset.\n\nWe cover how to use high beams and low beams properly in fog or traffic, where to look when oncoming headlights blind you, why dimming your dashboard and cleaning the inside of your windshield reduces glare, and how to avoid outdriving your headlights on dark roads.\n\nIf you are learning to drive or want simple driving tips for beginners, subscribe for more clear driving lessons and check out our blind spot mistakes video next.",
+  "tags": [
+    "night driving tips",
+    "driving tips for beginners",
+    "driving tips for new drivers",
+    "night driving mistakes",
+    "how to drive at night",
+    "headlight glare driving",
+    "outdriving your headlights",
+    "high beams vs low beams",
+    "driving tips and tricks",
+    "new driver tips",
+    "driving lessons",
+    "car safety tips"
+  ],
+  "hashtags": [
+    "#drivingtips",
+    "#nightdriving",
+    "#newdrivers"
+  ],
+  "thumbnail_text": "3 NIGHT MISTAKES",
+  "why_it_will_work": "This directly targets high-intent searches like driving tips for beginners and driving tips for new drivers while matching the channel's highest-performing Stop These 3 Mistakes format.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Autos & Vehicles",
+  "status": "draft",
+  "quality_problems": [
+    "fact-check: Telling drivers to look to the right toward the white edge line to avoid oncoming headlight glare is only true in right-hand-traffic countries without saying so (in left-hand-traffic countries, oncoming cars are on the right).; Claims that these are 'the three most common' mistakes and that 'most drivers do not even realize' they outdrive their headlights are broad, unverifiable generalizations."
+  ],
+  "ai_provider": "gemini",
+  "format": "long",
+  "language": "English",
+  "created_at": "2026-12-25T02:32:23.671652"
+}

@@ -1,0 +1,69 @@
+{
+  "title": "Stop These 3 Roundabout Mistakes Every New Driver Makes",
+  "hook": "If your heart races every single time you approach a multi-lane roundabout, you are probably making one of three critical navigation errors.",
+  "script": [
+    {
+      "section": "Intro",
+      "narration": "If your heart races every single time you approach a multi-lane roundabout, you are probably making one of three critical navigation errors. Roundabouts confuse thousands of new drivers every day, leading to missed exits, sudden lane swerves, and unnecessary close calls on the road. Today, you are going to learn the three most common roundabout mistakes and exactly how to fix them so you can navigate every circle smoothly and safely. We will break down how lane choices, yielding habits, and signaling rules can instantly transform you from a stressed beginner into a confident driver. And make sure to stay until the very end of this video, because the final mistake is the one that causes the most sudden near-misses for drivers who just got their license. Let us jump straight into the first mistake you need to stop making right now.",
+      "visual_search": "car approaching multi-lane roundabout traffic"
+    },
+    {
+      "section": "Mistake 1: Choosing the Wrong Lane",
+      "narration": "The first mistake drivers make is choosing the wrong lane before entering. Many drivers assume the right lane is always for turning right and the left lane is always for going left. But in a modern multi-lane roundabout, lane selection depends entirely on your exit number. Choosing the incorrect entry lane forces you to cross paths with other vehicles already established in the circle. The fix is simple: check the overhead lane signs or pavement markings before you reach the yield line. If you are turning right or going straight, stay in the right lane unless signs state otherwise. But the next mistake is even more common and catches almost everyone off guard.",
+      "visual_search": "driver looking at roundabout lane signs"
+    },
+    {
+      "section": "Mistake 2: Improper Yielding",
+      "narration": "The second mistake is stopping when you actually have the right-of-way, or failing to yield properly to traffic already inside the circle. Roundabouts are designed to keep traffic flowing smoothly, so coming to a complete stop when the approach is totally clear wastes time and risks a rear-end collision from the car behind you. On the flip side, rolling right past the yield line without checking for oncoming traffic in the circulating lanes is extremely dangerous. As you approach the entry point, slow down and look to your left, because vehicles already inside the circle always have the right-of-way. You want to time your approach so you can merge without forcing anyone to slam on their brakes. Wait for a safe, natural gap in the traffic, then accelerate smoothly into the lane without hesitation. If you're learning something, subscribe, it helps a lot. But here is the tricky part that almost everyone gets wrong about their turn signals.",
+      "visual_search": "car yielding at roundabout entrance"
+    },
+    {
+      "section": "Mistake 3: Signaling Inside the Circle",
+      "narration": "The third mistake is using your turn signal incorrectly while you are actually inside the roundabout. A lot of drivers make the habit of keeping their left turn signal on the entire time they drive around the center island, which really confuses the drivers waiting at the entry points. Think about it from their perspective—if they see a left blinker, they have no idea when you are actually planning to leave. Instead, the correct way is to keep your signals completely off while you are navigating through the circle. Then, as you approach the specific exit you want to take, you turn on your right blinker right before you reach it. This clear signal tells waiting drivers that the road is now free for them to move safely into the traffic flow. Doing this prevents sudden stops and keeps everyone moving at a steady pace. But wait, even if your signaling is totally correct, there is one common positioning trick that catches almost every beginner off guard. Let's look at the ultimate fix coming up next.",
+      "visual_search": "driver using turn signal inside roundabout"
+    },
+    {
+      "section": "The Ultimate Fix",
+      "narration": "The most important habit to build is maintaining lane discipline all the way through your exit. Never change lanes inside a multi-lane roundabout. If you accidentally pick the wrong lane, commit to taking the exit for that lane and safely reroute afterward using your GPS. Forcing a sudden lane change mid-circle is the number one cause of side-swipe collisions, and it surprises other drivers who are trying to predict your path. Think of the roundabout tracks like train rails once you are inside, you just have to stay on your path. But what happens when you approach a roundabout that has traffic lights right at the entrance? We will cover that twist next.",
+      "visual_search": "car safely exiting roundabout"
+    },
+    {
+      "section": "Outro",
+      "narration": "Let us do a super quick recap before you head out onto the road. Remember, picking your lane before you enter saves you from sudden lane changes. Always yield to traffic already circling, and keep your turn signal off until you are actually ready to exit. Master these three habits, and multi-lane traffic circles will feel completely natural and stress-free. Driving takes practice, and every safe trip builds your confidence behind the wheel. Before you go, let me ask you one quick question for the comments below: what is your absolute least favorite type of intersection to drive through? Is it roundabouts, four-way stops, or busy highway merges? Let me know your thoughts down there. If this quick guide helped you feel more prepared, hit that subscribe button right now so you never miss our upcoming driving tutorials. And if you want to keep learning, check out our other beginner driving videos playing on your screen right now. Drive safely, stay alert, and we will see you in the very next video.",
+      "visual_search": "modern car driving on open road"
+    }
+  ],
+  "description": "Master multi-lane roundabouts with these three essential driving tips for beginners. Learn how to choose the right lane, yield correctly, and signal your exit to avoid accidents and build driving confidence.",
+  "tags": [
+    "driving tips for beginners",
+    "how to drive",
+    "driving lessons",
+    "roundabout rules",
+    "driving tips for teens",
+    "new driver help",
+    "safe driving",
+    "traffic rules",
+    "beginner driving guide",
+    "how to navigate roundabouts",
+    "driving education",
+    "learn to drive"
+  ],
+  "hashtags": [
+    "#drivingtips",
+    "#beginnerdriver",
+    "#learntodrive"
+  ],
+  "thumbnail_text": "ROUNDABOUT MISTAKES",
+  "why_it_will_work": "Targets high-volume search intent for beginner drivers struggling with complex road layouts.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Autos & Vehicles",
+  "status": "draft",
+  "quality_problems": [
+    "script length 874 words (want 900-2000)"
+  ],
+  "ai_provider": "gemini",
+  "format": "long",
+  "language": "English",
+  "created_at": "2026-12-25T02:29:25.979656"
+}

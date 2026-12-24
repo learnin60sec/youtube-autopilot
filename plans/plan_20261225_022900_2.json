@@ -1,0 +1,79 @@
+{
+  "title": "Stop These Blind Spot Mistakes (Part 2)",
+  "hook": "Part 2! Adjust your mirrors right.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Part 2! Adjust your mirrors right.",
+      "visual_search": "adjusting car side mirror close up"
+    },
+    {
+      "section": "Body",
+      "narration": "If you can see the side of your car in your mirror, you are doing it wrong. Push them outward until your car is just barely out of view. This cuts your blind spots in half.",
+      "visual_search": "driver adjusting side mirror outward"
+    },
+    {
+      "section": "Call to action",
+      "narration": "Like if this helped, follow for daily driving tips. Have you tried this mirror trick? Comment yes or no.",
+      "visual_search": "driver hands on steering wheel looking forward"
+    },
+    {
+      "section": "Loop",
+      "narration": "Remember, part 2! Adjust your mirrors right.",
+      "visual_search": "car side mirror reflecting highway traffic"
+    }
+  ],
+  "description": "Welcome to Part 2 of the Blind Spot Masterclass! Learn the correct way to position your side mirrors to eliminate dangerous blind spots instantly.",
+  "tags": [
+    "driving tips for new drivers",
+    "blind spot mirrors",
+    "how to drive a car",
+    "driving tips and tricks",
+    "car maintenance hacks",
+    "driving guide",
+    "safe driving habits",
+    "car adjustments",
+    "new driver help",
+    "driving advice",
+    "road safety",
+    "automotive tips",
+    "driving skills"
+  ],
+  "hashtags": [
+    "#drivingtips",
+    "#blindspots",
+    "#carmaintenance"
+  ],
+  "thumbnail_text": "FIX YOUR MIRRORS",
+  "why_it_will_work": "Continues a proven series format on the channel that viewers actively search for and enjoy.",
+  "fact_check_notes": [],
+  "series": {
+    "name": "Blind Spot Masterclass",
+    "part": 2
+  },
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-25T02:29:03.549471",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261225_022900_2/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261225_022900_2/thumbnail.jpg",
+  "duration_sec": 19.1,
+  "chapters": [],
+  "credits": [
+    "Video by khezez  | خزاز on Pexels: https://www.pexels.com/video/driver-inside-car-adjusting-mirror-during-daylight-35585187/",
+    "Video by Gustavo Fring on Pexels: https://www.pexels.com/video/a-woman-holding-the-side-mirror-of-a-car-6817078/",
+    "Video by Diana ✨ on Pexels: https://www.pexels.com/video/a-car-mirror-is-shown-in-the-rear-view-mirror-18575779/",
+    "Video by khezez  | خزاز on Pexels: https://www.pexels.com/video/reflected-portrait-in-car-mirror-with-sun-flare-35585190/",
+    "Video by Furkan Elveren on Pexels: https://www.pexels.com/video/a-person-is-driving-a-car-with-their-hands-on-the-steering-wheel-27445075/",
+    "Video by Erik Mclean on Pexels: https://www.pexels.com/video/hands-on-hyundai-steering-wheel-13675325/",
+    "Video by Nothing Ahead on Pexels: https://www.pexels.com/video/side-view-mirror-of-a-car-driving-on-a-highway-12601957/"
+  ],
+  "playlist": "Driving & Car Tips in 60 Seconds",
+  "youtube_id": "iIF6152Gp0w",
+  "youtube_url": "https://youtu.be/iIF6152Gp0w",
+  "uploaded_at": "2026-12-25T02:35:10",
+  "privacy_locked": false
+}

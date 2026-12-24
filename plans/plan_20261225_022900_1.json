@@ -1,0 +1,77 @@
+{
+  "title": "Stop These 3 Lane Change Mistakes",
+  "hook": "Never switch lanes without doing this.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Never switch lanes without doing this.",
+      "visual_search": "driver checking rearview mirror before lane change"
+    },
+    {
+      "section": "Body",
+      "narration": "Most drivers rely only on their side mirrors. That leaves a massive invisible gap right beside your doors. Always turn your head for a quick shoulder check before moving over.",
+      "visual_search": "car driver looking over shoulder into blind spot"
+    },
+    {
+      "section": "Call to action",
+      "narration": "Like if this helped, follow for daily driving tips. Do you always check your shoulders? Comment yes or no.",
+      "visual_search": "busy highway traffic flowing smoothly"
+    },
+    {
+      "section": "Loop",
+      "narration": "Because never switch lanes without doing this.",
+      "visual_search": "cars driving on highway aerial view"
+    }
+  ],
+  "description": "Learn how to avoid dangerous lane change errors with this quick driving tip. Master your highway routines safely and easily.",
+  "tags": [
+    "driving tips for beginners",
+    "lane change safety",
+    "how to drive a car",
+    "driving tips and tricks",
+    "driver education",
+    "safe driving",
+    "car safety tips",
+    "highway driving",
+    "driving for beginners",
+    "avoid car crashes",
+    "driver training",
+    "road safety",
+    "car tips"
+  ],
+  "hashtags": [
+    "#drivingtips",
+    "#safedriving",
+    "#carhacks"
+  ],
+  "thumbnail_text": "DANGEROUS LANE CHANGE",
+  "why_it_will_work": "Taps into high-volume search queries for beginner driving tips while delivering a concise, high-retention format.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-25T02:29:02.718905",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261225_022900_1/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261225_022900_1/thumbnail.jpg",
+  "duration_sec": 20.5,
+  "chapters": [],
+  "credits": [
+    "Video by fish socks on Pexels: https://www.pexels.com/video/rainy-mackinac-bridge-drive-through-rearview-mirror-34622575/",
+    "Video by khezez  | خزاز on Pexels: https://www.pexels.com/video/thoughtful-woman-driving-in-car-rearview-mirror-35585181/",
+    "Video by Airam Dato-on on Pexels: https://www.pexels.com/video/woman-looking-into-rear-view-mirror-in-car-33067604/",
+    "Video by Konstantin Mishchenko on Pexels: https://www.pexels.com/video/over-the-shoulder-shot-of-a-female-driving-5787611/",
+    "Video by AMAN DEEP on Pexels: https://www.pexels.com/video/face-of-man-in-car-13278027/",
+    "Video by Sururi Ballıdağ Director on Pexels: https://www.pexels.com/video/busy-istanbul-highway-traffic-at-sunset-29136290/",
+    "Video by Juragan Kenangan on Pexels: https://www.pexels.com/video/busy-highway-traffic-overhead-view-35735839/",
+    "Video by Piotr Wojnowski on Pexels: https://www.pexels.com/video/aerial-view-of-highway-with-moving-vehicles-37439695/"
+  ],
+  "playlist": "Driving & Car Tips in 60 Seconds",
+  "youtube_id": "I7KUI6Gks7U",
+  "youtube_url": "https://youtu.be/I7KUI6Gks7U",
+  "uploaded_at": "2026-12-25T02:35:04",
+  "privacy_locked": false
+}

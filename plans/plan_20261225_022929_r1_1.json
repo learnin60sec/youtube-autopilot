@@ -1,0 +1,67 @@
+{
+  "title": "Stop These 3 Four-Way Stop Mistakes",
+  "hook": "Drivers who don't know who has the right-of-way at a four-way stop cause near-misses every single day, and fixing it takes just ten seconds.",
+  "script": [
+    {
+      "section": "Intro",
+      "narration": "Drivers who don't know who has the right-of-way at a four-way stop cause near-misses every single day, and fixing it takes just ten seconds. Four-way intersections are some of the most common places for fender benders, almost always caused by simple confusion over who arrived first. Today, we are breaking down three critical mistakes drivers make at four-way stops and how you can avoid them completely to stay safe.",
+      "visual_search": "car approaching four way stop intersection"
+    },
+    {
+      "section": "Mistake 1: Rolling the Limit Line",
+      "narration": "The first major mistake is rolling past the limit line before stopping. Many drivers treat a four-way stop like a yield sign, creeping into the crosswalk or intersection. Not only is this illegal, but it completely ruins the arrival order for everyone else at the intersection. Always come to a complete, full stop behind the white limit line or before the crosswalk before your turn counts.",
+      "visual_search": "car stopping at intersection line"
+    },
+    {
+      "section": "Mistake 2: Forgetting the Yield to the Right Rule",
+      "narration": "The second mistake happens when two cars arrive at the exact same time across from each other or next to each other. When two drivers arrive simultaneously, the standard rule of right-of-way states that the driver on the left must yield to the driver on the right. Ignoring this rule leads to simultaneous moves and dangerous close calls, but the next mistake surprises most people.",
+      "visual_search": "drivers looking at each other at intersection"
+    },
+    {
+      "section": "Mistake 3: Misunderstanding Straight vs. Turning Traffic",
+      "narration": "The third mistake involves turning across traffic. If you are turning left across an oncoming lane, you must yield to oncoming traffic going straight or turning right, even if you arrived just a fraction of a second earlier. Assuming you have the right-of-way just because you got there first during a turn is a recipe for a collision. Make sure the path is completely clear before edging forward.",
+      "visual_search": "car making left turn at intersection"
+    },
+    {
+      "section": "The Golden Rule for Intersections",
+      "narration": "If you are learning something new, subscribe, it helps a lot. Now, let's look at the single most useful strategy for handling chaotic intersections where everyone seems confused. When in doubt, make eye contact and use hand signals or let the other driver go. Defensive driving always beats asserting your legal right-of-way when someone else is being unpredictable.",
+      "visual_search": "driver looking through windshield hands on steering wheel"
+    },
+    {
+      "section": "Conclusion",
+      "narration": "To recap, always stop completely behind the limit line, yield to the driver on your right when arriving together, and give way when turning across oncoming lanes. Drop a comment below with your biggest pet peeve when other drivers approach a four-way stop. For more quick driving tips, watch the next video on our channel.",
+      "visual_search": "car driving away from intersection sunset"
+    }
+  ],
+  "description": "Learn the three most common mistakes drivers make at four-way stop intersections and how to master right-of-way rules quickly. Perfect for beginner drivers wanting to build confidence.\n\nSubscribe to Learn in 60 Seconds for more essential driving tips.",
+  "tags": [
+    "driving tips for beginners",
+    "four way stop rules",
+    "right of way",
+    "driving tips and tricks",
+    "new driver help",
+    "intersection safety",
+    "defensive driving",
+    "driving lessons",
+    "road safety",
+    "beginner driver tips"
+  ],
+  "hashtags": [
+    "#drivingtips",
+    "#beginners",
+    "#roadsafety"
+  ],
+  "thumbnail_text": "STOP MISTAKES",
+  "why_it_will_work": "Four-way stop confusion is a universal driving pain point that appeals to both beginners and seasoned drivers looking for a quick refresher.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Autos & Vehicles",
+  "status": "draft",
+  "quality_problems": [
+    "script length 381 words (want 900-2000)"
+  ],
+  "ai_provider": "gemini",
+  "format": "long",
+  "language": "English",
+  "created_at": "2026-12-25T02:31:42.584657"
+}
