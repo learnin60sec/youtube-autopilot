@@ -1,84 +1,84 @@
 {
-  "generated_at": "2026-12-24T20:58:51.456138+00:00",
-  "subscribers": 108,
-  "total_views": 121615,
-  "public_videos": 158,
-  "shorts_views_90_days": 108948,
+  "generated_at": "2026-12-25T21:02:42.183090+00:00",
+  "subscribers": 110,
+  "total_views": 122718,
+  "public_videos": 160,
+  "shorts_views_90_days": 110068,
   "best": [
     {
       "id": "fmUFFp2fSEY",
       "title": "Stop These 3 Blind Spot Mistakes (Part 1)",
-      "views": 927,
+      "views": 1063,
       "likes": 3,
       "comments": 0,
-      "age_days": 1.0,
-      "views_per_day": 927.0,
+      "age_days": 2.0,
+      "views_per_day": 531.7,
       "like_rate_pct": 0.3,
       "format": "short",
       "category": "Autos & Vehicles",
       "hook": "Never set your mirrors like this.",
       "published": "2026-12-23T21:03:49+00:00",
-      "score": 29.83
+      "score": 27.41
     },
     {
       "id": "ipQQGjD9wwk",
       "title": "How to Parallel Park in 3 Easy Steps",
-      "views": 815,
+      "views": 968,
       "likes": 6,
       "comments": 0,
-      "age_days": 1.0,
-      "views_per_day": 815.0,
-      "like_rate_pct": 0.7,
+      "age_days": 2.0,
+      "views_per_day": 484.2,
+      "like_rate_pct": 0.6,
       "format": "short",
       "category": "Autos & Vehicles",
       "hook": "Parallel parking is actually this easy.",
       "published": "2026-12-23T21:03:55+00:00",
-      "score": 29.47
-    },
-    {
-      "id": "JoIVx4ZTfTo",
-      "title": "Stop These Left Turn Mistakes (Part 2)",
-      "views": 1005,
-      "likes": 9,
-      "comments": 0,
-      "age_days": 2.0,
-      "views_per_day": 508.1,
-      "like_rate_pct": 0.9,
-      "format": "short",
-      "category": "Autos & Vehicles",
-      "hook": "Never cut corners turning left too early.",
-      "published": "2026-12-22T21:30:33+00:00",
-      "score": 27.52
-    },
-    {
-      "id": "RE0sUM5xrQU",
-      "title": "Why Your Car Engine Has This Hidden Emergency Shutoff",
-      "views": 999,
-      "likes": 6,
-      "comments": 0,
-      "age_days": 2.0,
-      "views_per_day": 505.0,
-      "like_rate_pct": 0.6,
-      "format": "short",
-      "category": "Autos & Vehicles",
-      "hook": "Stop! Your engine hides a secret switch.",
-      "published": "2026-12-22T21:30:24+00:00",
-      "score": 27.34
+      "score": 27.16
     },
     {
       "id": "01Xm7Eq3mjI",
       "title": "3 Motorcycle Turning Mistakes Every Beginner Makes",
-      "views": 10865,
-      "likes": 91,
+      "views": 11031,
+      "likes": 93,
       "comments": 11,
-      "age_days": 83.2,
-      "views_per_day": 130.6,
+      "age_days": 84.2,
+      "views_per_day": 131.0,
       "like_rate_pct": 0.8,
       "format": "long",
       "category": "Autos & Vehicles",
       "hook": "If your motorcycle feels heavy and awkward every single time you try to navigate a curve, you are probably making one of three very common beginner mistakes.",
       "published": "2026-10-02T16:39:22+00:00",
-      "score": 27.09
+      "score": 27.11
+    },
+    {
+      "id": "I7KUI6Gks7U",
+      "title": "Stop These 3 Lane Change Mistakes",
+      "views": 459,
+      "likes": 3,
+      "comments": 0,
+      "age_days": 1.0,
+      "views_per_day": 459.0,
+      "like_rate_pct": 0.7,
+      "format": "short",
+      "category": "Autos & Vehicles",
+      "hook": "Never switch lanes without doing this.",
+      "published": "2026-12-24T21:05:25+00:00",
+      "score": 26.98
+    },
+    {
+      "id": "iIF6152Gp0w",
+      "title": "Stop These Blind Spot Mistakes (Part 2)",
+      "views": 352,
+      "likes": 2,
+      "comments": 0,
+      "age_days": 1.0,
+      "views_per_day": 352.0,
+      "like_rate_pct": 0.6,
+      "format": "short",
+      "category": "Autos & Vehicles",
+      "hook": "Part 2! Adjust your mirrors right.",
+      "published": "2026-12-24T21:05:28+00:00",
+      "score": 25.78
     }
   ],
   "worst": [
@@ -88,7 +88,7 @@
       "views": 6,
       "likes": 0,
       "comments": 0,
-      "age_days": 58.0,
+      "age_days": 59.0,
       "views_per_day": 0.1,
       "like_rate_pct": 0.0,
       "format": "long",
@@ -103,7 +103,7 @@
       "views": 12,
       "likes": 0,
       "comments": 0,
-      "age_days": 85.2,
+      "age_days": 86.2,
       "views_per_day": 0.1,
       "like_rate_pct": 0.0,
       "format": "short",
@@ -118,7 +118,7 @@
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "age_days": 2.0,
+      "age_days": 3.0,
       "views_per_day": 0.0,
       "like_rate_pct": 0,
       "format": "long",
@@ -129,13 +129,13 @@
     }
   ],
   "category_views_per_day": {
-    "Autos & Vehicles": 48.6,
-    "Howto & Style": 22.0,
-    "Science & Technology": 5.0,
+    "Autos & Vehicles": 43.3,
+    "Howto & Style": 21.0,
+    "Science & Technology": 4.9,
     "Education": 0.4
   },
   "category_video_counts": {
-    "Autos & Vehicles": 144,
+    "Autos & Vehicles": 146,
     "Howto & Style": 10,
     "Science & Technology": 3,
     "Education": 1
@@ -143,14 +143,14 @@
   "retention": {
     "avg_view_pct_shorts": 69.5,
     "avg_view_pct_long": 44.8,
-    "long_watch_hours_90d": 247.6,
+    "long_watch_hours_90d": 251.2,
     "tips": [
       "Shorts are watched less than 70%: cut words, get to the point faster, keep Shorts nearer 20-30 seconds."
     ],
     "best_for_subscribers": [
       {
         "title": "3 Motorcycle Turning Mistakes Every Beginner Makes",
-        "subscribers": 43
+        "subscribers": 44
       },
       {
         "title": "Why Your Motorcycle Swerves When You Lean",

@@ -1,0 +1,58 @@
+{
+  "title": "Stop These 3 Acceleration Mistakes (Part 1)",
+  "hook": "Never slam your gas pedal down.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Never slam your gas pedal down.",
+      "visual_search": "driver foot pressing gas pedal hard in car interior"
+    },
+    {
+      "section": "Body",
+      "narration": "Doing this floods your engine with excess fuel, wearing out your transmission and wasting gas instantly. Instead, press smoothly and progressively to keep your RPMs stable.",
+      "visual_search": "car dashboard speedometer rising smoothly"
+    },
+    {
+      "section": "Call to Action",
+      "narration": "Like if this helped, follow for daily driving tips. Did you know this? Comment yes or no. Never slam your gas pedal down",
+      "visual_search": "hands holding steering wheel driving on highway"
+    }
+  ],
+  "description": "Learn how proper acceleration protects your car engine and improves fuel economy. This is part one of our driving tips series for beginners.",
+  "tags": [
+    "driving tips",
+    "driving tips for beginners",
+    "car advice",
+    "how to drive",
+    "driving tricks",
+    "car care",
+    "driving skills",
+    "new driver tips",
+    "smooth driving",
+    "car maintenance",
+    "driver education",
+    "learn to drive"
+  ],
+  "hashtags": [
+    "#drivingtips",
+    "#cartips",
+    "#learntodrive"
+  ],
+  "thumbnail_text": "STOP ACCELERATING WRONG",
+  "why_it_will_work": "Builds directly on our successful instructional driving series format which consistently pulls daily views.",
+  "fact_check_notes": [],
+  "series": {
+    "name": "Acceleration Mistakes Series",
+    "part": 1,
+    "next_part_idea": "Part 2 will cover the 3 biggest braking mistakes every new driver makes."
+  },
+  "category": "Autos & Vehicles",
+  "status": "draft",
+  "quality_problems": [
+    "fact-check: Slamming the gas pedal does not 'flood' a modern fuel-injected engine with excess fuel in the traditional sense.; The claim that rapid acceleration directly 'wears out your transmission' instantly is an exaggeration without specific context."
+  ],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-26T02:34:25.855786"
+}
