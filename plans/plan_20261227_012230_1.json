@@ -1,0 +1,68 @@
+{
+  "title": "Stop These 3 Braking Mistakes Every New Driver Makes",
+  "hook": "Never slam your brakes on ice.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Never slam your brakes on ice.",
+      "visual_search": "car sliding on snowy road dashboard view"
+    },
+    {
+      "section": "Mistakes",
+      "narration": "Most drivers panic and lock their wheels when traction drops. Second, resting your foot on the brake pedal causes invisible overheating. Third, braking mid-turn upsets your car balance instantly. Instead, ease off the gas smoothly.",
+      "visual_search": "driver foot pressing car brake pedal close up"
+    },
+    {
+      "section": "Call to action and loop",
+      "narration": "Like if this helped, follow for daily driving tips. Have you ever locked your brakes? Comment yes or no, because never slam your brakes on ice.",
+      "visual_search": "car driving safely on wet highway traffic"
+    }
+  ],
+  "description": "Stop making these dangerous braking mistakes. Learn how to handle slippery roads and sudden stops safely with these essential driving tips for beginners.",
+  "tags": [
+    "driving tips for beginners",
+    "driving tips for new drivers",
+    "driving safety",
+    "braking mistakes",
+    "winter driving",
+    "learn to drive",
+    "driver education",
+    "car safety tips",
+    "driving skills",
+    "new driver help",
+    "road safety"
+  ],
+  "hashtags": [
+    "#drivingtips",
+    "#newdriver",
+    "#carsafety"
+  ],
+  "thumbnail_text": "STOP BRAKING WRONG",
+  "why_it_will_work": "Builds on successful high-retention instructional automotive content by addressing immediate, practical safety concerns for beginner drivers.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-27T01:22:31.316182",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261227_012230_1/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261227_012230_1/thumbnail.jpg",
+  "duration_sec": 21.9,
+  "chapters": [],
+  "credits": [
+    "Video by HÜSEYİN AVCI on Pexels: https://www.pexels.com/video/driving-on-a-snowy-road-in-winter-35815439/",
+    "Video by Erik Mclean on Pexels: https://www.pexels.com/video/close-up-of-car-brake-system-repair-41120510/",
+    "Video by Erik Mclean on Pexels: https://www.pexels.com/video/adjusting-car-seat-heater-level-close-up-41269614/",
+    "Video by khezez  | خزاز on Pexels: https://www.pexels.com/video/close-up-of-car-start-button-activation-35585186/",
+    "Video by Zero51  ❤ 🇵🇰 on Pexels: https://www.pexels.com/video/driving-along-a-wet-road-on-a-rainy-day-13706739/",
+    "Video by Harrun  Muhammad on Pexels: https://www.pexels.com/video/urban-rainy-day-traffic-on-busy-highway-37629113/"
+  ],
+  "playlist": "Driving & Car Tips in 60 Seconds",
+  "youtube_id": "tuUTh-XRZV0",
+  "youtube_url": "https://youtu.be/tuUTh-XRZV0",
+  "uploaded_at": "2026-12-27T01:25:36",
+  "privacy_locked": false
+}

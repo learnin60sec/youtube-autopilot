@@ -1,0 +1,68 @@
+{
+  "title": "Clear Your Foggy Headlights With This Easy Trick",
+  "hook": "Stop driving with hazy headlights.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Stop driving with hazy headlights.",
+      "visual_search": "cloudy yellow car headlight close up"
+    },
+    {
+      "section": "Myth vs Fact",
+      "narration": "Many think you need expensive shop tools to clear cloudy plastic. That is a myth. The real trick is using standard household toothpaste and a microfiber towel to buff away oxidation instantly.",
+      "visual_search": "person cleaning car headlight with cloth"
+    },
+    {
+      "section": "Call to action and loop",
+      "narration": "Like if this helped, follow for daily DIY tips. Did you know this headlight hack? Comment yes or no, because stop driving with hazy headlights.",
+      "visual_search": "shiny clear car headlight shining bright at night"
+    }
+  ],
+  "description": "Restore your cloudy headlights in minutes using simple household items. A quick how-to guide to improve night visibility without spending money at the mechanic.",
+  "tags": [
+    "how to clean headlights",
+    "car cleaning hacks",
+    "diy car repair",
+    "headlight restoration",
+    "car maintenance",
+    "life hacks",
+    "auto detailing",
+    "easy car fixes",
+    "clear headlights",
+    "car care tips"
+  ],
+  "hashtags": [
+    "#cardiy",
+    "#lifehacks",
+    "#carcleaning"
+  ],
+  "thumbnail_text": "CLEAR CLOUDY HEADLIGHTS",
+  "why_it_will_work": "Combines high-performing how-to style content with a surprisingly easy household solution that viewers love to watch and test.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Howto & Style",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-27T01:22:31.955259",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261227_012230_2/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261227_012230_2/thumbnail.jpg",
+  "duration_sec": 21.3,
+  "chapters": [],
+  "credits": [
+    "Video by Erik Mclean on Pexels: https://www.pexels.com/video/close-up-view-of-orange-sports-car-headlight-39733705/",
+    "Video by Nothing Ahead on Pexels: https://www.pexels.com/video/close-up-of-car-headlight-with-raindrops-40057140/",
+    "Video by Erik Mclean on Pexels: https://www.pexels.com/video/close-up-of-worker-cleaning-car-part-with-cloth-41120456/",
+    "Video by Tima Miroshnichenko on Pexels: https://www.pexels.com/video/woman-wiping-the-car-with-dry-cloth-6873157/",
+    "Video by Matheus Bertelli on Pexels: https://www.pexels.com/video/sleek-car-detailing-with-polish-and-cloth-32010554/",
+    "Video by Milan Mathew on Pexels: https://www.pexels.com/video/front-view-of-a-car-with-the-lights-on-during-a-rainy-night-14743885/",
+    "Video by Erik Mclean on Pexels: https://www.pexels.com/video/a-car-driving-down-a-road-at-night-16762623/"
+  ],
+  "playlist": "Smart How-To Hacks",
+  "youtube_id": "82KBRFo2E-I",
+  "youtube_url": "https://youtu.be/82KBRFo2E-I",
+  "uploaded_at": "2026-12-27T01:25:41",
+  "privacy_locked": false
+}
