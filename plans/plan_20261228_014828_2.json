@@ -1,0 +1,75 @@
+{
+  "title": "Can You Pass This Driving Quiz? (Part 2)",
+  "hook": "Stop guessing at uncontrolled four way stops.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Stop guessing at uncontrolled four way stops.",
+      "visual_search": "car approaching four way intersection road view"
+    },
+    {
+      "section": "Question",
+      "narration": "If two cars arrive at the exact same time, who goes first?",
+      "visual_search": "two cars stopped at intersection drivers POV"
+    },
+    {
+      "section": "Answer",
+      "narration": "The driver on the right always has the right of way.",
+      "visual_search": "car turning right at intersection traffic"
+    },
+    {
+      "section": "Call to action",
+      "narration": "Like if you got it right, follow for daily driving tips. Did you know this rule? Comment yes or no.",
+      "visual_search": "driver looking at dashboard smiling traffic"
+    }
+  ],
+  "description": "Test your knowledge with this quick driving quiz for beginners. Knowing right-of-way rules prevents accidents at intersections.\n\nFollow for more quick driving tips and tricks.",
+  "tags": [
+    "driving tips for beginners",
+    "driving quiz",
+    "right of way rules",
+    "four way stop rules",
+    "driver education",
+    "driving test help",
+    "new driver tips",
+    "road rules",
+    "traffic laws",
+    "car safety",
+    "driving basics",
+    "driving test practice",
+    "learn to drive",
+    "intersection rules"
+  ],
+  "hashtags": [
+    "#drivingquiz",
+    "#roadrules",
+    "#newdriver"
+  ],
+  "thumbnail_text": "WHO GOES FIRST?",
+  "why_it_will_work": "Mini-quizzes drive high engagement through comments and shares by testing common knowledge gaps.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-28T01:54:50.287533",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261228_014828_2/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261228_014828_2/thumbnail.jpg",
+  "duration_sec": 15.6,
+  "chapters": [],
+  "credits": [
+    "Video by Aero Drone on Pexels: https://www.pexels.com/video/aerial-view-of-red-car-on-urban-roadway-32179595/",
+    "Video by Saeed  Towfighi on Pexels: https://www.pexels.com/video/aerial-view-of-bustling-city-intersection-41045392/",
+    "Video by Tom Shutkin on Pexels: https://www.pexels.com/video/pov-driving-on-snowy-city-streets-at-night-41730739/",
+    "Video by Anderson Alves on Pexels: https://www.pexels.com/video/urban-night-traffic-at-busy-intersection-40450862/",
+    "Video by Honye Sanges on Pexels: https://www.pexels.com/video/a-woman-smiling-while-sitting-on-a-car-seat-9035107/"
+  ],
+  "playlist": "Driving & Car Tips in 60 Seconds",
+  "youtube_id": "aN7MhIvpatw",
+  "youtube_url": "https://youtu.be/aN7MhIvpatw",
+  "uploaded_at": "2026-12-28T02:09:31",
+  "privacy_locked": false
+}

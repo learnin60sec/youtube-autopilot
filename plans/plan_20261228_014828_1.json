@@ -1,0 +1,86 @@
+{
+  "title": "Stop These 3 Steering Wheel Mistakes (Part 1)",
+  "hook": "Never grip your steering wheel like this.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Never grip your steering wheel like this.",
+      "visual_search": "driver hands incorrectly holding steering wheel close up"
+    },
+    {
+      "section": "Step 1",
+      "narration": "First, stop placing your hands at the top twelve and six o'clock positions.",
+      "visual_search": "driver hands on top of steering wheel close up"
+    },
+    {
+      "section": "Step 2",
+      "narration": "Second, never hook your thumbs inside the inner rim during turns.",
+      "visual_search": "close up of driver thumbs hooked inside steering wheel"
+    },
+    {
+      "section": "Step 3",
+      "narration": "Third, avoid crossing your arms over the airbag module while steering.",
+      "visual_search": "driver crossing arms on steering wheel interior car view"
+    },
+    {
+      "section": "Call to action",
+      "narration": "Like if this helped, follow for daily driving tips. Which hand position do you use? Comment below.",
+      "visual_search": "hands on steering wheel highway driving"
+    }
+  ],
+  "description": "Learn the top steering wheel mistakes new drivers make. Proper hand placement keeps you safe and gives you better control on the road.\n\nFollow for daily driving tips and master your vehicle control quickly.",
+  "tags": [
+    "driving tips for beginners",
+    "driving tips for new drivers",
+    "steering wheel position",
+    "driver safety",
+    "beginner driver",
+    "car tips",
+    "driving lessons",
+    "road safety",
+    "car control",
+    "learn to drive",
+    "driving tricks",
+    "auto advice",
+    "new driver help",
+    "driving skills"
+  ],
+  "hashtags": [
+    "#drivingtips",
+    "#newdriver",
+    "#carsafety"
+  ],
+  "thumbnail_text": "WRONG STEERING GRIP",
+  "why_it_will_work": "Leverages high-demand searches for beginner driving tips with a clear, corrective tutorial format.",
+  "fact_check_notes": [],
+  "series": {
+    "name": "Steering Wheel Mastery",
+    "part": 1,
+    "next_part_idea": "The correct 9 and 3 hand position and push-pull steering technique."
+  },
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-28T01:54:48.937213",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261228_014828_1/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261228_014828_1/thumbnail.jpg",
+  "duration_sec": 19.6,
+  "chapters": [],
+  "credits": [
+    "Video by Smitha Nittur on Pexels: https://www.pexels.com/video/driver-holding-steering-wheel-on-a-sunny-day-39450368/",
+    "Video by Erik Mclean on Pexels: https://www.pexels.com/video/close-up-of-steering-wheel-grip-40345334/",
+    "Video by Pavel Danilyuk on Pexels: https://www.pexels.com/video/hands-of-a-man-on-the-steering-wheel-5520046/",
+    "Video by Furkan Elveren on Pexels: https://www.pexels.com/video/a-person-driving-a-car-with-their-hands-on-the-steering-wheel-27374367/",
+    "Video by Furkan Elveren on Pexels: https://www.pexels.com/video/a-person-is-driving-a-car-with-their-hands-on-the-steering-wheel-27445075/",
+    "Video by Image Hunter on Pexels: https://www.pexels.com/video/driving-car-on-road-13229385/",
+    "Video by SN.CHE on Pexels: https://www.pexels.com/video/a-person-driving-a-car-on-a-road-19178495/"
+  ],
+  "playlist": "Driving & Car Tips in 60 Seconds",
+  "youtube_id": "YjUWrgu3QrQ",
+  "youtube_url": "https://youtu.be/YjUWrgu3QrQ",
+  "uploaded_at": "2026-12-28T02:09:26",
+  "privacy_locked": false
+}
