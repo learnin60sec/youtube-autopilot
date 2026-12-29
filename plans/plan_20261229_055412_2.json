@@ -1,0 +1,73 @@
+{
+  "title": "Steering Wheel Mastery (Part 2)",
+  "hook": "Stop gripping your wheel at 10 and 2.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Part 2! Stop gripping your wheel at 10 and 2. Modern airbags mean your hands should stay at 9 and 3 to avoid injury during deployment.",
+      "visual_search": "driver hands on steering wheel at 9 and 3"
+    },
+    {
+      "section": "Technique",
+      "narration": "To turn safely, use the push-pull method. Slide your hand up the wheel and pull it down without crossing your arms. This keeps you in total control if you need to maneuver quickly.",
+      "visual_search": "driver performing push-pull steering technique"
+    },
+    {
+      "section": "CTA",
+      "narration": "Like if this helped, follow for daily driving tips. Do you use the push-pull technique? Comment yes or no, since you should...",
+      "visual_search": "car driving on a road"
+    }
+  ],
+  "description": "Master your steering technique with Part 2 of our series. Learn why 9 and 3 is the safest hand position and how to master push-pull steering for total vehicle control.",
+  "tags": [
+    "steering wheel",
+    "driving tips",
+    "new driver",
+    "safe driving",
+    "car control",
+    "driving test",
+    "how to drive",
+    "steering technique",
+    "airbag safety",
+    "defensive driving",
+    "driver education"
+  ],
+  "hashtags": [
+    "#steeringtips",
+    "#newdriver",
+    "#drivingsafety"
+  ],
+  "thumbnail_text": "STOP 10 AND 2",
+  "why_it_will_work": "Builds on the successful 'Steering Wheel Mistakes' video by providing a clear safety update based on modern airbag standards.",
+  "fact_check_notes": [],
+  "series": {
+    "name": "Steering Wheel Mastery",
+    "part": 2
+  },
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-29T05:54:13.695738",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261229_055412_2/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261229_055412_2/thumbnail.jpg",
+  "duration_sec": 24.9,
+  "chapters": [],
+  "credits": [
+    "Video by Furkan Elveren on Pexels: https://www.pexels.com/video/a-person-is-driving-a-car-with-their-hands-on-the-steering-wheel-27445075/",
+    "Video by Furkan Elveren on Pexels: https://www.pexels.com/video/a-person-driving-a-car-with-their-hands-on-the-steering-wheel-27374367/",
+    "Video by Smitha Nittur on Pexels: https://www.pexels.com/video/driver-holding-steering-wheel-on-a-sunny-day-39450368/",
+    "Video by Erik Mclean on Pexels: https://www.pexels.com/video/hands-on-hyundai-steering-wheel-13675325/",
+    "Video by Tima Miroshnichenko on Pexels: https://www.pexels.com/video/person-holding-to-a-steering-wheel-5638234/",
+    "Video by RDNE Stock project on Pexels: https://www.pexels.com/video/ambulance-driver-flipping-switches-6520259/",
+    "Video by Image Hunter on Pexels: https://www.pexels.com/video/driving-car-on-mountain-road-13229471/",
+    "Video by Furkan Elveren on Pexels: https://www.pexels.com/video/a-road-with-a-car-on-it-and-a-hill-27444986/"
+  ],
+  "playlist": "Driving & Car Tips in 60 Seconds",
+  "youtube_id": "OvOJB5VgLSw",
+  "youtube_url": "https://youtu.be/OvOJB5VgLSw",
+  "uploaded_at": "2026-12-29T05:58:02",
+  "privacy_locked": false
+}

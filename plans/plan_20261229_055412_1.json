@@ -1,0 +1,74 @@
+{
+  "title": "Why Your Car Engine Needs High Octane Fuel",
+  "hook": "Never put low-grade gas in your engine.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Never put low-grade gas in your engine. If your car is designed for premium, using regular gas causes knocking. This is the sound of fuel igniting too early due to pressure.",
+      "visual_search": "close up of car engine running"
+    },
+    {
+      "section": "Explanation",
+      "narration": "High octane fuel is more resistant to premature combustion. It allows the engine to burn fuel at the right moment for maximum power. Using the wrong fuel can lower performance and damage internal sensors.",
+      "visual_search": "gas station fuel pump handle"
+    },
+    {
+      "section": "CTA",
+      "narration": "Like if this helped, follow for daily driving tips. Do you check your gas cap for octane requirements? Comment yes or no, because...",
+      "visual_search": "driver opening car fuel door"
+    }
+  ],
+  "description": "Ever wonder if premium gas is worth it? Learn why your car's engine performance depends on the right fuel octane level. Avoid engine knocking and damage by following your manual's fuel recommendations.",
+  "tags": [
+    "driving tips",
+    "car maintenance",
+    "how to drive",
+    "engine health",
+    "gas mileage",
+    "fuel types",
+    "car care",
+    "new driver tips",
+    "auto advice",
+    "octane rating",
+    "premium vs regular",
+    "car hacks"
+  ],
+  "hashtags": [
+    "#drivingtips",
+    "#carmaintenance",
+    "#learnin60seconds"
+  ],
+  "thumbnail_text": "USE THE RIGHT GAS",
+  "why_it_will_work": "Addresses a common, practical car question for new drivers while maintaining the channel's 'Learn in 60 Seconds' brand style.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-29T05:54:13.040245",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261229_055412_1/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261229_055412_1/thumbnail.jpg",
+  "duration_sec": 30.4,
+  "chapters": [],
+  "credits": [
+    "Video by khezez  | خزاز on Pexels: https://www.pexels.com/video/close-up-of-car-start-button-activation-35585186/",
+    "Video by Matthias Groeneveld on Pexels: https://www.pexels.com/video/close-up-of-precision-metalwork-machinery-41720855/",
+    "Video by Matthias Groeneveld on Pexels: https://www.pexels.com/video/close-up-of-industrial-gear-mechanism-in-motion-41720867/",
+    "Video by khezez  | خزاز on Pexels: https://www.pexels.com/video/close-up-of-speedometer-with-illuminated-icons-35585184/",
+    "Video by Erik Mclean on Pexels: https://www.pexels.com/video/close-up-of-automotive-repair-using-power-tool-41120486/",
+    "Video by Ümit Tektaş on Pexels: https://www.pexels.com/video/mechanic-performing-car-engine-repair-41835966/",
+    "Video by Peter Jochim on Pexels: https://www.pexels.com/video/quiet-gas-station-with-minimal-traffic-37422464/",
+    "Video by paashuu on Pexels: https://www.pexels.com/video/a-motorcycle-is-parked-at-a-gas-station-16567388/",
+    "Video by Luca Dross on Pexels: https://www.pexels.com/video/snowy-night-at-illuminated-gas-station-35560146/",
+    "Video by Erik Mclean on Pexels: https://www.pexels.com/video/close-up-of-car-door-controls-interior-41272389/",
+    "Video by Pavel Danilyuk on Pexels: https://www.pexels.com/video/driver-getting-inside-a-car-8345028/"
+  ],
+  "playlist": "Driving & Car Tips in 60 Seconds",
+  "youtube_id": "0Ajt1kYH2DU",
+  "youtube_url": "https://youtu.be/0Ajt1kYH2DU",
+  "uploaded_at": "2026-12-29T05:57:55",
+  "privacy_locked": false
+}
