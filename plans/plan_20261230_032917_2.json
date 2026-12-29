@@ -1,0 +1,71 @@
+{
+  "title": "Your Car AC Won't Defrost Faster",
+  "hook": "Most drivers use defrost incorrectly.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Most drivers use defrost incorrectly. People think turning the heat all the way up clears a windshield faster, but it is actually about moisture removal.",
+      "visual_search": "foggy car windshield inside view"
+    },
+    {
+      "section": "Myth vs Fact",
+      "narration": "The myth is that heat alone clears the glass. The fact is that your air conditioning button is the secret. Even in winter, the AC acts as a dehumidifier, pulling water out of the air instantly.",
+      "visual_search": "finger pressing car AC button"
+    },
+    {
+      "section": "CTA",
+      "narration": "Like if this helped, follow for daily driving tips. Did you know the AC button clears fog faster than heat? Comment yes or no, because most drivers use defrost incorrectly.",
+      "visual_search": "clear car windshield in winter"
+    }
+  ],
+  "description": "Stop struggling with foggy windows in the winter. Many drivers make the mistake of only using heat to clear their windshield, but there is a much faster method using your car's AC system.\n\nDiscover the simple myth vs fact behind effective windshield defrosting and see clearly on the road every time you drive.",
+  "tags": [
+    "driving tips",
+    "car hacks",
+    "winter driving",
+    "defrosting car",
+    "car maintenance",
+    "driving tips for beginners",
+    "car AC",
+    "windshield fog",
+    "new driver tips",
+    "automotive knowledge",
+    "driving tricks"
+  ],
+  "hashtags": [
+    "#carhacks",
+    "#drivingtips",
+    "#winterdriving"
+  ],
+  "thumbnail_text": "DEFROST MISTAKE FIX",
+  "why_it_will_work": "Targets the popular 'driving tips and tricks' keyword with a specific, counter-intuitive piece of knowledge that surprises most viewers.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-30T03:29:18.553857",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261230_032917_2/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261230_032917_2/thumbnail.jpg",
+  "duration_sec": 29.2,
+  "chapters": [],
+  "credits": [
+    "Video by Yaroslav Shuraev on Pexels: https://www.pexels.com/video/a-video-of-a-rainy-day-from-inside-a-car-4434282/",
+    "Video by Ummu on Pexels: https://www.pexels.com/video/driving-in-rainy-weather-inside-a-car-40236369/",
+    "Video by kaboompics on Pexels: https://www.pexels.com/video/man-doing-a-car-wash-4863265/",
+    "Video by Rishabh Kaple on Pexels: https://www.pexels.com/video/rainy-day-drive-through-foggy-window-38433795/",
+    "Video by khezez  | خزاز on Pexels: https://www.pexels.com/video/close-up-of-car-start-button-activation-35585186/",
+    "Video by Ron Lach on Pexels: https://www.pexels.com/video/close-up-footage-of-a-person-clicking-the-button-8089529/",
+    "Video by Erik Mclean on Pexels: https://www.pexels.com/video/car-climate-control-panel-with-temperature-setting-41269611/",
+    "Video by Juan Hernandez Jr on Pexels: https://www.pexels.com/video/black-car-in-snowy-winter-landscape-31057821/",
+    "Video by Teju on Pexels: https://www.pexels.com/video/a-car-is-shown-with-rain-on-the-windshield-19662487/"
+  ],
+  "playlist": "Driving & Car Tips in 60 Seconds",
+  "youtube_id": "DEpOJFsQ248",
+  "youtube_url": "https://youtu.be/DEpOJFsQ248",
+  "uploaded_at": "2026-12-30T03:43:50",
+  "privacy_locked": false
+}
