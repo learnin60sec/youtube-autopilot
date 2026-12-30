@@ -1,0 +1,72 @@
+{
+  "title": "Stop These 3 Motorcycle Turning Mistakes (Part 2)",
+  "hook": "Stop fighting your bike in curves.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Stop fighting your bike in curves. Many beginners struggle because they look down at their front tire. This ruins your balance.",
+      "visual_search": "motorcycle turning tight curve on mountain road"
+    },
+    {
+      "section": "Mistakes",
+      "narration": "Second, you are likely gripping the handlebars too tightly, which prevents smooth steering inputs. Third, failing to press on the inside peg means you are losing stability.",
+      "visual_search": "motorcycle handlebar close up"
+    },
+    {
+      "section": "Fix",
+      "narration": "Look through the turn toward your exit, relax your grip, and press that inside peg firmly. Like if this helped, follow for daily driving tips. Have you ever tipped a bike in a curve?",
+      "visual_search": "motorcycle rider looking through corner"
+    }
+  ],
+  "description": "Master your motorcycle handling with these three essential turning corrections. Improving your gaze, grip, and body position makes every ride safer and more enjoyable. Perfect your technique to keep your bike upright and in control on every winding road.",
+  "tags": [
+    "motorcycle tips",
+    "motorcycle safety",
+    "riding techniques",
+    "motorcycle turning",
+    "motorcycle beginner",
+    "bike tips",
+    "riding skills",
+    "motorcycle crash prevention",
+    "two wheels",
+    "motorcycle training",
+    "how to ride",
+    "motorcycle maintenance",
+    "motorcycle advice"
+  ],
+  "hashtags": [
+    "#motorcycle",
+    "#ridingtips",
+    "#biker"
+  ],
+  "thumbnail_text": "STOP BIKE ERRORS",
+  "why_it_will_work": "Motorcycle content consistently performs well on this channel; focusing on specific technique fixes addresses a clear need for beginner riders.",
+  "fact_check_notes": [],
+  "series": null,
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-31T03:16:04.138634",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261231_031603_1/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261231_031603_1/thumbnail.jpg",
+  "duration_sec": 24.3,
+  "chapters": [],
+  "credits": [
+    "Video by Ahmet Mert on Pexels: https://www.pexels.com/video/scenic-mountain-road-motorcycle-journey-37451401/",
+    "Video by Airam Dato-on on Pexels: https://www.pexels.com/video/person-riding-bike-on-winding-mountain-road-36107607/",
+    "Video by Tom Shutkin on Pexels: https://www.pexels.com/video/pov-motorcycle-ride-through-scenic-mountain-road-41432108/",
+    "Video by Tiwi Riders on Pexels: https://www.pexels.com/video/motorcyclists-riding-on-scenic-mountain-road-30058322/",
+    "Video by Ankit on Pexels: https://www.pexels.com/video/close-up-of-a-person-riding-a-motorcycle-16062167/",
+    "Video by khezez  | خزاز on Pexels: https://www.pexels.com/video/close-up-of-motorcycle-headlight-and-rider-perspective-29977295/",
+    "Video by BOA.vision on Pexels: https://www.pexels.com/video/motorcycle-ride-through-urban-streets-41160029/",
+    "Video by Vero Lova on Pexels: https://www.pexels.com/video/serene-motorcycle-ride-through-scenic-forest-road-33987059/"
+  ],
+  "playlist": "Driving & Car Tips in 60 Seconds",
+  "youtube_id": "SROvqcrR-HU",
+  "youtube_url": "https://youtu.be/SROvqcrR-HU",
+  "uploaded_at": "2026-12-31T03:18:59",
+  "privacy_locked": false
+}

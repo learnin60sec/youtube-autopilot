@@ -1,0 +1,82 @@
+{
+  "title": "The Physics of Tailgating Safety (Part 2)",
+  "hook": "Speed doubles your stopping danger instantly.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Speed doubles your stopping danger instantly. Part 2! Physics proves that doubling your speed increases your braking distance four times over.",
+      "visual_search": "car driving fast on highway from behind"
+    },
+    {
+      "section": "Step 1",
+      "narration": "Step one: double your following distance. At highway speeds, three seconds is the absolute minimum gap you need to react safely.",
+      "visual_search": "car tailgating another car on highway"
+    },
+    {
+      "section": "Step 2",
+      "narration": "Step two: watch the vehicle two cars ahead. This gives you extra warning time before the car in front of you even hits their brakes.",
+      "visual_search": "traffic flow seen from inside vehicle"
+    },
+    {
+      "section": "Step 3",
+      "narration": "Step three: check your mirrors constantly. Knowing your escape route is key. Like if this helped, follow for daily driving tips. How many seconds do you leave between cars?",
+      "visual_search": "driver checking rearview mirror"
+    }
+  ],
+  "description": "Part 2 of our tailgating series covers the hidden physics behind emergency braking. Learn how speed impacts your reaction time and why following closer than three seconds is a major safety risk. Keep your distance and arrive safely.",
+  "tags": [
+    "driving tips",
+    "tailgating",
+    "safety driving",
+    "defensive driving",
+    "car safety",
+    "how to drive",
+    "driving physics",
+    "brake distance",
+    "new driver",
+    "road safety",
+    "traffic rules",
+    "highway safety",
+    "driving hacks"
+  ],
+  "hashtags": [
+    "#drivingsafety",
+    "#tailgating",
+    "#drivingtips"
+  ],
+  "thumbnail_text": "STOP TAILGATING NOW",
+  "why_it_will_work": "Tailgating is a high-engagement topic, and providing a part two satisfies the curiosity built in the previous installment while answering popular search queries.",
+  "fact_check_notes": [],
+  "series": {
+    "name": "Tailgating Safety",
+    "part": 2
+  },
+  "category": "Autos & Vehicles",
+  "status": "uploaded",
+  "quality_problems": [],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2026-12-31T03:16:04.686257",
+  "video_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261231_031603_2/video.mp4",
+  "thumbnail_file": "/home/runner/work/youtube-autopilot/youtube-autopilot/videos/plan_20261231_031603_2/thumbnail.jpg",
+  "duration_sec": 30.3,
+  "chapters": [],
+  "credits": [
+    "Video by Videas on Pexels: https://www.pexels.com/video/a-car-driving-on-a-highway-with-a-reflection-of-the-sky-26598498/",
+    "Video by KADO FUETA on Pexels: https://www.pexels.com/video/car-driving-along-a-highway-on-a-rainy-night-17243521/",
+    "Video by Joffray Jouve on Pexels: https://www.pexels.com/video/a-car-driving-on-a-highway-at-night-19653393/",
+    "Video by Azean Shahimi on Pexels: https://www.pexels.com/video/driving-car-on-highway-13823104/",
+    "Video by Videas on Pexels: https://www.pexels.com/video/a-car-driving-on-a-highway-with-a-view-of-the-road-26598500/",
+    "Video by Furkan Elveren on Pexels: https://www.pexels.com/video/a-car-driving-on-the-highway-with-the-words-the-best-way-to-travel-27374055/",
+    "Video by Airam Dato-on on Pexels: https://www.pexels.com/video/urban-street-view-from-inside-a-vehicle-36067580/",
+    "Video by Airam Dato-on on Pexels: https://www.pexels.com/video/rainy-traffic-jam-viewed-from-car-interior-36067579/",
+    "Video by khezez  | خزاز on Pexels: https://www.pexels.com/video/thoughtful-woman-driving-in-car-rearview-mirror-35585181/",
+    "Video by fish socks on Pexels: https://www.pexels.com/video/rainy-mackinac-bridge-drive-through-rearview-mirror-34622575/"
+  ],
+  "playlist": "Driving & Car Tips in 60 Seconds",
+  "youtube_id": "qMtkPgam9po",
+  "youtube_url": "https://youtu.be/qMtkPgam9po",
+  "uploaded_at": "2026-12-31T03:19:04",
+  "privacy_locked": false
+}
