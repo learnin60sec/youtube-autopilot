@@ -1,0 +1,47 @@
+{
+  "title": "How to Clean Your Foggy Headlights in 3 Steps",
+  "hook": "Clean foggy headlights in three minutes.",
+  "script": [
+    {
+      "section": "Hook",
+      "narration": "Clean foggy headlights in three minutes. First, apply a generous amount of toothpaste to the plastic lens. Second, scrub the entire surface in firm, circular motions using a soft microfiber cloth. Finally, rinse thoroughly with clean water and wipe dry to restore full clarity. Like if this worked, follow for more easy car hacks. Is your car headlight foggy right now? Comment yes or no so you can...",
+      "visual_search": "person applying toothpaste to car headlight"
+    }
+  ],
+  "description": "Don't pay for professional headlight restoration. You can clear up yellowed, cloudy headlights using items you already have at home. This simple three-step process improves your nighttime visibility and car aesthetics instantly.\n\nFollow these life hacks for home and car maintenance to save money and stay safe on the road.",
+  "tags": [
+    "headlight restoration",
+    "car cleaning",
+    "how to clean headlights",
+    "diy car repair",
+    "life hacks",
+    "car hacks",
+    "driving tips",
+    "auto maintenance",
+    "easy car fixes",
+    "clear headlights",
+    "car care",
+    "budget car tips",
+    "visibility hacks"
+  ],
+  "hashtags": [
+    "#carhacks",
+    "#diy",
+    "#headlightrestoration"
+  ],
+  "thumbnail_text": "CLEAR HEADLIGHTS FAST",
+  "why_it_will_work": "Addresses a common, visible car maintenance issue with a 'quick how-to' format that viewers find highly shareable and satisfying.",
+  "fact_check_notes": [
+    "Toothpaste contains mild abrasives that can temporarily clear cloudy headlight oxidation."
+  ],
+  "series": "Quick Car Fixes",
+  "category": "Howto & Style",
+  "status": "draft",
+  "quality_problems": [
+    "fact-check: Toothpaste is a temporary abrasive solution that does not restore full clarity permanently, as it removes the factory UV-protective coating, causing headlights to yellow faster afterward.; The claim that this process restores 'full clarity' is misleading because it does not address deep oxidation or internal fogging.; The script implies a universal solution for all types of headlight 'fog', failing to distinguish between surface oxidation and internal condensation."
+  ],
+  "ai_provider": "gemini",
+  "format": "short",
+  "language": "English",
+  "created_at": "2027-01-01T03:11:04.778579"
+}
